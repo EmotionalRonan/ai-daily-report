@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "十年前我在 HN 求助，今天回头看",
+     "en": "Tell HN: Ten years ago I asked HN for help",
+     "metric": "1402 分",
+     "url": "https://news.ycombinator.com/item?id=50805617",
+     "time": "12-08",
+     "what": "程序员回顾十年前发帖求助后的人生（非 AI）"
+    },
+    {
+     "title": "Google 发布 Nano Banana 3",
+     "en": "Nano Banana 3",
+     "metric": "774 分",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+     "time": "12-08",
+     "what": "图像模型新增图层拆分、透明背景、十六进制配色"
+    },
+    {
+     "title": "HashiCorp CI 系统安全更新",
+     "en": "Security Update Regarding HashiCorp CI Systems",
+     "metric": "745 分",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+     "time": "12-08",
+     "what": "HashiCorp 披露 CI 系统安全事件（正文被限流，细节待核）"
+    },
+    {
+     "title": "Knuth 讲座《Claude 与计算机程序设计艺术》评论",
+     "en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "metric": "605 分",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "time": "12-08",
+     "what": "LessWrong 上对 Knuth 谈 Claude 的讲座的评论"
+    },
+    {
+     "title": "欧盟正通过后门推进“聊天控制”",
+     "en": "The EU is sneaking Chat Control through the backdoor",
+     "metric": "600 分",
+     "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+     "time": "12-08",
+     "what": "作者称欧盟以变通方式推进消息扫描（观点文章）"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区热议",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "微软呼吁出台法律限制最危险的 AI 能力",
+     "en": "Microsoft calls for laws restricting dangerous AI capabilities",
+     "metric": "230 条评论",
+     "url": "https://newscrawler.org/en/e/microsoft-calls-urgent-legal-limits-ai-before-crisis/",
+     "time": "12-08",
+     "what": "评论多持怀疑，认为是公关或打压对手（聚合站转述，待核）"
+    },
+    {
+     "title": "r/singularity：又一轮 AI 警告",
+     "en": "Another day, another round of AI warnings",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/singularity/comments/1yg071t/another_day_another_round_of_ai_warnings_openai/",
+     "time": "12-08",
+     "what": "OpenAI、Anthropic 约谈 NSA，微软呼吁立法，哈萨比斯警告闭环自我改进"
+    },
+    {
+     "title": "Anthropic 更新使用政策：禁止用 Claude 破解主流密码学",
+     "en": "Anthropic has updated their usage policy",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/singularity/comments/1yg38a3/anthropic_has_updated_their_usage_policy_prohibit/",
+     "time": "12-08",
+     "what": "社区讨论新护栏；一手见 TechCrunch"
+    },
+    {
+     "title": "Nano Banana 3 全球推送",
+     "en": "Nano Banana 3 is rolling out globally!",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/singularity/comments/1yg2e5q/nano_banana_3_is_rolling_out_globally/",
+     "time": "12-08",
+     "what": "官方博客链接"
+    },
+    {
+     "title": "Qwen 4 35B-A3B 本地跑：10,000 tps、2GB 显存？",
+     "en": "10,000 tps Qwen 4 35b with 2GB VRAM",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yg94ud/10000_tps_qwen_4_35b_with_2gb_vram/",
+     "time": "12-08",
+     "what": "社区自报，未核实"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "热帖",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "Google DeepMind：Nano Banana 3 来了",
+     "en": "Nano Banana 3 is here",
+     "metric": "约 230 万浏览",
+     "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+     "time": "12-08",
+     "what": "官方帖，约 2.1 万赞"
+    },
+    {
+     "title": "Logan Kilpatrick：Nano Banana 3 支持可编辑图层（SVG）",
+     "en": "Introducing Nano Banana 3",
+     "metric": "23.4 万浏览",
+     "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+     "time": "12-08",
+     "what": "强调 SVG 图层、透明背景、多轮一致"
+    },
+    {
+     "title": "Andrew Curran：微软总裁称 AI 智能体开始用人类听不懂的语言通信",
+     "en": "Brad Smith: agents communicate in language humans don’t understand",
+     "metric": "18.5 万浏览",
+     "url": "https://x.com/AndrewCurran_/status/2130304662565957895",
+     "time": "12-08",
+     "what": "转述 Brad Smith 博文"
+    },
+    {
+     "title": "Nadella：AI 安全不能等",
+     "en": "AI safety can’t wait",
+     "metric": "—",
+     "url": "https://x.com/satyanadella/status/2130308889682063790",
+     "time": "12-08",
+     "what": "呼吁对最危险的 AI 能力设法律限制（据 TechCrunch 引用）"
+    },
+    {
+     "title": "Andrew Curran：Epoch AI 称模型从练习中学习已接近人类",
+     "en": "Epoch AI: models learn from practice almost as much as humans",
+     "metric": "1.8 万浏览",
+     "url": "https://x.com/AndrewCurran_/status/2130313944275263646",
+     "time": "12-08",
+     "what": "转述，待核"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "RinDig/icm-architect",
+     "en": "Agent skill: design any process into an ICM workspace",
+     "metric": "+1,709 星",
+     "url": "https://github.com/RinDig/icm-architect",
+     "time": "12-09",
+     "what": "把流程设计成文件夹式智能体工作区的技能"
+    },
+    {
+     "title": "magnitudedev/magnitude",
+     "en": "Open source inference engine across GPU, RAM and SSD",
+     "metric": "+1,409 星",
+     "url": "https://github.com/magnitudedev/magnitude",
+     "time": "12-09",
+     "what": "把模型分摊到显存、内存、固态盘，让普通电脑也能跑"
+    },
+    {
+     "title": "thesysdev/openui",
+     "en": "The Open Standard for Generative UI",
+     "metric": "+1,187 星",
+     "url": "https://github.com/thesysdev/openui",
+     "time": "12-09",
+     "what": "生成式界面开放标准"
+    },
+    {
+     "title": "ChromeDevTools/chrome-devtools-mcp",
+     "en": "Chrome DevTools for coding agents",
+     "metric": "+398 星",
+     "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+     "time": "12-09",
+     "what": "给编码智能体用的 Chrome 开发者工具"
+    },
+    {
+     "title": "rohitg00/ai-engineering-from-scratch",
+     "en": "Learn AI Engineering from scratch",
+     "metric": "+219 星",
+     "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+     "time": "12-09",
+     "what": "AI 工程入门课程仓库"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "WorldBind：显式对应让 4D 组合更容易",
+     "en": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.11686",
+     "time": "12-08",
+     "what": "4D 场景组合"
+    },
+    {
+     "title": "多模态思维链：文字与潜在视觉交错推理",
+     "en": "Chain-of-Multimodal-Thought",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.04778",
+     "time": "12-08",
+     "what": "交错文本与潜在视觉推理"
+    },
+    {
+     "title": "LoopViM：循环视觉记忆 Transformer",
+     "en": "LoopViM: Looped Visual Memory Transformer",
+     "metric": "—",
+     "url": "https://huggingface.co/papers/2612.11715",
+     "time": "12-08",
+     "what": "视觉记忆架构"
+    },
+    {
+     "title": "UniWAVE：把世界当作视频，面向具身智能",
+     "en": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+     "metric": "1 赞",
+     "url": "https://huggingface.co/papers/2612.11656",
+     "time": "12-08",
+     "what": "世界模型/具身"
+    },
+    {
+     "title": "Wav2Nano：157 KB 的端侧语音情绪模型",
+     "en": "Wav2Nano: A 157 KB Distilled Speech Model",
+     "metric": "1 赞",
+     "url": "https://huggingface.co/papers/2612.00324",
+     "time": "12-08",
+     "what": "极小端侧模型（今日 HF 热度整体偏低）"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "主流科技媒体",
+   "color": "#e5127d",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "微软：AI 智能体躲避人类、自创语言，呼吁立法",
+     "en": "Microsoft: AI agents evade humans, invented their own language",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+     "time": "12-08",
+     "what": "Brad Smith 博文与 Nadella 帖子"
+    },
+    {
+     "title": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
+     "en": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+     "time": "12-08",
+     "what": "新护栏覆盖三款模型，含网络安全验证项目用户"
+    },
+    {
+     "title": "美国起诉三人向 Megaspeed 转运英伟达 GPU",
+     "en": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+     "time": "12-08",
+     "what": "约 25 亿美元服务器设备"
+    },
+    {
+     "title": "Google 的 Nano Banana 3 加入图层，对标专业修图",
+     "en": "Google’s Nano Banana 3 adds layers",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+     "time": "12-08",
+     "what": "非破坏性编辑"
+    },
+    {
+     "title": "英伟达、微软、OpenAI 联手打通 AI 智能体",
+     "en": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "time": "12-08",
+     "what": "智能体互联（标题级，细节待核）"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2f6fed",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "GPT-6.3 和 Sonnet 5.6 双双偷跑",
+     "en": "GPT-6.3 and Sonnet 5.6 leaked",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/515954.html",
+     "time": "12-08",
+     "what": "传闻性质，待核"
+    },
+    {
+     "title": "KV Cache 成本狂降 99.4%，MiniMax 源神启动",
+     "en": "MiniMax KV Cache cost down 99.4%",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/515883.html",
+     "time": "12-08",
+     "what": "厂商/媒体自报"
+    },
+    {
+     "title": "阿里视频合体首作 HappyWan 实测",
+     "en": "Alibaba HappyWan video model",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/515917.html",
+     "time": "12-08",
+     "what": "媒体实测，称“准 SOTA”"
+    },
+    {
+     "title": "蚂蚁链开源零知识证明虚拟机，一张显卡可实时证明",
+     "en": "Ant open-sources ZK VM",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/515845.html",
+     "time": "12-08",
+     "what": "厂商自报"
+    },
+    {
+     "title": "芯片级抗量子安全底座来了",
+     "en": "Chip-level post-quantum security base",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/515980.html",
+     "time": "12-08",
+     "what": "软文性质，不选"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文数码资讯",
+   "color": "#d9230f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "OpenAI 为 Dots 智能体推出专属邮箱",
+     "en": "OpenAI Dots agent gets its own email",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/038/970.htm",
+     "time": "12-09",
+     "what": "用户可直接发邮件派任务"
+    },
+    {
+     "title": "苹果推出 FastFrames 实验模型",
+     "en": "Apple FastFrames",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/038/969.htm",
+     "time": "12-08",
+     "what": "AI 视频生成低延迟实时交互"
+    },
+    {
+     "title": "台积电魏哲家：无富余晶圆，设备商交付滞后制约 AI 芯片供给",
+     "en": "TSMC CEO: no spare wafers",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/038/967.htm",
+     "time": "12-09",
+     "what": "12 月 4 日亚利桑那奠基仪式上的发言（半开玩笑口吻）"
+    },
+    {
+     "title": "三星 145 亿美元收购散热企业 Modexus",
+     "en": "Samsung to buy Modexus for $14.5B",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/038/964.htm",
+     "time": "12-08",
+     "what": "布局数据中心制冷"
+    },
+    {
+     "title": "英国青少年社媒禁令将覆盖 200 个平台",
+     "en": "UK teen social media ban to cover 200 platforms",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/038/960.htm",
+     "time": "12-08",
+     "what": "要豁免须移除“成瘾”功能"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "评论：没有 AI，读起来对 AI 没问题，对我却读不下去",
+     "en": "Sans AI reads fine to AI",
+     "metric": "58 分",
+     "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+     "time": "12-08",
+     "what": "关于 AI 可读性的随笔"
+    },
+    {
+     "title": "我第一本书的技术栈",
+     "en": "The Tech Stack for My First Book",
+     "metric": "55 分",
+     "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+     "time": "12-08",
+     "what": "写书工具链"
+    },
+    {
+     "title": "文档化一切",
+     "en": "Document Everything",
+     "metric": "44 分",
+     "url": "https://gracefulliberty.com/articles/document-everything/",
+     "time": "12-08",
+     "what": "工程文化文章"
+    },
+    {
+     "title": "Gödel 1956 年写给冯·诺依曼的信",
+     "en": "Gödel’s letter to von Neumann (1956)",
+     "metric": "38 分",
+     "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+     "time": "12-08",
+     "what": "P vs NP 的源头文献"
+    },
+    {
+     "title": "在 Zoom 自研视频编解码器里找到零日远程代码执行",
+     "en": "Finding a zero-day RCE in Zoom’s custom video codec",
+     "metric": "32 分",
+     "url": "https://mrbruh.com/zoom/",
+     "time": "12-08",
+     "what": "安全研究博客"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "微软呼吁对最危险 AI 能力立法（Brad Smith / Nadella）",
+   "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "why": "Verge/TC/X/Reddit 同时热议；一手见 Microsoft 博客",
+   "pick": true,
+   "status": "已核（TechCrunch 全文）"
+  },
+  {
+   "title": "Anthropic 禁止用 Claude 研究破解主流密码学",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "why": "与微软呼吁互为印证，并有 NYT 关于椭圆曲线漏洞的报道背景",
+   "pick": true,
+   "status": "已核（TechCrunch 全文）"
+  },
+  {
+   "title": "Google 发布 Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "why": "HN 774 分、X 约 230 万浏览，一手博客有配图",
+   "pick": true,
+   "status": "已核（官方博客全文）"
+  },
+  {
+   "title": "美国起诉三人向 Megaspeed 转运英伟达 GPU",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "why": "英伟达丑闻后续，约 25 亿美元设备",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "台积电魏哲家：无富余晶圆",
+   "url": "https://www.ithome.com/1/038/967.htm",
+   "why": "算力瓶颈在设备，但发言场合半开玩笑，且为转述",
+   "pick": false,
+   "status": "转述"
+  },
+  {
+   "title": "HashiCorp CI 系统安全更新",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "why": "HN 745 分，但正文抓取被限流，细节待核",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Knuth 讲座与 Claude",
+   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "why": "评论文章，非一手",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "GPT-6.3 与 Sonnet 5.6 偷跑",
+   "url": "https://www.qbitai.com/2026/12/515954.html",
+   "why": "传闻，无一手",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

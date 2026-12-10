@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-10",
+ "weekday": "周四",
+ "issue": 41,
+ "title": "比调度，比追赶，比账本",
+ "subtitle": "Gemini minis / 开源追平 / 用电用水",
+ "lead": "Google 让 Gemini agent 调度 Claude 与 OpenAI 的模型；英国 AISI 称开源 Kimi K3.1 Pro 在网络靶场上追平 Claude Mythos 5；OpenAI 首次公布每次提问的用电用水。",
+ "headlines": [
+  {
+   "title": "Google 的 Gemini agent 上线，可调度 Claude 与 OpenAI 模型",
+   "body": "Google 12 月 9 日宣布 Gemini agent 分阶段全球上线，并推出 Workspace 里的“minis”：团队版拥有独立的邮箱、云端硬盘和日历账号。管理员可改用 Anthropic 的 Claude Opus 5.5、Sonnet 5.5，OpenAI 模型下周进入预览。",
+   "why": "竞争点从谁的模型强，转到谁的工作台能调度所有模型。Google 愿意让对手模型跑在自家平台上，说明入口比模型更值钱。",
+   "source": "Google 官方博客",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png",
+    "credit": "Google 官方博客",
+    "w": 1300,
+    "h": 731
+   }
+  },
+  {
+   "title": "英国 AISI：开源 Kimi K3.1 Pro 在网络靶场上追平 Claude Mythos 5",
+   "body": "英国 AI 安全研究所 12 月 8 日称，开源权重的 Kimi K3.1 Pro 在新网络靶场上与 6 月的闭源 Claude Mythos 5 相当：Doing Life 靶场端到端攻克 3/10 次，对手 2/10。它没拒绝任何任务，成功案例平均约 42 美元。",
+   "why": "开源追平闭源的时间差仍在 4 到 7 个月内，但追上的能力更高了。最难的靶场两者都没攻下，评测方也提醒靶场没有防守方。",
+   "source": "英国 AISI",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "image_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a48/6b17e373026065223637764a_dl_plot_range_line_avg_steps_vs_tokens.png",
+    "credit": "英国 AISI",
+    "w": 1600,
+    "h": 1062
+   }
+  },
+  {
+   "title": "OpenAI 公布 ChatGPT 用电用水：中位 0.33 瓦时，平均 2.9 瓦时",
+   "body": "OpenAI 12 月 9 日公布 2026 年 7 月 ChatGPT 与 Codex 的实测：中位查询耗电 0.33 瓦时，平均 2.9 瓦时；数据中心耗水中位约 0.002 毫升，平均 0.97 毫升。样本约占推理容量的四分之一，不含训练，数据为 OpenAI 自述。",
+   "why": "中位数与平均数差近 9 倍，是少数长任务拉高了账单。以后讨论 AI 耗电，该看分布，不该只报一个平均数。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "image_skip": "原文只有渐变底色的标题卡，没有数据图，与内容无关的装饰"
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Google 开源 Anneal：用 Lean 4 形式化验证 Rust 程序",
+     "en": "Anneal – Formal verification for Rust programs in Lean 4",
+     "metric": "741 分",
+     "url": "https://github.com/google/anneal"
+    },
+    {
+     "title": "互联网需要新锁，别让 NSA 来挑",
+     "en": "The internet needs new locks. Don't let NSA pick them",
+     "metric": "629 分",
+     "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+     "title": "诉讼文件称 Amodei 批准用 BT 下载 500 万本 LibGen 书",
+     "en": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+     "metric": "501 分",
+     "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+    },
+    {
+     "title": "Theta：直接在神经网络权重上训练的基础模型",
+     "en": "Theta – A foundation model trained on neural network weights directly",
+     "metric": "460 分",
+     "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+     "title": "HashiCorp 发现 HCP Terraform 被未授权访问",
+     "en": "HashiCorp has identified unauthorized access to HCP Terraform",
+     "metric": "367 分",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区热议",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "开源版 Office 复刻品登上 Tom's Hardware",
+     "en": "Creator of free Adobe clones unveils open-source Office replications",
+     "metric": "1481 赞",
+     "url": "https://www.tomshardware.com/software/microsoft-office/creator-of-free-adobe-clones-unveils-open-source-microsoft-office-excel-powerpoint-and-word-replications-autodesk-tools-and-other-subscription-based-services-may-come-next"
+    },
+    {
+     "title": "Karpathy 谈能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://x.com/karpathy/status/2109361546505966046"
+    },
+    {
+     "title": "用 Opus 5.5 把星际火狐等老游戏移植到桌面",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/"
+    },
+    {
+     "title": "GTA 5、使命召唤等游戏借 AI 逆向被移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo... ported to browser thanks to AI reverse-engineering",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/"
+    },
+    {
+     "title": "RTX 5090 为何涨到 5000 美元：AI 公司成托盘买游戏卡",
+     "en": "Here's why RTX 5090 costs $5,000",
+     "metric": "463 赞",
+     "url": "https://videocardz.com/newz/heres-why-rtx-5090-costs-5000-ai-firms-are-buying-gaming-gpus-by-the-pallet"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X（推特）",
+   "tag": "一手声音",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "Google：Gemini agent 在 Workspace 全球上线，含 minis",
+     "en": "Meet the Gemini agent in Google Workspace",
+     "metric": "30.98 万浏览",
+     "url": "https://x.com/GoogleWorkspace"
+    },
+    {
+     "title": "OpenAI 发布 ChatGPT 用电用水报告",
+     "en": "We've gotten a lot of questions about how much power and water ChatGPT uses",
+     "metric": "7601 赞",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+     "title": "Anthropic 员工称借 Claude 在数论取得 8 项新结果",
+     "en": "Levent Alpöge: 8 new results in number theory with Claude",
+     "metric": "821 万浏览",
+     "url": "https://www.ithome.com/1/039/071.htm"
+    },
+    {
+     "title": "Anthropic：博士生用 Claude 找到矮行星候选体",
+     "en": "A PhD student used Claude to find a new dwarf planet candidate",
+     "metric": "官方帖",
+     "url": "https://x.com/AnthropicAI/status/2130380794904317956"
+    },
+    {
+     "title": "Meta 发布 Muse Ember 1.1，输入输出价格降 30%",
+     "en": "Meta releases Muse Ember 1.1",
+     "metric": "官方帖",
+     "url": "https://x.com/AIatMeta/status/2130332900449001661"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending?since=daily",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "elementalsouls/Claude-BugHunter",
+     "en": "Claude-BugHunter",
+     "metric": "今日 +1716 星",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "firecrawl",
+     "metric": "今日 +915 星",
+     "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+     "title": "obra/superpowers",
+     "en": "superpowers",
+     "metric": "今日 +788 星",
+     "url": "https://github.com/obra/superpowers"
+    },
+    {
+     "title": "HKUDS/CLI-Anything",
+     "en": "CLI-Anything",
+     "metric": "今日 +699 星",
+     "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+     "title": "mvanhorn/last30days-skill",
+     "en": "last30days-skill",
+     "metric": "今日 +668 星",
+     "url": "https://github.com/mvanhorn/last30days-skill"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热榜",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers/date/2026-12-09",
+   "short": "HF",
+   "items": [
+    {
+     "title": "ECOS：探索校准的同策略自蒸馏",
+     "en": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+     "metric": "78 赞",
+     "url": "https://huggingface.co/papers/2612.09310"
+    },
+    {
+     "title": "ZGCM-1.5-27B：后训练“刷榜”的收益与上限",
+     "en": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing",
+     "metric": "72 赞",
+     "url": "https://huggingface.co/papers/2612.09708"
+    },
+    {
+     "title": "Armil：AI 基础设施的可验证递归自我改进",
+     "en": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "metric": "70 赞",
+     "url": "https://huggingface.co/papers/2612.11567"
+    },
+    {
+     "title": "RSI-Exam 1.0：用可执行研究评测递归自我改进",
+     "en": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+     "metric": "69 赞",
+     "url": "https://huggingface.co/papers/2612.12838"
+    },
+    {
+     "title": "先说后定：全双工语音模型“边想边说”",
+     "en": "Speak Early, Commit Late: Anchor-Producer Architecture for Thinking While Speaking",
+     "metric": "51 赞",
+     "url": "https://huggingface.co/papers/2612.12517"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#e5127d",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Google 推出 Gemini minis：给每个员工的“迷你同事”",
+     "en": "Google launches Gemini minis",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+    },
+    {
+     "title": "OpenAI 为 ChatGPT 增加暴力对话干预",
+     "en": "OpenAI says ChatGPT has new interventions for conversations involving a risk of violence",
+     "metric": "The Verge 12-09",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+     "title": "AI 搜索创企 Exa 融资 5 亿美元，估值 70 亿",
+     "en": "Exa raises $500M at $7B valuation",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    },
+    {
+     "title": "AI 的杰文斯悖论可能在失速",
+     "en": "AI's Jevons paradox may be losing steam",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
+    {
+     "title": "Meta 的 Muse 进入 Messenger",
+     "en": "Meta's Muse comes to Messenger",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "信通院“方升”评测：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模",
+     "en": "中国信通院全球大模型测试结果",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516148.html"
+    },
+    {
+     "title": "浙大校友三年两夺 NeurIPS 最佳论文，英伟达开源模型获奖",
+     "en": "NeurIPS 2026 best papers",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516163.html"
+    },
+    {
+     "title": "纳德拉长文《智能的两条前沿》",
+     "en": "The Two Frontiers of Intelligence",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516185.html"
+    },
+    {
+     "title": "秘塔把 MiniMax H3 视频生成降到每秒约 1 分钱",
+     "en": "秘塔 MiniMax H3 降价",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516214.html"
+    },
+    {
+     "title": "昆仑万维发布全音频一体化模型 SkyAudio",
+     "en": "Skywork SkyAudio",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516116.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "信通院 12 月评测：MiniMax M4 综合第十、唯一国模",
+     "en": "中国信通院方升评测",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/458.htm"
+    },
+    {
+     "title": "谷歌入局个人 AI 助手赛道，推出 Gemini Minis",
+     "en": "Gemini Minis",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/541.htm"
+    },
+    {
+     "title": "Meta 发布 Muse Ember 1.1：成本降低 30%",
+     "en": "Muse Ember 1.1",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/038/977.htm"
+    },
+    {
+     "title": "阿里成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊",
+     "en": "阿里企业 AI 事业部",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/100.htm"
+    },
+    {
+     "title": "OpenAI 为 Dots 智能体推出专属邮箱",
+     "en": "OpenAI Dots mailbox",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/038/970.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "极客社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "研究者向 AI 供应链植入 200 万金丝雀，暴露隐私泄露",
+     "en": "Researcher plants 2m canaries into the AI supply chain",
+     "metric": "107 分",
+     "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+    },
+    {
+     "title": "GitHub Actions 接受非法 YAML",
+     "en": "GitHub Actions accepts invalid YAML",
+     "metric": "27 分",
+     "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/"
+    },
+    {
+     "title": "在阿里 RISC-V 板子上启动 NixOS",
+     "en": "NixOS bring-up on an Alibaba RISC-V board",
+     "metric": "31 分",
+     "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/"
+    },
+    {
+     "title": "ATProto 程序员常见的错误认知",
+     "en": "Falsehoods Programmers Believe About ATProto",
+     "metric": "24 分",
+     "url": "https://reiver.link/atproto/falsehoods-programmers-believe/"
+    },
+    {
+     "title": "Guix 桌面补完：Gliver",
+     "en": "Gliver completes the Guix desktop",
+     "metric": "16 分",
+     "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "模型版图",
+   "kicker": "国内外榜单与价格都在动",
+   "items": [
+    {
+     "title": "信通院方升评测：MiniMax M4 成前十唯一国模",
+     "note": "综合第十、61.5 分；榜首为 Claude Fable 5.2。",
+     "src": "IT之家",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/458.htm"
+    },
+    {
+     "title": "Meta 发布 Muse Ember 1.1，价格降 30%",
+     "note": "面向合同审查等日常任务，12 月 15 日前免费。",
+     "src": "IT之家",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/038/977.htm"
+    },
+    {
+     "title": "秘塔把 MiniMax H3 视频生成降到每秒约 1 分钱",
+     "note": "大客户 768p 价，据量子位，未经第三方验证。",
+     "src": "量子位",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516214.html"
+    },
+    {
+     "title": "阿里成立企业 AI 事业部",
+     "note": "并入千问办公、钉钉、Qoder、瓴羊，企业软件合流。",
+     "src": "IT之家",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/100.htm"
+    }
+   ]
+  },
+  {
+   "name": "智能体上班",
+   "kicker": "智能体开始有自己的邮箱和同事",
+   "items": [
+    {
+     "title": "OpenAI 给 Dots 智能体配专属邮箱",
+     "note": "邮件即可派活，先开放 Pro、Business、Enterprise。",
+     "src": "IT之家",
+     "metric": "12-08",
+     "url": "https://www.ithome.com/1/038/970.htm"
+    },
+    {
+     "title": "Claude 新增 Explore 页面",
+     "note": "团队互相发现并改造 artifact，限 Team 与 Enterprise。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+    },
+    {
+     "title": "Meta 的 Muse 进入 Messenger",
+     "note": "用户超 1000 万，购物是最常用场景，变现是目标。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+    },
+    {
+     "title": "AI 搜索创企 Exa 融资 5 亿美元，估值 70 亿",
+     "note": "七个月估值翻三倍，称年收入已超 1 亿美元。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+    }
+   ]
+  },
+  {
+   "name": "账本与护栏",
+   "kicker": "用量、安全与官司都在变成数字",
+   "items": [
+    {
+     "title": "AI 的杰文斯悖论可能在失速",
+     "note": "Citadel 与 Ramp：用量涨 89%，总支出持平。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
+    },
+    {
+     "title": "ChatGPT 增加暴力对话干预",
+     "note": "测试中启用保护的账号相关消息少 43%，OpenAI 自述。",
+     "src": "The Verge",
+     "metric": "12-09",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+     "title": "出版商称 Amodei 承认批准 BT 下载 LibGen",
+     "note": "来自原告起诉书转述，法院未裁决，待核。",
+     "src": "TorrentFreak",
+     "metric": "12-09",
+     "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say"
+    },
+    {
+     "title": "Anthropic 员工称借 Claude 得到 8 项数论结果",
+     "note": "据 IT之家转述，未经同行验证，先别当定论。",
+     "src": "IT之家",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/071.htm"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "Google 肯让 Claude、OpenAI 在自家工作台里跑，说明大厂开始认定：入口比模型更难被替代。",
+  "AISI 的结论要带着限制读：靶场没有防守方、没有告警惩罚，不等于能攻破真实企业网络。",
+  "0.33 与 2.9 瓦时的差距提醒我们：耗电账单由少数重任务决定，平均数会掩盖它。"
+ ],
+ "xhs": {
+  "title": "开源追平闭源，AI 开始算账",
+  "cover": "比调度\n比追赶\n比账本",
+  "deck": "Gemini、开源、用电账",
+  "intro": "今天三件事：Google 的 Gemini agent 开始调度 Claude 和 OpenAI 的模型；英国 AISI 称开源 Kimi K3.1 Pro 在网络靶场上追平 Claude Mythos 5；OpenAI 公布了每次提问的用电用水。",
+  "oneliner": "模型之外，入口、追赶速度和账本才是新战场。",
+  "closing": "如果你的工作台能随意换模型，你会让它自动挑，还是自己指定？",
+  "tags": [
+   "人工智能",
+   "Google",
+   "Gemini",
+   "Kimi",
+   "AISI",
+   "OpenAI",
+   "ChatGPT",
+   "AI耗电",
+   "科技资讯",
+   "AI日报"
+  ]
+ },
+ "sources": [
+  "Google 官方博客",
+  "英国 AISI",
+  "OpenAI",
+  "TechCrunch",
+  "The Verge",
+  "IT之家",
+  "量子位",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "Lobsters"
+ ]
+}

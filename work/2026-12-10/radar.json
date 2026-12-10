@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Google 开源 Anneal：用 Lean 4 形式化验证 Rust 程序",
+     "en": "Anneal – Formal verification for Rust programs in Lean 4",
+     "metric": "741 分",
+     "url": "https://github.com/google/anneal",
+     "time": "12-09",
+     "what": "Google 把 Rust 程序的形式化验证工具放上 GitHub"
+    },
+    {
+     "title": "互联网需要新锁，别让 NSA 来挑",
+     "en": "The internet needs new locks. Don't let NSA pick them",
+     "metric": "629 分",
+     "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+     "time": "12-09",
+     "what": "后量子密码标准之争的评论文章"
+    },
+    {
+     "title": "诉讼文件称 Amodei 批准用 BT 下载 500 万本 LibGen 书",
+     "en": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+     "metric": "501 分",
+     "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say",
+     "time": "12-09",
+     "what": "音乐出版商修订起诉书引用 Amodei 在取证阶段的承认；属原告陈述，法院未裁决"
+    },
+    {
+     "title": "Theta：直接在神经网络权重上训练的基础模型",
+     "en": "Theta – A foundation model trained on neural network weights directly",
+     "metric": "460 分",
+     "url": "https://weightspacelabs.ai/theta/",
+     "time": "12-09",
+     "what": "Weightspace Labs 发布以权重为输入的模型"
+    },
+    {
+     "title": "HashiCorp 发现 HCP Terraform 被未授权访问",
+     "en": "HashiCorp has identified unauthorized access to HCP Terraform",
+     "metric": "367 分",
+     "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+     "time": "12-09",
+     "what": "HashiCorp 更新 CI 系统安全通告"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区热议",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "开源版 Office 复刻品登上 Tom's Hardware",
+     "en": "Creator of free Adobe clones unveils open-source Office replications",
+     "metric": "1481 赞",
+     "url": "https://www.tomshardware.com/software/microsoft-office/creator-of-free-adobe-clones-unveils-open-source-microsoft-office-excel-powerpoint-and-word-replications-autodesk-tools-and-other-subscription-based-services-may-come-next",
+     "time": "12-09",
+     "what": "r/singularity；往期已出现，持续在榜"
+    },
+    {
+     "title": "Karpathy 谈能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://x.com/karpathy/status/2109361546505966046",
+     "time": "12-09",
+     "what": "r/singularity 截图帖，往期已出现"
+    },
+    {
+     "title": "用 Opus 5.5 把星际火狐等老游戏移植到桌面",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-09",
+     "what": "作者后来更正：更准确说是游戏专用模拟器加静态重编译"
+    },
+    {
+     "title": "GTA 5、使命召唤等游戏借 AI 逆向被移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo... ported to browser thanks to AI reverse-engineering",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/",
+     "time": "12-09",
+     "what": "r/singularity；来源 Destructoid"
+    },
+    {
+     "title": "RTX 5090 为何涨到 5000 美元：AI 公司成托盘买游戏卡",
+     "en": "Here's why RTX 5090 costs $5,000",
+     "metric": "463 赞",
+     "url": "https://videocardz.com/newz/heres-why-rtx-5090-costs-5000-ai-firms-are-buying-gaming-gpus-by-the-pallet",
+     "time": "12-09",
+     "what": "r/LocalLLaMA；往期已出现"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X（推特）",
+   "tag": "一手声音",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "Google：Gemini agent 在 Workspace 全球上线，含 minis",
+     "en": "Meet the Gemini agent in Google Workspace",
+     "metric": "30.98 万浏览",
+     "url": "https://x.com/GoogleWorkspace",
+     "time": "12-09",
+     "what": "@GoogleWorkspace 官方帖"
+    },
+    {
+     "title": "OpenAI 发布 ChatGPT 用电用水报告",
+     "en": "We've gotten a lot of questions about how much power and water ChatGPT uses",
+     "metric": "7601 赞",
+     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+     "time": "12-09",
+     "what": "@OpenAI；一手页已核"
+    },
+    {
+     "title": "Anthropic 员工称借 Claude 在数论取得 8 项新结果",
+     "en": "Levent Alpöge: 8 new results in number theory with Claude",
+     "metric": "821 万浏览",
+     "url": "https://www.ithome.com/1/039/071.htm",
+     "time": "12-09",
+     "what": "IT之家转述；成果未经同行验证，待核"
+    },
+    {
+     "title": "Anthropic：博士生用 Claude 找到矮行星候选体",
+     "en": "A PhD student used Claude to find a new dwarf planet candidate",
+     "metric": "官方帖",
+     "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+     "time": "12-09",
+     "what": "@AnthropicAI；经聚合页转述"
+    },
+    {
+     "title": "Meta 发布 Muse Ember 1.1，输入输出价格降 30%",
+     "en": "Meta releases Muse Ember 1.1",
+     "metric": "官方帖",
+     "url": "https://x.com/AIatMeta/status/2130332900449001661",
+     "time": "12-09",
+     "what": "@AIatMeta；另见 IT之家"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending?since=daily",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "elementalsouls/Claude-BugHunter",
+     "en": "Claude-BugHunter",
+     "metric": "今日 +1716 星",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "time": "12-10",
+     "what": "面向漏洞挖掘的 Claude Code 技能包，82 个技能"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "firecrawl",
+     "metric": "今日 +915 星",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "time": "12-10",
+     "what": "给智能体用的搜索、抓取与数据接入"
+    },
+    {
+     "title": "obra/superpowers",
+     "en": "superpowers",
+     "metric": "今日 +788 星",
+     "url": "https://github.com/obra/superpowers",
+     "time": "12-10",
+     "what": "智能体技能框架与开发方法"
+    },
+    {
+     "title": "HKUDS/CLI-Anything",
+     "en": "CLI-Anything",
+     "metric": "今日 +699 星",
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "time": "12-10",
+     "what": "让所有软件对智能体原生可用"
+    },
+    {
+     "title": "mvanhorn/last30days-skill",
+     "en": "last30days-skill",
+     "metric": "今日 +668 星",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "time": "12-10",
+     "what": "跨 Reddit、X、HN 等调研话题的智能体技能"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热榜",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers/date/2026-12-09",
+   "short": "HF",
+   "items": [
+    {
+     "title": "ECOS：探索校准的同策略自蒸馏",
+     "en": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+     "metric": "78 赞",
+     "url": "https://huggingface.co/papers/2612.09310",
+     "time": "12-09",
+     "what": "高德 AMAP-ML；今日最高"
+    },
+    {
+     "title": "ZGCM-1.5-27B：后训练“刷榜”的收益与上限",
+     "en": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing",
+     "metric": "72 赞",
+     "url": "https://huggingface.co/papers/2612.09708",
+     "time": "12-09",
+     "what": "完全开放的后训练研究"
+    },
+    {
+     "title": "Armil：AI 基础设施的可验证递归自我改进",
+     "en": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+     "metric": "70 赞",
+     "url": "https://huggingface.co/papers/2612.11567",
+     "time": "12-09",
+     "what": "INTOSYN AI Labs"
+    },
+    {
+     "title": "RSI-Exam 1.0：用可执行研究评测递归自我改进",
+     "en": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+     "metric": "69 赞",
+     "url": "https://huggingface.co/papers/2612.12838",
+     "time": "12-09",
+     "what": "UNC 教堂山分校"
+    },
+    {
+     "title": "先说后定：全双工语音模型“边想边说”",
+     "en": "Speak Early, Commit Late: Anchor-Producer Architecture for Thinking While Speaking",
+     "metric": "51 赞",
+     "url": "https://huggingface.co/papers/2612.12517",
+     "time": "12-09",
+     "what": "Adventists.ai"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#e5127d",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Google 推出 Gemini minis：给每个员工的“迷你同事”",
+     "en": "Google launches Gemini minis",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+     "time": "12-09",
+     "what": "minis 有独立邮箱和 Drive；并可调用 Claude、OpenAI 模型"
+    },
+    {
+     "title": "OpenAI 为 ChatGPT 增加暴力对话干预",
+     "en": "OpenAI says ChatGPT has new interventions for conversations involving a risk of violence",
+     "metric": "The Verge 12-09",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+     "time": "12-09",
+     "what": "测试中启用保护的账号相关消息少 43%"
+    },
+    {
+     "title": "AI 搜索创企 Exa 融资 5 亿美元，估值 70 亿",
+     "en": "Exa raises $500M at $7B valuation",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+     "time": "12-09",
+     "what": "7 个月估值翻 3 倍，ARR 超 1 亿美元"
+    },
+    {
+     "title": "AI 的杰文斯悖论可能在失速",
+     "en": "AI's Jevons paradox may be losing steam",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+     "time": "12-09",
+     "what": "Citadel Securities 与 Ramp：7 月后 token 用量涨 89%，总支出持平"
+    },
+    {
+     "title": "Meta 的 Muse 进入 Messenger",
+     "en": "Meta's Muse comes to Messenger",
+     "metric": "TechCrunch 12-09",
+     "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+     "time": "12-09",
+     "what": "Muse 用户超 1000 万"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "信通院“方升”评测：Claude Fable 5.2 居首，MiniMax M4 成前十唯一国模",
+     "en": "中国信通院全球大模型测试结果",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516148.html",
+     "time": "12-09",
+     "what": "132 次评估覆盖 30 余个模型"
+    },
+    {
+     "title": "浙大校友三年两夺 NeurIPS 最佳论文，英伟达开源模型获奖",
+     "en": "NeurIPS 2026 best papers",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516163.html",
+     "time": "12-09",
+     "what": "Nemotron-Cascade 获主赛道最佳论文；投稿 30709 篇"
+    },
+    {
+     "title": "纳德拉长文《智能的两条前沿》",
+     "en": "The Two Frontiers of Intelligence",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516185.html",
+     "time": "12-09",
+     "what": "强调成本-成果前沿，不只是堆数据中心"
+    },
+    {
+     "title": "秘塔把 MiniMax H3 视频生成降到每秒约 1 分钱",
+     "en": "秘塔 MiniMax H3 降价",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516214.html",
+     "time": "12-09",
+     "what": "自部署服务大客户 768p 低至每秒 0.01 元"
+    },
+    {
+     "title": "昆仑万维发布全音频一体化模型 SkyAudio",
+     "en": "Skywork SkyAudio",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516116.html",
+     "time": "12-09",
+     "what": "74 种音频编辑功能，400 多种语言"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "信通院 12 月评测：MiniMax M4 综合第十、唯一国模",
+     "en": "中国信通院方升评测",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/458.htm",
+     "time": "12-09",
+     "what": "M4 总参数 2.74 万亿、单 token 激活 660 亿"
+    },
+    {
+     "title": "谷歌入局个人 AI 助手赛道，推出 Gemini Minis",
+     "en": "Gemini Minis",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/541.htm",
+     "time": "12-09",
+     "what": "minis 有独立邮箱和云盘账号，可像同事一样协作"
+    },
+    {
+     "title": "Meta 发布 Muse Ember 1.1：成本降低 30%",
+     "en": "Muse Ember 1.1",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/038/977.htm",
+     "time": "12-09",
+     "what": "12 月 15 日前免费使用"
+    },
+    {
+     "title": "阿里成立企业 AI 事业部，整合千问办公、钉钉、Qoder、瓴羊",
+     "en": "阿里企业 AI 事业部",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/039/100.htm",
+     "time": "12-09",
+     "what": "由陈宇森统筹"
+    },
+    {
+     "title": "OpenAI 为 Dots 智能体推出专属邮箱",
+     "en": "OpenAI Dots mailbox",
+     "metric": "12-09",
+     "url": "https://www.ithome.com/1/038/970.htm",
+     "time": "12-09",
+     "what": "Pro、Business、Enterprise 用户先用"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "极客社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "研究者向 AI 供应链植入 200 万金丝雀，暴露隐私泄露",
+     "en": "Researcher plants 2m canaries into the AI supply chain",
+     "metric": "107 分",
+     "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+     "time": "11-下旬",
+     "what": "Ars Technica；热榜隔日仍在"
+    },
+    {
+     "title": "GitHub Actions 接受非法 YAML",
+     "en": "GitHub Actions accepts invalid YAML",
+     "metric": "27 分",
+     "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
+     "time": "12-09",
+     "what": "CI 配置解析差异"
+    },
+    {
+     "title": "在阿里 RISC-V 板子上启动 NixOS",
+     "en": "NixOS bring-up on an Alibaba RISC-V board",
+     "metric": "31 分",
+     "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/",
+     "time": "12-09",
+     "what": "硬件折腾"
+    },
+    {
+     "title": "ATProto 程序员常见的错误认知",
+     "en": "Falsehoods Programmers Believe About ATProto",
+     "metric": "24 分",
+     "url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
+     "time": "12-09",
+     "what": "协议科普"
+    },
+    {
+     "title": "Guix 桌面补完：Gliver",
+     "en": "Gliver completes the Guix desktop",
+     "metric": "16 分",
+     "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
+     "time": "12-09",
+     "what": "社区项目"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Google Gemini agent 全球上线 + minis，可调用 Claude / OpenAI 模型",
+   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+   "why": "Google 官方、The Verge、TechCrunch、CNBC、VentureBeat 同日报道；“工作台调度所有模型”是新信号",
+   "pick": true,
+   "status": "已核（Google 官方博客+Verge+TC）"
+  },
+  {
+   "title": "英国 AISI：开源 Kimi K3.1 Pro 在新网络靶场上与 Claude Mythos 5 相当",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "why": "HN 270 分；一手评测，开源权重追平半年前闭源前沿，且未拒绝任何任务",
+   "pick": true,
+   "status": "已核（AISI 全文）"
+  },
+  {
+   "title": "OpenAI 发布 ChatGPT/Codex 用电用水报告",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+   "why": "官方一手；给出中位数/均值/90 分位三组数字，数据中心争议的回应",
+   "pick": true,
+   "status": "已核（OpenAI 原文）"
+  },
+  {
+   "title": "音乐出版商称 Amodei 承认批准 BT 下载 LibGen",
+   "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say",
+   "why": "HN 501 分；但属原告起诉书转述，法院未裁决，“500 万本”数字来自早先指控",
+   "pick": false,
+   "status": "待核（仅原告陈述）"
+  },
+  {
+   "title": "NeurIPS 2026 最佳论文：英伟达 Nemotron-Cascade 获奖",
+   "url": "https://www.qbitai.com/2026/12/516163.html",
+   "why": "量子位报道；未打开 NeurIPS 官方页核对",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "信通院方升评测：MiniMax M4 为前十唯一国模",
+   "url": "https://www.ithome.com/1/039/458.htm",
+   "why": "IT之家+量子位均有；评测方为官方机构，但稿件含厂商供稿",
+   "pick": false,
+   "status": "已核（IT之家全文，量子位稿为厂商供稿）"
+  },
+  {
+   "title": "Anthropic 员工称借 Claude 取得 8 项数论新结果",
+   "url": "https://www.ithome.com/1/039/071.htm",
+   "why": "821 万浏览，但成果未经同行验证",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Exa 融资 5 亿美元，估值 70 亿",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+   "why": "TechCrunch 一手；偏融资快讯",
+   "pick": false,
+   "status": "已核（TC 摘要）"
+  }
+ ]
+}

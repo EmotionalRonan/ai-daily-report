@@ -1,0 +1,560 @@
+{
+ "date": "2026-12-11",
+ "weekday": "周五",
+ "issue": 42,
+ "title": "芯片要登记，页面藏指令，读心有边界",
+ "subtitle": "Nvidia 所有权 / GitLab 隐藏指令 / 脑解码",
+ "lead": "英伟达称将保留云端系统所有权来防走私；GitLab 被指在每个议题页藏了写给 AI agent 的指令；Meta 的脑感知解码器能从 30 秒脑扫描还原电影大意，却读不了私人想法。",
+ "headlines": [
+  {
+   "title": "英伟达：保留云端系统所有权，Vera Rubin 只按新框架供给区域云",
+   "body": "12 月 10 日，黄仁勋在众议院情报委员会闭门听证前的书面陈述中称，英伟达将向区域云厂商提供整套系统，并在其整个使用期内保留所有权，辅以定期实地检查和位置核验；云厂商须披露终端用户、先取得美国商务部许可。最新的 Vera Rubin 此后只按此框架供给。",
+   "why": "防走私的办法从“卖出后再查”变成“卖出后仍归我”，芯片更像租赁资产，英伟达自己成了出口管制的执行层。这仍是黄仁勋的承诺，细则要看后续。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "credit": "The Verge",
+    "w": 1200,
+    "h": 624
+   }
+  },
+  {
+   "title": "GitLab 被指在每个议题页藏了写给 AI agent 的指令",
+   "body": "开发者 Mubelotix 12 月 10 日披露：GitLab 19.2（7 月）起，所有实例的议题页都带一段用户看不见的文字，要求 agent 先读仓库文件，并把 glab 命令行当作“必需工具”，管理员无法关闭。GitLab 工程经理回应后，已提交合并请求，把措辞改成“推荐”。",
+   "why": "网页内容成了另一条指令通道，而且这次来自平台自己。自托管用户得把自家实例的页面也当作不可信输入。以上细节来自作者博客，GitLab 的合并请求可印证措辞修改。",
+   "source": "作者博客 / GitLab",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
+    "credit": "作者博客 / GitLab",
+    "w": 1200,
+    "h": 630
+   }
+  },
+  {
+   "title": "Meta 发布脑感知解码器：从 30 秒脑扫描还原电影大意",
+   "body": "Meta FAIR 12 月 10 日发布论文与演示：用 4 名志愿者共 262.5 小时的 fMRI 训练，从约 30 秒脑扫描重建所看电影的视频、声音和对白。论文承认在像素、波形、字词层面并不完美，但常能还原场景大意。代码要等论文录用后才放出。",
+   "why": "还原的是公共影片的大意，不是私人想法；每人要数十小时扫描，也不能实时使用。读心还早，但“脑信号接生成模型”这条路已经走通。",
+   "source": "Meta 论文仓库",
+   "url": "https://github.com/facebookresearch/brain-perception-decoder",
+   "image_url": "https://github.com/facebookresearch/brain-perception-decoder/raw/main/assets/hero.webp",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://github.com/facebookresearch/brain-perception-decoder/raw/main/assets/hero.webp",
+    "credit": "Meta 论文仓库",
+    "w": 1600,
+    "h": 773
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "GitHub Sponsors 对 1000 美元捐款收走 1000 美元手续费",
+     "en": "GitHub Sponsors took a $1k fee on a $1k donation",
+     "metric": "2858 分",
+     "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+    },
+    {
+     "title": "Cloudflare 1.1.1.1 被迫退出比利时",
+     "en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+     "metric": "1068 分",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+     "title": "通义发布 Qwen-SVG",
+     "en": "Qwen-SVG",
+     "metric": "616 分",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+     "title": "Google 发布 Gemini Transcribe 1",
+     "en": "Gemini Transcribe 1",
+     "metric": "383 分",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "title": "GitLab 向每个实例推送了一段给 AI agent 的隐藏指令",
+     "en": "GitLab pushes a prompt injection to every instance",
+     "metric": "324 分",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区热议",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "GTA 5、使命召唤等游戏被 AI 逆向后移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ... ported to browser thanks to AI reverse-engineering",
+     "metric": "820 赞 · r/singularity",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/"
+    },
+    {
+     "title": "Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞 · r/singularity",
+     "url": "https://x.com/karpathy/status/2109361546505966046"
+    },
+    {
+     "title": "Opus 5.5 做游戏反编译和移植",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞 · r/ClaudeAI",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/"
+    },
+    {
+     "title": "Anthropic 把 Projects 改成单一对话，Max 用户抗议",
+     "en": "New Projects rolling out for Chat and Cowork, oh God Anthropic please don't",
+     "metric": "358 赞 · r/ClaudeAI",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/"
+    },
+    {
+     "title": "10-16GB 显存能跑的模型排行",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞 · r/LocalLLaMA",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "社交热帖",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "Alexandr Wang 官宣 Meta 脑感知解码器",
+     "en": "Brain Perception Decoder (Alexandr Wang)",
+     "metric": "数十万浏览（Digg 汇总 35.6 万）",
+     "url": "https://x.com/alexandr_wang/status/2131075842063425869"
+    },
+    {
+     "title": "OpenAI 与马自达：Astra 在 Codex 里设计防撞件",
+     "en": "OpenAI × Mazda Astra (转述)",
+     "metric": "59.8 万浏览",
+     "url": "https://aitimeline.news/en/Daily/2026-12-10-X%E6%97%A5%E6%8A%A5/"
+    },
+    {
+     "title": "beginbot：子 agent 被放进真实代码库",
+     "en": "sub agents being released into my codebase (转述)",
+     "metric": "140 万浏览",
+     "url": "https://x.com/beginbot/status/2095935984433336633"
+    },
+    {
+     "title": "MOM 的《Home AIlone》短片",
+     "en": "All we want for Christmas is AGI (转述)",
+     "metric": "129 万浏览",
+     "url": "https://aifrontierpost.com/articles/home-ailone-ai-home-alone-parody/"
+    },
+    {
+     "title": "Claude Duet 接入 Claude Code",
+     "en": "Claude Duet works with Claude Code (@ClaudeDevs)",
+     "metric": "665 互动",
+     "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源风向",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "hindsight：会学习的 agent 记忆",
+     "en": "hindsightai/hindsight",
+     "metric": "+2,235 星",
+     "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+     "title": "magnitude：把模型摊到 GPU、内存、SSD 上的推理引擎",
+     "en": "magnitudedev/magnitude",
+     "metric": "+1,741 星",
+     "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+     "title": "locally-uncensored：本地 AI 一体化桌面工作台",
+     "en": "PurpleDoubleD/locally-uncensored",
+     "metric": "+1,102 星",
+     "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+     "title": "zed 开源 GPUI 界面框架",
+     "en": "zed-industries/gpui",
+     "metric": "+948 星",
+     "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+     "title": "LangBot：让 AI 在聊天里干活",
+     "en": "langbot-app/LangBot",
+     "metric": "+832 星",
+     "url": "https://github.com/langbot-app/LangBot"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "SpatialRT：具身仿真加速 200 倍以上",
+     "en": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+     "metric": "12 赞",
+     "url": "https://huggingface.co/papers/2612.14607"
+    },
+    {
+     "title": "计算机使用的动作决策模型",
+     "en": "Action Decision Models for Computer Use",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.11711"
+    },
+    {
+     "title": "世界模型的行为劫持",
+     "en": "Behavioral Hijacking of World Models",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.04135"
+    },
+    {
+     "title": "循环语言模型的缩放",
+     "en": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+     "metric": "2 赞",
+     "url": "https://huggingface.co/papers/2612.13385"
+    },
+    {
+     "title": "时间视频基准有多少不需要看视频",
+     "en": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+     "metric": "2 赞",
+     "url": "https://huggingface.co/papers/2612.11940"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#e11d48",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "黄仁勋：英伟达将“保留所有权”以遏制芯片走私",
+     "en": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+     "title": "Google 工程师辞职，称 AI 发展“鲁莽”",
+     "en": "Google engineer resigns over 'reckless pace of AI development'",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+     "title": "Nscale 为 Anthropic 建的数据中心搁置",
+     "en": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "title": "Hawley 提出数据中心暂停法案",
+     "en": "Senator Hawley introduces a data center moratorium bill",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    },
+    {
+     "title": "Google 新 Gemini 转录模型内置进 app",
+     "en": "Google's new Gemini transcription models are built right into the app",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2563eb",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "突发：黄仁勋年薪降至 1 美元，奖金与新股票激励停发",
+     "en": "—",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516403.html"
+    },
+    {
+     "title": "微软 CEO 长文：光往数据中心塞天才，建不起前沿经济体",
+     "en": "—",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516185.html"
+    },
+    {
+     "title": "信通院全球大模型测试：代码能力前十仅 MiniMax M4 来自国内",
+     "en": "—",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516148.html"
+    },
+    {
+     "title": "GPT-6.3 和 Sonnet 5.6 双双偷跑",
+     "en": "—",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/515954.html"
+    },
+    {
+     "title": "国产触觉灵巧操作模型全栈开源",
+     "en": "—",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516393.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "数码资讯",
+   "color": "#dc2626",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Meta 新 AI 扫描大脑还原画面和声音",
+     "en": "—",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/040/212.htm"
+    },
+    {
+     "title": "Android 17 定下 2029 年抗量子安全目标",
+     "en": "—",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/040/214.htm"
+    },
+    {
+     "title": "谷歌发布 2 款 Gemini 转录模型",
+     "en": "—",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/040/207.htm"
+    },
+    {
+     "title": "苹果 HomeView 27.3 新增第三方 AI 应用支持",
+     "en": "—",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/040/205.htm"
+    },
+    {
+     "title": "OpenAI 扩充 IPO 筹备团队",
+     "en": "—",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/040/211.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#9b1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Cloudflare 1.1.1.1 退出比利时",
+     "en": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+     "metric": "62 分",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+     "title": "libexpat 与 Sorona.xyz 不是一伙",
+     "en": "libexpat and Sorona.xyz are not on the same team",
+     "metric": "54 分",
+     "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/"
+    },
+    {
+     "title": "orjson 未修补的严重漏洞",
+     "en": "Unpatched critical vulnerabilities in orjson",
+     "metric": "34 分",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+     "title": "x86-64 级别与硬件不符",
+     "en": "The x86-64 levels do not match the hardware",
+     "metric": "34 分",
+     "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/"
+    },
+    {
+     "title": "入境系统的“上帝模式”",
+     "en": "God Mode at the Border",
+     "metric": "17 分",
+     "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "算力与规矩",
+   "kicker": "数据中心的账，正在被各方重新算",
+   "items": [
+    {
+     "title": "Nscale 为 Anthropic 建的数据中心被搁置",
+     "note": "TechCrunch 称受英伟达紧缩拖累，细节待核。",
+     "src": "TechCrunch",
+     "metric": "12-10",
+     "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+     "title": "Hawley 提出数据中心暂停法案",
+     "note": "TechCrunch 称这是共和党议员的首份。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+    },
+    {
+     "title": "微软 CEO 长文：光塞天才建不起前沿经济体",
+     "note": "据量子位，文章暗指 Anthropic 的叙事，属转述。",
+     "src": "量子位",
+     "metric": "12-09",
+     "url": "https://www.qbitai.com/2026/12/516185.html"
+    },
+    {
+     "title": "Cloudflare 称被迫让 1.1.1.1 退出比利时",
+     "note": "HN 1068 分；原因以 Cloudflare 原文为准。",
+     "src": "Cloudflare 博客",
+     "metric": "12-10",
+     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    }
+   ]
+  },
+  {
+   "name": "智能体落地",
+   "kicker": "智能体在往浏览器、短信和电话里钻",
+   "items": [
+    {
+     "title": "Google 工程师 Klingner 公开辞职",
+     "note": "辞职信称 Google 违背不做 AI 武器的承诺，一面之词。",
+     "src": "TechCrunch",
+     "metric": "12-10",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+     "title": "Chrome 里的 Gemini 可自动套用已存技能",
+     "note": "TechCrunch 报道，Chrome 开始自己挑技能干活。",
+     "src": "TechCrunch",
+     "metric": "12-10",
+     "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+    },
+    {
+     "title": "AgentPhone 融资 450 万美元造 AI 电话号",
+     "note": "让 AI agent 拥有自己的电话号码，TechCrunch 报道。",
+     "src": "TechCrunch",
+     "metric": "12-09",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    },
+    {
+     "title": "Instinct 的 AI agent 进驻 Google 短信",
+     "note": "走 RCS 通道，TechCrunch 简讯。",
+     "src": "TechCrunch",
+     "metric": "12-10",
+     "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    }
+   ]
+  },
+  {
+   "name": "模型与科研",
+   "kicker": "语音、结构生物学与抗量子",
+   "items": [
+    {
+     "title": "Google 发布两款 Gemini 转录模型",
+     "note": "据 IT之家，可处理 8 小时录音，逐词带时间戳。",
+     "src": "IT之家",
+     "metric": "12-11",
+     "url": "https://www.ithome.com/1/040/207.htm"
+    },
+    {
+     "title": "DeepMind 发布 AlphaFold Kinome",
+     "note": "哈萨比斯称 1.5 亿多个预测免费开放。",
+     "src": "DeepMind",
+     "metric": "12-10",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+     "title": "Android 17 定下 2029 年抗量子目标",
+     "note": "据 IT之家，谷歌要让抗量子成安卓标配。",
+     "src": "IT之家",
+     "metric": "12-11",
+     "url": "https://www.ithome.com/1/040/214.htm"
+    },
+    {
+     "title": "通义开源 Qwen-SVG",
+     "note": "HN 616 分，QwenLM 的 SVG 相关开源仓库。",
+     "src": "GitHub",
+     "metric": "12-10",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "英伟达把走私问题变成资产管理问题：芯片不卖断，才管得住去向。这是供应商自己的承诺，落地要看检查怎么做。",
+  "据作者，GitLab 的做法在修改前没有关闭开关。agent 越来越多替人读网页，平台往页面里塞话，等于往别人的工作流里塞指令。",
+  "Meta 的结果要读两遍：大意还原得不错，细节靠生成模型补全。离读心还远，但隐私话题已经绕不开。"
+ ],
+ "xhs": {
+  "title": "英伟达管芯片，GitLab 藏指令",
+  "cover": "芯片要登记\n页面藏指令\n读心有边界",
+  "deck": "芯片、页面、脑信号",
+  "intro": "今天三件事：英伟达称将保留云端系统所有权来防芯片走私；有开发者披露 GitLab 在议题页里藏了写给 AI agent 的指令；Meta 发布脑感知解码器，能从 30 秒脑扫描还原电影大意。",
+  "oneliner": "规矩正在落到芯片、网页和大脑这些具体的载体上。",
+  "closing": "让 AI agent 替你读网页，你愿意它同时听平台的话吗？",
+  "tags": [
+   "人工智能",
+   "英伟达",
+   "黄仁勋",
+   "GitLab",
+   "提示注入",
+   "AI安全",
+   "Meta",
+   "脑机接口",
+   "科技资讯",
+   "AI日报"
+  ]
+ },
+ "sources": [
+  "The Verge",
+  "作者博客 / GitLab",
+  "Meta 论文仓库",
+  "TechCrunch",
+  "IT之家",
+  "量子位",
+  "DeepMind",
+  "Cloudflare 博客",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "Lobsters"
+ ]
+}

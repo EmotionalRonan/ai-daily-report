@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-10｜比调度，比追赶，比账本**（Gemini minis、开源 Kimi 追平 Mythos 5、OpenAI 用电用水）· [网页](reports/2026-12-10/index.html) · 公众号 reports/2026-12-10/wechat/ · 小红书 reports/2026-12-10/xhs/
+- **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/
 - **2026-11-21｜成果越大，越要有人验证**（黎曼猜想证明声明、Signal 挡 AI、Frostbite 自述）· [网页](reports/2026-11-21/index.html) · 公众号 reports/2026-11-21/wechat/ · 小红书 reports/2026-11-21/xhs/
 - **2026-11-18｜GPT-6.2 上线，英伟达交出千亿季报**（GPT-6.2 Astra 与 Sol、英伟达 Q3、Anthropic 持股）· [网页](reports/2026-11-18/index.html) · 公众号 reports/2026-11-18/wechat/ · 小红书 reports/2026-11-18/xhs/

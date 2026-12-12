@@ -10,6 +10,7 @@
 
 ## 最新一期
 
+- **2026-12-12｜听懂视频，风险存疑，登记有边界**（GPT-6.3 Astra、Anthropic 风险更新、TRACE 法案）· [网页](reports/2026-12-12/index.html) · 公众号 reports/2026-12-12/wechat/ · 小红书 reports/2026-12-12/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/
 - **2026-11-21｜成果越大，越要有人验证**（黎曼猜想证明声明、Signal 挡 AI、Frostbite 自述）· [网页](reports/2026-11-21/index.html) · 公众号 reports/2026-11-21/wechat/ · 小红书 reports/2026-11-21/xhs/

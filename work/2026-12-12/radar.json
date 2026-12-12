@@ -1,0 +1,504 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Amodei 想用 TRACE 法案消灭开源大模型？（博文标题，说法待核）",
+     "en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "metric": "1758 分",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "time": "12-10",
+     "what": "作者质疑 Anthropic 与 TRACE 法案的关系；法案由两位众议员提出，博文因果为作者观点"
+    },
+    {
+     "title": "OpenAI 发布 GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra",
+     "metric": "975 分",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "time": "12-11",
+     "what": "原生理解音频和视频，新增持续模式"
+    },
+    {
+     "title": "OpenFace：开源 AI 模型的永久档案库",
+     "en": "OpenFace – A permanent archive for open-source AI models",
+     "metric": "847 分",
+     "url": "https://openface.co/",
+     "time": "12-11",
+     "what": "在 TRACE 法案争议下出现的模型备份站"
+    },
+    {
+     "title": "DeepSeek 据称考虑 2500 亿美元估值上市，最早 2 月递表",
+     "en": "DeepSeek weighs $250B IPO, filing by February",
+     "metric": "457 分",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+     "time": "12-10",
+     "what": "路透援引知情人士，原文需订阅，待核"
+    },
+    {
+     "title": "Claude 怀疑用户在去 Kindle 书籍 DRM，自行中止任务",
+     "en": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+     "metric": "297 分",
+     "url": "https://twitter.com/jcenters/status/2131159012800626885",
+     "time": "12-11",
+     "what": "用户帖，单一来源"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区热议",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "自由 Adobe 复刻作者发布开源 Excel、PowerPoint",
+     "en": "Creator of free Adobe clones unveils open-source Office apps",
+     "metric": "1481 赞",
+     "url": "https://www.tomshardware.com/software/microsoft-office/creator-of-free-adobe-clones-unveils-open-source-microsoft-office-excel-powerpoint-and-word-replications-autodesk-tools-and-other-subscription-based-services-may-come-next",
+     "time": "往期已出",
+     "what": "往期热帖，仍在榜"
+    },
+    {
+     "title": "在 Claude 里跑通 Sonnet 级本地模型的那一天",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "12-11",
+     "what": "r/ClaudeAI 讨论"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-11",
+     "what": "用户经验帖"
+    },
+    {
+     "title": "RTX 5090 卖到 5000 美元：AI 公司成托盘买游戏卡",
+     "en": "Here's why RTX 5090 costs $5,000",
+     "metric": "463 赞",
+     "url": "https://videocardz.com/newz/heres-why-rtx-5090-costs-5000-ai-firms-are-buying-gaming-gpus-by-the-pallet",
+     "time": "往期已出",
+     "what": "往期热帖"
+    },
+    {
+     "title": "10–16GB 显存能跑的模型排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "12-11",
+     "what": "LocalLLaMA 社区榜单"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "社交热帖",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "Google 14 年老员工 Klingner 公开辞职：公司违背不做自主武器 AI 的承诺",
+     "en": "Jeff Klingner resigns from Google",
+     "metric": "超 30 万浏览（据 NDTV）",
+     "url": "https://x.com/JeffSchmeff/status/2131039387773440484",
+     "time": "12-10",
+     "what": "TechCrunch 同日报道，附公开信 whyileftgoogle.ai"
+    },
+    {
+     "title": "Instinct 创始人：Meta 将于 12 月 14 日把它赶出 WhatsApp（欧盟、巴西、土耳其除外）",
+     "en": "Instinct leaves WhatsApp Dec 14",
+     "metric": "—",
+     "url": "https://x.com/noahrshinn/status/2131117076299579729",
+     "time": "12-10",
+     "what": "TechCrunch、Engadget 已跟进"
+    },
+    {
+     "title": "Claude Duet 取消候补，全量上线",
+     "en": "Claude Duet drops waitlist",
+     "metric": "Anthropic 员工帖 17.2 万浏览（据 aitimeline 转述）",
+     "url": "https://aitimeline.news/en/English-Topics/2026-12-11-X%E8%8B%B1%E6%96%87%E7%83%AD%E7%82%B9%E9%80%89%E9%A2%98%E7%AE%80%E6%8A%A5/",
+     "time": "12-11",
+     "what": "转述，待核"
+    },
+    {
+     "title": "Lunduke：TRACE 法案全文「可怕」",
+     "en": "Lunduke Journal on TRACE Act",
+     "metric": "1957 赞",
+     "url": "https://x.com/LundukeJournal",
+     "time": "12-10",
+     "what": "帖子措辞偏重，法案文本以议员办公室发布为准"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GH",
+   "items": [
+    {
+     "title": "elementalsouls/Claude-BugHunter",
+     "en": "Claude-BugHunter",
+     "metric": "+1,716 星",
+     "url": "https://github.com/elementalsouls/Claude-BugHunter",
+     "time": "12-11",
+     "what": "面向漏洞挖掘的 Claude Code 技能包，82 个技能"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "firecrawl",
+     "metric": "+915 星",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "time": "12-11",
+     "what": "给 agent 用的搜索与抓取层"
+    },
+    {
+     "title": "obra/superpowers",
+     "en": "superpowers",
+     "metric": "+788 星",
+     "url": "https://github.com/obra/superpowers",
+     "time": "12-11",
+     "what": "agent 技能框架与开发方法"
+    },
+    {
+     "title": "HKUDS/CLI-Anything",
+     "en": "CLI-Anything",
+     "metric": "+699 星",
+     "url": "https://github.com/HKUDS/CLI-Anything",
+     "time": "12-11",
+     "what": "让所有软件变成 agent 可调用的命令行"
+    },
+    {
+     "title": "jingyaogong/minimind",
+     "en": "minimind",
+     "metric": "+473 星",
+     "url": "https://github.com/jingyaogong/minimind",
+     "time": "12-11",
+     "what": "两小时从零训 64M 大模型"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热榜",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "扩散 Transformer 的 RL 后训练其实是激活操控",
+     "en": "RL Post-Training in Diffusion Transformers Is Activation Steering",
+     "metric": "20 票",
+     "url": "https://huggingface.co/papers/2611.26627",
+     "time": "12-11",
+     "what": "解释 RL 后训练在做什么"
+    },
+    {
+     "title": "语言模型可以改写自己的权重",
+     "en": "Language Models Can Rewrite Their Own Weights",
+     "metric": "19 票",
+     "url": "https://huggingface.co/papers/2611.21885",
+     "time": "12-11",
+     "what": "自我修改权重"
+    },
+    {
+     "title": "指令条件下过程视频的在线错误检测",
+     "en": "Online Mistake Detection in Instruction-Conditioned Procedural Video",
+     "metric": "12 票",
+     "url": "https://huggingface.co/papers/2611.25567",
+     "time": "12-11",
+     "what": "视频理解"
+    },
+    {
+     "title": "教视觉-语言-动作模型安全停下",
+     "en": "Teaching Vision-Language-Action Models to Stop Safely",
+     "metric": "9 票",
+     "url": "https://huggingface.co/papers/2611.26239",
+     "time": "12-11",
+     "what": "机器人安全"
+    },
+    {
+     "title": "SpecWM：把验证变成流式世界模型的修正",
+     "en": "SpecWM",
+     "metric": "7 票",
+     "url": "https://huggingface.co/papers/2611.26211",
+     "time": "12-11",
+     "what": "世界模型"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#7c3aed",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge·TC",
+   "items": [
+    {
+     "title": "OpenAI 称 GPT-6.3 Astra 原生理解视频与音频",
+     "en": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+     "metric": "The Verge 12-11",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "time": "12-11",
+     "what": "旗舰模型更新"
+    },
+    {
+     "title": "Instinct 在被 WhatsApp 移除前推出自己的 App",
+     "en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+     "metric": "TechCrunch 12-10",
+     "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+     "time": "12-10",
+     "what": "Meta 12 月 14 日起限制第三方 agent"
+    },
+    {
+     "title": "Google 工程师因「AI 研发节奏鲁莽」公开辞职",
+     "en": "Google engineer resigns over 'reckless pace of AI development'",
+     "metric": "TechCrunch 12-10",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+     "time": "12-10",
+     "what": "公开信 + X 发帖"
+    },
+    {
+     "title": "Google SynthID 检测器开始读取 C2PA 元数据",
+     "en": "Google's SynthID Detector is checking for C2PA metadata now",
+     "metric": "The Verge 12-11",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+     "time": "12-11",
+     "what": "AI 内容溯源"
+    },
+    {
+     "title": "「国有化」AI 的麻烦：研究员难过安全审查",
+     "en": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+     "metric": "TechCrunch 12-11",
+     "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+     "time": "12-11",
+     "what": "据 Axios，官员与 AI 公司在讨论"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#1d4ed8",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "开源社区骂开了！“开源模型下载要实名登记”",
+     "en": "TRACE Act 报道",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/516434.html",
+     "time": "12-11",
+     "what": "报道概括偏宽，细节以法案文本为准"
+    },
+    {
+     "title": "刚刚，Claude Duet 全量上线！Opus 5.5 原生，自带云电脑",
+     "en": "Claude Duet GA",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516403.html",
+     "time": "12-11",
+     "what": "待核（以 Anthropic 官方为准）"
+    },
+    {
+     "title": "刚刚，OpenAI 被曝解散了数学团队",
+     "en": "OpenAI math team reportedly disbanded",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516523.html",
+     "time": "12-11",
+     "what": "传闻，待核"
+    },
+    {
+     "title": "MiniMax 内部模型 MIM 向科研机构分级开放",
+     "en": "MiniMax MIM",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516558.html",
+     "time": "12-11",
+     "what": "国产模型动向"
+    },
+    {
+     "title": "暗讽 Dario！微软 CEO 长文：光往数据中心塞天才，建不起前沿经济体",
+     "en": "Microsoft CEO essay",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516185.html",
+     "time": "12-10",
+     "what": "观点文章"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码快讯",
+   "color": "#d32f2f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Anthropic CEO 阿莫迪百度经历曝光：简历险被筛，与吴恩达产生分歧最终离职",
+     "en": "Amodei's Baidu stint",
+     "metric": "日榜",
+     "url": "https://www.ithome.com/",
+     "time": "12-11",
+     "what": "人物八卦"
+    },
+    {
+     "title": "段永平：Claude 已经写了 99% 的代码",
+     "en": "Duan Yongping on Claude",
+     "metric": "日榜",
+     "url": "https://www.ithome.com/",
+     "time": "12-11",
+     "what": "个人观点"
+    },
+    {
+     "title": "英伟达将黄仁勋年薪降至 1 美元，2028 财年结束前无奖金",
+     "en": "Nvidia cuts Huang salary to $1",
+     "metric": "日榜",
+     "url": "https://www.ithome.com/",
+     "time": "近日",
+     "what": "公司公告"
+    },
+    {
+     "title": "小米 18 发布，5499 元起",
+     "en": "Xiaomi 18",
+     "metric": "日榜",
+     "url": "https://www.ithome.com/",
+     "time": "12-11",
+     "what": "手机新品"
+    },
+    {
+     "title": "红果短剧撤下“重生”“穿越”等入口",
+     "en": "—",
+     "metric": "日榜",
+     "url": "https://www.ithome.com/",
+     "time": "12-11",
+     "what": "内容监管"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8b1a1a",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "研究员向 AI 供应链植入 200 万个“金丝雀”，发现隐私泄漏",
+     "en": "Researcher plants 2m canaries into the AI supply chain",
+     "metric": "107 分",
+     "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+     "time": "11 月",
+     "what": "Ars Technica 报道"
+    },
+    {
+     "title": "阿里 RISC-V 开发板上的 NixOS 启动",
+     "en": "NixOS bring-up on an Alibaba RISC-V board",
+     "metric": "31 分",
+     "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/",
+     "time": "近日",
+     "what": "开发板"
+    },
+    {
+     "title": "GitHub Actions 接受无效 YAML",
+     "en": "GitHub Actions accepts invalid YAML",
+     "metric": "27 分",
+     "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
+     "time": "近日",
+     "what": "CI 细节"
+    },
+    {
+     "title": "关于 ATProto 程序员常见的错误认知",
+     "en": "Falsehoods Programmers Believe About ATProto",
+     "metric": "24 分",
+     "url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
+     "time": "近日",
+     "what": "协议科普"
+    },
+    {
+     "title": "Gliver 补全 Guix 桌面",
+     "en": "Gliver completes the Guix desktop",
+     "metric": "16 分",
+     "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
+     "time": "近日",
+     "what": "发行版"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "OpenAI 发布 GPT-6.3 Astra：原生听懂、看懂视频，新增持续模式",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "why": "官方页数据完整，Verge 交叉印证；HN 975 分",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Anthropic：内部 Model 7 触及自动化 AI 研发阈值，风险从“低”改为“不确定”",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "why": "官方风险更新 + PDF；多家媒体跟进；首次有实验室在正式文件里承认越线",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "TRACE 法案：对中国等“受关注实体”的开源模型下载实名登记（提案，未成法）",
+   "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+   "why": "HN 1758 分、社区炸锅，但流传说法比文本宽，需要澄清范围",
+   "pick": true,
+   "status": "一手(议员办公室新闻稿)，需对照法案 PDF"
+  },
+  {
+   "title": "Meta 12 月 14 日起把第三方通用 AI agent 赶出 WhatsApp，英国 CMA 已立案",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "why": "Meta 发言人向 Engadget 确认；AP 报 CMA 12-09 立案",
+   "pick": false,
+   "status": "一手(TechCrunch+Engadget)"
+  },
+  {
+   "title": "Google 工程师 Klingner 公开辞职",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+   "why": "本人公开信与 X 帖可核，但属个人立场",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "DeepSeek 考虑 2500 亿美元估值上市",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "why": "路透需订阅打不开，只有 HN 标题",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Google SynthID 检测器读取 C2PA",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "why": "重要性中等",
+   "pick": false,
+   "status": "一手(Verge)"
+  },
+  {
+   "title": "OpenAI 被曝解散数学团队",
+   "url": "https://www.qbitai.com/2026/12/516523.html",
+   "why": "仅量子位一家，无一手",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

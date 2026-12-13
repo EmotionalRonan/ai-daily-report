@@ -1,0 +1,553 @@
+{
+ "date": "2026-12-13",
+ "weekday": "周日",
+ "issue": 44,
+ "title": "证明待验，关停待法，扫描待票",
+ "subtitle": "OpenAI 数学手稿 / 加州 N-16-26 / STOP CSAM",
+ "lead": "OpenAI 称其内部模型写出 abc 与扩展黎曼猜想的证明，独立验证还没出现；加州州长令机构准备 AI 紧急关停，权力仍待立法；STOP CSAM 被指搭上国防授权法案，NDAA 本周在众议院受挫。",
+ "headlines": [
+  {
+   "title": "OpenAI 数学仓库新增 12 篇手稿，称证明 abc 与扩展黎曼猜想",
+   "body": "12 月 12 日，OpenAI 在公开的数学仓库新增 12 篇手稿，称由内部模型写成，含 abc 猜想、Schanuel 猜想和扩展黎曼猜想（含黎曼猜想本身）的证明，并附 Lean 形式化。仓库自己写明：并非所有结果都有 Lean 证明。",
+   "why": "目前只有 OpenAI 自述。12 月 7 日就有数学家称用 Claude 拿到其中部分问题的结果；我们没有看到独立验证的报道，现在还不能算“已证明”。",
+   "source": "OpenAI math 仓库",
+   "url": "https://github.com/openai/math/blob/main/history.md",
+   "image_skip": "原文页只有 GitHub 通用仓库卡片（仓库名和星数），与证明内容无关"
+  },
+  {
+   "title": "加州州长签行政令：为 AI 紧急关停和自我改进上限做准备",
+   "body": "12 月 11 日，加州州长 Newsom 签署行政令 N-16-26，要求州机构起草紧急关停危险 AI 模型的指引、拟定开发商应披露的“自动化 AI 研发”指标，并在 72 小时内启动弱加密的退役。令只约束州机构，关停权还要等新法授权。",
+   "why": "这份令不能关停任何模型，真正的权力要等立法。值得看的是“递归自我改进”被正式写进政府文件，和上周 Anthropic 自报内部模型触及自动化研发门槛是同一条线。",
+   "source": "加州州长办公室",
+   "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
+    "credit": "加州州长办公室",
+    "w": 1280,
+    "h": 720
+   }
+  },
+  {
+   "title": "STOP CSAM 法案被指塞进国防授权法案，NDAA 本周在众议院受挫",
+   "body": "12 月 11 日，密码学家 Matthew Green 发文称，STOP CSAM 法案被整体塞进 2027 财年国防授权法案（NDAA），会取消平台责任豁免，逼云服务商扫描加密内容。Verge 报道：NDAA 本周在众议院以 197 比 224 未通过，规则委员会下周重议。",
+   "why": "“会强制扫描”是 Green 对法案文本的判断，我们没有逐条核对 4110 页的 NDAA。已核实的是 NDAA 因 FISA 702 之争受挫，这不等于 STOP CSAM 被否。",
+   "source": "Matthew Green 博客 / The Verge",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://i0.wp.com/blog.cryptographyengineering.com/wp-content/uploads/2026/12/us_congress_02-1.jpg?fit=1200%2C900&ssl=1",
+    "credit": "Matthew Green 博客 / The Verge",
+    "w": 1200,
+    "h": 900
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Matthew Green：别让 STOP CSAM 法案搭 NDAA 的车",
+     "en": "Stop the STOP CSAM Act",
+     "metric": "871 分",
+     "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/"
+    },
+    {
+     "title": "OpenAI 的 abc 猜想论文（PDF）",
+     "en": "The abc conjecture [pdf]",
+     "metric": "452 分",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+     "title": "MediaTek 路由器 AP 驱动：WPA2/WPA3 认证绕过、SAE 密钥恢复",
+     "en": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+     "metric": "255 分",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+     "title": "TableTop-Beamer：给桌游做氛围投影映射",
+     "en": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+     "metric": "246 分",
+     "url": "https://github.com/McFredward/TableTop-Beamer"
+    },
+    {
+     "title": "Show HN：做一个点对点的“互联网”",
+     "en": "Show HN: Building a peer to peer \"internet\"",
+     "metric": "204 分",
+     "url": "https://github.com/plainprince/pwb"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "什么时候能在普通电脑上本地跑 Sonnet 级模型，那天会很疯狂",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/"
+    },
+    {
+     "title": "GTA 5、使命召唤 MW2、光环等已被移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo, and many other games have been ported to browser",
+     "metric": "820 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x38qz0/gta_5_modern_warfare_2_halo_and_many_other_games/"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/"
+    },
+    {
+     "title": "Chat 和 Cowork 推出新的 Projects，用户吐槽",
+     "en": "New Projects rolling out for Chat and Cowork, oh God Anthropic please don't",
+     "metric": "358 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/"
+    },
+    {
+     "title": "10–16GB 显存能跑的模型全排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Newsom 签署行政令：为危险 AI 模型准备紧急关停（转述）",
+     "en": "Newsom: I just signed an executive order… EMERGENCY SHUTOFFS for dangerous AI models",
+     "metric": "转述自 thequotetweet",
+     "url": "https://thequotetweet.substack.com/p/tweets-openai-ships-gpt-63-astra"
+    },
+    {
+     "title": "Sacks 称 Anthropic 金主网络“买下了华盛顿”，含记者（转述）",
+     "en": "Sacks: Anthropic and its donor network have bought Washington",
+     "metric": "发帖 12-12 10:41 ET",
+     "url": "https://ailately.com/rn"
+    },
+    {
+     "title": "Altman 的 GPT-6.3 Astra 发布帖以道歉开头，5 万赞（转述）",
+     "en": "GPT-6.3 Astra is here! Please forgive us for the last model.",
+     "metric": "5.0 万赞 / 310 万浏览",
+     "url": "https://ailately.com/articles/altmans-apology-post-draws-50000-likes"
+    },
+    {
+     "title": "Tibo：GPT-6.3 Astra 对“限时”指令反应好（转述）",
+     "en": "Tibo: GPT-6.3 Astra answers well to time-based constraints",
+     "metric": "1142 赞",
+     "url": "https://x.com/thsottiaux/status/2131634402371518654"
+    },
+    {
+     "title": "Claude 被曝拒绝帮 Anthropic 削弱 Fable 5（转述）",
+     "en": "Claude Mythos Preview refused to help nerf Fable 5",
+     "metric": "260 万浏览",
+     "url": "https://teapawt.net/warrenwhite123/status/2131587505673867681"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "firecrawl/firecrawl：给 agent 用的知识基础设施",
+     "en": "firecrawl/firecrawl",
+     "metric": "+915 星/日",
+     "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+     "title": "obra/superpowers：agent 技能框架与开发方法",
+     "en": "obra/superpowers",
+     "metric": "+788 星/日",
+     "url": "https://github.com/obra/superpowers"
+    },
+    {
+     "title": "HKUDS/CLI-Anything：让所有软件对 agent 原生",
+     "en": "HKUDS/CLI-Anything",
+     "metric": "+699 星/日",
+     "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+     "title": "mvanhorn/last30days-skill：跨 Reddit、X、HN 等调研任意话题",
+     "en": "mvanhorn/last30days-skill",
+     "metric": "+668 星/日",
+     "url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+     "title": "jingyaogong/minimind：两小时从零训出 64M 小模型",
+     "en": "jingyaogong/minimind",
+     "metric": "+473 星/日",
+     "url": "https://github.com/jingyaogong/minimind"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "扩散 Transformer 的强化学习后训练其实是激活操纵",
+     "en": "RL Post-Training in Diffusion Transformers Is Activation Steering",
+     "metric": "20 赞",
+     "url": "https://huggingface.co/papers/2611.26627"
+    },
+    {
+     "title": "语言模型能改写自己的权重",
+     "en": "Language Models Can Rewrite Their Own Weights",
+     "metric": "27 赞（榜单抓取时 19）",
+     "url": "https://huggingface.co/papers/2611.21885"
+    },
+    {
+     "title": "教视觉-语言-动作模型安全地停下",
+     "en": "Teaching Vision-Language-Action Models to Stop Safely",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2611.26239"
+    },
+    {
+     "title": "PAD：面向自动驾驶的策略感知数据估值",
+     "en": "PAD: Policy-Aware Data Valuation for Autonomous Driving",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2611.25604"
+    },
+    {
+     "title": "Squoosh Bench：在 318 个历史网站 A/B 测试上评估 UX-1",
+     "en": "Squoosh Bench: Evaluating UX-1 on 318 Historical Website A/B Tests",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2611.25200"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#7a3cff",
+   "url": "https://www.theverge.com/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "众议院 NDAA 表决失败，FISA 702 搭车延期暂时受挫",
+     "en": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+     "metric": "12-11",
+     "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa"
+    },
+    {
+     "title": "OpenAI 公布的水电数据没说到点子上",
+     "en": "OpenAI’s new water and power numbers are missing the big picture",
+     "metric": "12-12",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+     "title": "Warren 把矛头对准 AI 行业",
+     "en": "Elizabeth Warren is sharpening her knives for the AI industry",
+     "metric": "12-11",
+     "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+    },
+    {
+     "title": "Matic 要做带手臂的机器人",
+     "en": "Matic is making a robot with arms",
+     "metric": "12-11",
+     "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser"
+    },
+    {
+     "title": "Meta Muse Charm 评测：有点太可爱",
+     "en": "Meta’s Muse Charm is a little too cute",
+     "metric": "12-11",
+     "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "刚刚，OpenAI 被曝解散了数学团队",
+     "en": "刚刚，OpenAI被曝解散了数学团队",
+     "metric": "前天 13:29",
+     "url": "https://www.qbitai.com/2026/12/516523.html"
+    },
+    {
+     "title": "突发：黄仁勋年薪被降至 1 美元，奖金停发",
+     "en": "突发：黄仁勋年薪被降至1美元",
+     "metric": "前天 17:09",
+     "url": "https://www.qbitai.com/2026/12/516452.html"
+    },
+    {
+     "title": "Qwen-SVG：连声音都能 Coding 了",
+     "en": "Qwen-SVG离大谱，连声音都能Coding了",
+     "metric": "19 小时前",
+     "url": "https://www.qbitai.com/2026/12/516721.html"
+    },
+    {
+     "title": "国产 AI 视频模型实现 24 小时直播",
+     "en": "刚刚，国产AI视频模型实现24小时直播",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/516571.html"
+    },
+    {
+     "title": "谷歌新版 AlphaFold 模型发布",
+     "en": "谷歌新版AlphaFold模型发布",
+     "metric": "前天 22:12",
+     "url": "https://www.qbitai.com/2026/12/516661.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "OpenAI 称用内部模型解决多个数学难题，含广义黎曼猜想新证明",
+     "en": "OpenAI 称用内部模型解决多个数学难题，含广义黎曼猜想新证明",
+     "metric": "12-12 23:08",
+     "url": "https://www.ithome.com/1/041/063.htm"
+    },
+    {
+     "title": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+     "en": "吴恩达：警惕以 AI 安全之名打压开源竞争",
+     "metric": "12-12 23:17",
+     "url": "https://www.ithome.com/1/041/065.htm"
+    },
+    {
+     "title": "GitHub 公布 5 月安全事件调查：恶意 VS Code 扩展窃取凭证，约 4300 个内部仓库被盗",
+     "en": "GitHub 公布 5 月安全事件调查：恶意 VS Code 扩展窃取凭证，约 4300 个内部仓库被盗",
+     "metric": "12-12 14:49",
+     "url": "https://www.ithome.com/1/041/049.htm"
+    },
+    {
+     "title": "研究显示 AI 智能体会被游戏诱饵带偏，部分忘记攻击目标",
+     "en": "研究显示 AI 智能体会被游戏诱饵带偏，部分忘记攻击目标",
+     "metric": "12-12 23:37",
+     "url": "https://www.ithome.com/1/041/070.htm"
+    },
+    {
+     "title": "得州约三分之二拟建数据中心暂无客户，“幽灵”项目或推高电价",
+     "en": "得州约三分之二拟建数据中心暂无客户，“幽灵”项目或推高电价",
+     "metric": "12-12 23:25",
+     "url": "https://www.ithome.com/1/041/068.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#a40000",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "研究者向 AI 供应链植入 200 万个金丝雀，暴露隐私问题",
+     "en": "Researcher plants 2m canaries into the AI supply chain",
+     "metric": "107 分",
+     "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
+    },
+    {
+     "title": "阿里 RISC-V 开发板上启动 NixOS",
+     "en": "NixOS bring-up on an Alibaba RISC-V board",
+     "metric": "31 分",
+     "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/"
+    },
+    {
+     "title": "GitHub Actions 接受无效 YAML",
+     "en": "GitHub Actions accepts invalid YAML",
+     "metric": "27 分",
+     "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/"
+    },
+    {
+     "title": "关于 ATProto，程序员常有的错误认知",
+     "en": "Falsehoods Programmers Believe About ATProto",
+     "metric": "24 分",
+     "url": "https://reiver.link/atproto/falsehoods-programmers-believe/"
+    },
+    {
+     "title": "Gliver 补全 Guix 桌面",
+     "en": "Gliver completes the Guix desktop",
+     "metric": "16 分",
+     "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "数学与自我改进",
+   "kicker": "声称容易，验证要时间",
+   "items": [
+    {
+     "title": "HN：OpenAI 的 abc 论文 PDF 登上热榜",
+     "note": "手稿作者栏只写 OpenAI，无个人署名。",
+     "src": "Hacker News",
+     "metric": "452 分",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+     "title": "Alpöge 12 月 7 日称用 Claude 解出同类问题",
+     "note": "出自 OpenAI 仓库说明，原帖在 X，未单独核。",
+     "src": "OpenAI math 仓库",
+     "metric": "12-07",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "title": "论文：语言模型能改写自己的权重",
+     "note": "27B 模型在 490 道未见题上涨 6.6 点，论文自报。",
+     "src": "Hugging Face",
+     "metric": "27 赞",
+     "url": "https://huggingface.co/papers/2611.21885"
+    },
+    {
+     "title": "量子位称 OpenAI 解散了数学团队",
+     "note": "仅量子位报道，无一手出处，待核。",
+     "src": "量子位",
+     "metric": "12-11",
+     "url": "https://www.qbitai.com/2026/12/516523.html"
+    }
+   ]
+  },
+  {
+   "name": "安全与漏洞",
+   "kicker": "供应链和路由器，老问题换了新入口",
+   "items": [
+    {
+     "title": "GitHub：恶意扩展致 4300 个内部仓库被盗",
+     "note": "数字从 3800 上调；称未见客户数据被直接访问。",
+     "src": "IT之家",
+     "metric": "12-10",
+     "url": "https://www.ithome.com/1/041/049.htm"
+    },
+    {
+     "title": "Home Assistant 紧急修复 orjson 漏洞",
+     "note": "官方称未见被利用，旧版远程访问被暂停。",
+     "src": "Home Assistant",
+     "metric": "12-11",
+     "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+    },
+    {
+     "title": "MediaTek 路由器驱动被曝认证绕过",
+     "note": "未经协调披露，研究者称已查固件均未修，单一来源。",
+     "src": "oss-security",
+     "metric": "HN 255 分",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+     "title": "Sacks 称 Anthropic 金主网络“买下了华盛顿”",
+     "note": "X 帖一面之词，未核，据转述整理。",
+     "src": "X（转述）",
+     "metric": "12-12",
+     "url": "https://ailately.com/rn"
+    }
+   ]
+  },
+  {
+   "name": "监管与算力",
+   "kicker": "规则在多条线上同时收紧",
+   "items": [
+    {
+     "title": "NDAA 在众议院以 197 比 224 未通过",
+     "note": "主因是 FISA 702 之争，不是 AI 条款。",
+     "src": "The Verge",
+     "metric": "12-11",
+     "url": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa"
+    },
+    {
+     "title": "吴恩达：警惕以安全之名打压开源",
+     "note": "IT之家转述其上月斯坦福演讲，称这是监管俘获。",
+     "src": "IT之家",
+     "metric": "12-13",
+     "url": "https://www.ithome.com/1/041/065.htm"
+    },
+    {
+     "title": "OpenAI 称单次查询中位耗电 0.33 瓦时",
+     "note": "Verge 指出只算查询，不含训练和社区影响。",
+     "src": "The Verge",
+     "metric": "12-12",
+     "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+    },
+    {
+     "title": "得州约三分之二拟建数据中心暂无客户",
+     "note": "IT之家转述，数据来源待核。",
+     "src": "IT之家",
+     "metric": "12-12",
+     "url": "https://www.ithome.com/1/041/068.htm"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "OpenAI 这次最该学的是措辞：手稿、Lean 目录、README 里的“不是所有结果”都摆出来了，读者要做的只是等第三方。",
+  "Newsom 的令管不到任何一家实验室，但把“关停”和“自我改进指标”变成机构的待办，后面的立法就有了现成的施工队。",
+  "STOP CSAM 的争议不在目的，在手段：谁来写扫描规则、规则公不公开，Green 的担心就落在这里。"
+ ],
+ "xhs": {
+  "title": "证明待验，关停待法，扫描待票",
+  "cover": "证明待验\n关停待法\n扫描待票",
+  "deck": "OpenAI·加州·国会",
+  "intro": "今天三件事：OpenAI 数学仓库新增 12 篇手稿，称证明了 abc 和扩展黎曼猜想；加州州长签令，要求机构准备 AI 紧急关停；STOP CSAM 法案被指搭上国防授权法案。三件事都还差一步：验证、立法、表决。",
+  "oneliner": "声明很响，但验证、立法和表决都还在后面。",
+  "closing": "如果一个数学证明要等 Lean 和同行来验，你愿意先相信 OpenAI 的哪一部分？",
+  "tags": [
+   "人工智能",
+   "OpenAI",
+   "数学",
+   "黎曼猜想",
+   "AI安全",
+   "加州",
+   "隐私",
+   "加密",
+   "科技资讯",
+   "AI日报"
+  ]
+ },
+ "sources": [
+  "OpenAI",
+  "加州州长办公室",
+  "Matthew Green",
+  "The Verge",
+  "IT之家",
+  "Home Assistant",
+  "oss-security",
+  "量子位",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "Lobsters"
+ ]
+}

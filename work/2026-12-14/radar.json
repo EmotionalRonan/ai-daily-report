@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "AI 辅助发现阿尔茨海默论文里的重复图片",
+     "en": "I found re-used images in Alzheimer's papers",
+     "metric": "713 分",
+     "url": "https://science.caseyhandmer.com/alzheimers/",
+     "time": "12-12",
+     "what": "作者称用 AI 排查论文图片，发现重复使用"
+    },
+    {
+     "title": "AI agent 用 303 款显示器固件里的密钥破解 HDMI 的 HDCP 2.x",
+     "en": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+     "metric": "361 分",
+     "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+     "time": "12-10",
+     "what": "Vector 35 研究员让 AI agent 从公开固件里找出 12 把接收端私钥"
+    },
+    {
+     "title": "编译期检查的内存安全 C/C++",
+     "en": "Memory safe C and C++, checked at compile time",
+     "metric": "336 分",
+     "url": "https://safe-c-project.github.io/",
+     "time": "12-13",
+     "what": "一个给 C/C++ 加编译期内存安全检查的项目"
+    },
+    {
+     "title": "AI 每 15 天写出一个公开互联网的文字量",
+     "en": "AI is writing the equivalent of the public internet every 15 days",
+     "metric": "299 分",
+     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+     "time": "11-14",
+     "what": "SID 研究团队估算 2026 年 LLM 输出 token 的体量（估算，非实测）"
+    },
+    {
+     "title": "给 M4 Mac 的 Linux：Vulkan 1.4，Gravity Linux 发布",
+     "en": "Linux for M4 Macs with Vulkan 1.4; Gravity Linux Release",
+     "metric": "285 分",
+     "url": "https://gravitylinux.org/blog/m4-release/",
+     "time": "12-13",
+     "what": "Gravity Linux 放出 M4 Mac 的 alpha 版"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Karpathy 拆解模型能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x3gsc4/andrej_karpathy_breaks_down_the_capability_gap/",
+     "time": "12-13",
+     "what": "r/singularity 当日热帖，转述 Karpathy 的观点"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-13",
+     "what": "用户晒用 Claude 做反编译与移植"
+    },
+    {
+     "title": "RTX 5090 卖到 5000 美元：AI 公司成托盘买游戏卡",
+     "en": "Here's why RTX 5090 costs $5,000: AI firms are buying gaming GPUs by the pallet",
+     "metric": "463 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x37tg6/heres_why_rtx_5090_costs_5000_ai_firms_are_buying/",
+     "time": "12-13",
+     "what": "LocalLLaMA 讨论显卡价格"
+    },
+    {
+     "title": "Chat 与 Cowork 推出新 Projects，用户吐槽",
+     "en": "New Projects rolling out for Chat and Cowork, oh God Anthropic please don't",
+     "metric": "358 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+     "time": "12-13",
+     "what": "Claude 用户对新 Projects 的反应"
+    },
+    {
+     "title": "10–16GB 显存能跑的模型排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "12-13",
+     "what": "本地部署选型帖"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "GPT-6.3 Astra 的“视频”其实是写代码、调 Blender 渲出来的（转述）",
+     "en": "levelsio: it literally just generated a video in Blender",
+     "metric": "41 万浏览",
+     "url": "https://aitimeline.news/en/English-Topics/2026-12-13-X%E8%8B%B1%E6%96%87%E7%83%AD%E7%82%B9%E9%80%89%E9%A2%98%E7%AE%80%E6%8A%A5/",
+     "time": "12-12",
+     "what": "AI Timeline 汇总，官方文档称模型只输出文本"
+    },
+    {
+     "title": "Tibo：GPT-6.3 Astra 的 3 倍用量是永久的（转述）",
+     "en": "Tibo: The 3X is permanent on GPT-6.3 Astra",
+     "metric": "17 万浏览 / 5492 赞",
+     "url": "https://fourweekmba.com/ai-openai-says-gpt-6-3-astra-s-3x-usage-boost-is-permanent/",
+     "time": "12-13",
+     "what": "FourWeekMBA 转述 OpenAI Codex 负责人的帖子"
+    },
+    {
+     "title": "Claude 把 bug 归咎于“内存不好”，开发者发现它说对了",
+     "en": "Claude blamed the bug on 'bad memory'. It was right",
+     "metric": "2164 赞",
+     "url": "https://x.com/dwkos/status/2131660830714343908",
+     "time": "12-12",
+     "what": "开发者 @dwkos 的段子"
+    },
+    {
+     "title": "傅盛：GPT-6.3 五分钟做出网页版单机《王者荣耀》（转述）",
+     "en": "FuSheng: GPT-6.3 built a web version in 5 minutes",
+     "metric": "21.6 万浏览",
+     "url": "https://xzhishu.com/tweets/9118934e-0e5d-44db-b2ff-9f493fb65d07",
+     "time": "12-12",
+     "what": "中文 X 24 小时热推第 3，IT之家同日跟进"
+    },
+    {
+     "title": "Vitalik：以太坊若被 AI 攻破，净资产约损失 90%（转述，待核）",
+     "en": "Whale Insider: Vitalik says net worth would drop ~90%",
+     "metric": "660 赞",
+     "url": "https://ailately.com/rn",
+     "time": "12-13",
+     "what": "二手转述，未找到原帖"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "cursor/plugins：Cursor 插件规范与官方插件",
+     "en": "cursor/plugins",
+     "metric": "+294 星/日",
+     "url": "https://github.com/cursor/plugins",
+     "time": "12-14",
+     "what": "Cursor 插件规范"
+    },
+    {
+     "title": "cathrynlavery/diagram-design：给各类 coding agent 的图表设计技能",
+     "en": "cathrynlavery/diagram-design",
+     "metric": "+518 星/日",
+     "url": "https://github.com/cathrynlavery/diagram-design",
+     "time": "12-14",
+     "what": "编辑风格图表设计技能"
+    },
+    {
+     "title": "google-labs-code/stitch-skills：Stitch MCP 技能库",
+     "en": "google-labs-code/stitch-skills",
+     "metric": "+494 星/日",
+     "url": "https://github.com/google-labs-code/stitch-skills",
+     "time": "12-14",
+     "what": "Agent Skills 库"
+    },
+    {
+     "title": "mjmirza/app-store-compliance：避开应用商店审核被拒",
+     "en": "mjmirza/app-store-compliance",
+     "metric": "+621 星/日",
+     "url": "https://github.com/mjmirza/app-store-compliance",
+     "time": "12-14",
+     "what": "提交前检查手册"
+    },
+    {
+     "title": "toeverything/AFFiNE：Notion 与 Miro 之外的知识库",
+     "en": "toeverything/AFFiNE",
+     "metric": "+542 星/日",
+     "url": "https://github.com/toeverything/AFFiNE",
+     "time": "12-14",
+     "what": "开源知识库"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "扩散 Transformer 的 RL 后训练其实是激活转向",
+     "en": "RL Post-Training in Diffusion Transformers Is Activation Steering",
+     "metric": "20 赞",
+     "url": "https://huggingface.co/papers/2611.26627",
+     "time": "11 月",
+     "what": "论文"
+    },
+    {
+     "title": "语言模型可以改写自己的权重",
+     "en": "Language Models Can Rewrite Their Own Weights",
+     "metric": "19 赞",
+     "url": "https://huggingface.co/papers/2611.21885",
+     "time": "11 月",
+     "what": "论文"
+    },
+    {
+     "title": "指令条件下程序性视频的在线错误检测",
+     "en": "Online Mistake Detection in Instruction-Conditioned Procedural Video",
+     "metric": "12 赞",
+     "url": "https://huggingface.co/papers/2611.25567",
+     "time": "11 月",
+     "what": "论文"
+    },
+    {
+     "title": "教视觉-语言-动作模型安全停下",
+     "en": "Teaching Vision-Language-Action Models to Stop Safely",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2611.26239",
+     "time": "11 月",
+     "what": "论文"
+    },
+    {
+     "title": "把 CPU 编译进 LLM 权重：零梯度精确电路",
+     "en": "A CPU Inside an LLM: Zero-Gradient Compilation of Exact Circuits into Pretrained Weights",
+     "metric": "7 赞",
+     "url": "https://huggingface.co/papers/2611.26450",
+     "time": "11 月",
+     "what": "论文"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "OpenAI 据报 11 月收入未达多数目标（WSJ，经 TechCrunch）",
+     "en": "OpenAI reportedly sees major revenue slowdown",
+     "metric": "TC 12-12",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "time": "12-12",
+     "what": "企业产品比目标低 42%，来源是 WSJ 报道，OpenAI 未证实"
+    },
+    {
+     "title": "Claude 用户最大的诉求是 AI 安全",
+     "en": "Claude users' biggest request is AI safety",
+     "metric": "TC 12-13",
+     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+     "time": "12-13",
+     "what": "TechCrunch 报道"
+    },
+    {
+     "title": "Google 可能暂停与数据标注公司 Mercor 的合作",
+     "en": "Google may have paused its work with data labeling startup Mercor",
+     "metric": "TC 12-12",
+     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "time": "12-12",
+     "what": "据报道"
+    },
+    {
+     "title": "前 OpenAI、Anthropic 安全人员转向立法者",
+     "en": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "metric": "TC 12-12",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "time": "12-12",
+     "what": "TechCrunch 报道"
+    },
+    {
+     "title": "研究者用游戏打乱进攻型 AI 的攻击",
+     "en": "Researchers derailed AI cyberattacks with video games",
+     "metric": "Verge 12-10",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "time": "12-10",
+     "what": "Tracebit 实验的媒体报道"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "仅 145 页论文！黎曼猜想被 OpenAI 用全新方法证明",
+     "en": "",
+     "metric": "量子位首页头条",
+     "url": "https://www.qbitai.com/2026/12/516751.html",
+     "time": "12-14",
+     "what": "量子位转述 OpenAI 手稿，独立验证见别处"
+    },
+    {
+     "title": "Qwen-SVG 离大谱，连声音都能 Coding 了",
+     "en": "",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/516721.html",
+     "time": "12-14",
+     "what": "模型动态"
+    },
+    {
+     "title": "京东这个 Personal Agent，已经进化到替我尽孝了",
+     "en": "",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/516677.html",
+     "time": "12-14",
+     "what": "产品动态"
+    },
+    {
+     "title": "GPT-6.3 Astra 发布：原生音视频，24 小时持续思考",
+     "en": "",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/",
+     "time": "12-13",
+     "what": "首页标题，文章页链接待核"
+    },
+    {
+     "title": "MiniMax 内部模型 MIM 向科研机构分级开放",
+     "en": "",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/",
+     "time": "12-12",
+     "what": "首页标题，文章页链接待核"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "冯骥直呼 GPT-6.3 Astra“惨绝人寰”",
+     "en": "",
+     "metric": "IT之家日榜",
+     "url": "https://www.ithome.com/1/041/099.htm",
+     "time": "12-13",
+     "what": "《黑神话》制作人评价"
+    },
+    {
+     "title": "傅盛：20 分钟做出《王者荣耀》，已全面换成 GPT-6.3",
+     "en": "",
+     "metric": "IT之家日榜",
+     "url": "https://www.ithome.com/1/041/165.htm",
+     "time": "12-13",
+     "what": "企业家自曝使用体验"
+    },
+    {
+     "title": "DeepSeek、Kimi、MiniMax 等与华为昇腾达成合作",
+     "en": "",
+     "metric": "IT之家日榜",
+     "url": "https://www.ithome.com/1/041/108.htm",
+     "time": "12-13",
+     "what": "国产大模型与昇腾"
+    },
+    {
+     "title": "OpenAI 详解 Codex 持续模式：Astra 可自主执行多步骤任务",
+     "en": "",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/080.htm",
+     "time": "12-13",
+     "what": "Codex 新模式"
+    },
+    {
+     "title": "IT早报 1214：多家大模型与华为昇腾合作；11 月国内手机出货同比降三成",
+     "en": "",
+     "metric": "IT之家早报",
+     "url": "https://www.ithome.com/1/041/277.htm",
+     "time": "12-14",
+     "what": "早报汇总"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "我的显示器把下载速度砍掉了 75%",
+     "en": "My Monitor Was Cutting My Download Speed by 75%",
+     "metric": "121 分",
+     "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
+     "time": "12-13",
+     "what": "显示器自带网口的坑"
+    },
+    {
+     "title": "给下一批 100 个 Rust GUI 的建议",
+     "en": "Advice for the next 100 Rust GUIs",
+     "metric": "35 分",
+     "url": "https://linebender.org/blog/next-100-guis/",
+     "time": "12-13",
+     "what": "Linebender 博客"
+    },
+    {
+     "title": "在阿里 RISC-V 开发板上点亮 NixOS",
+     "en": "NixOS bring-up on an Alibaba RISC-V board",
+     "metric": "31 分",
+     "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/",
+     "time": "12-13",
+     "what": "开发板移植记录"
+    },
+    {
+     "title": "GitHub Actions 接受非法 YAML",
+     "en": "GitHub Actions accepts invalid YAML",
+     "metric": "27 分",
+     "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
+     "time": "12-13",
+     "what": "TIL 短文"
+    },
+    {
+     "title": "ATProto 程序员常见的错误认知",
+     "en": "Falsehoods Programmers Believe About ATProto",
+     "metric": "24 分",
+     "url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
+     "time": "12-13",
+     "what": "博客"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "马里兰州长宣布紧急状态：AI 驱动的网络攻击打下失业保险系统",
+   "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+   "why": "州政府一手文件（新闻稿+行政令 01.01.2026.23）；AP 称至少 17 个州的失业系统受袭；AI 在其中的角色州政府称“AI 驱动”，NBC 称性质未知",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Tracebit：给进攻型 AI agent 路上放游戏，攻击少完成 21%、耗时 2.7 倍",
+   "url": "https://agentic.tracebit.com/agents-play-games",
+   "why": "厂商一手研究页，数字齐全（74 vs 65 次评估），Verge、BleepingComputer 等跟进；自带局限说明（厂商实验室环境、未独立复现）",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "AI agent 从 303 款显示器固件里挖出 12 把 HDCP 2.x 私钥",
+   "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+   "why": "研究者本人博客，HN 361 分；DCP 吊销列表为空，吊销会让合法显示器失去 4K 播放",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "OpenAI 据 WSJ 报道 11 月未达多数收入目标",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "why": "WSJ 付费墙，TechCrunch 转述；OpenAI 未证实",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "SID 研究：LLM 每 15 天写出相当于公开互联网的文字量",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "why": "HN 299 分，但发布于 11 月 14 日，且是估算，适合作专题",
+   "pick": false,
+   "status": "一手(估算)"
+  },
+  {
+   "title": "OpenAI 数学手稿通过 MIT 独立 Lean 检查（abc、Schanuel、ERH）",
+   "url": "https://www.bitdoze.com/news/2026-12-13/",
+   "why": "昨日头条的后续；仅见聚合站转述，未找到 MIT 一手页",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Wikimedia 称今年硬件预算 1300 万美元，因 AI 数据中心抢内存",
+   "url": "https://ai-news-daily.xyz/posts/ai-daily-digest-for-13-december-2026/",
+   "why": "仅聚合站转述，未找到基金会原文",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

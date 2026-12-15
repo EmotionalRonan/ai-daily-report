@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "DeepSeek-V4.1-Flash-1214 更新",
+     "en": "DeepSeek-v4.1-Flash-1214",
+     "metric": "1803 分",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "time": "12-14",
+     "what": "API 价格不变，新增自动电脑操作能力"
+    },
+    {
+     "title": "OpenAI 发布 Skydive",
+     "en": "Skydive",
+     "metric": "916 分",
+     "url": "https://openai.com/index/meet-skydive/",
+     "time": "12-14",
+     "what": "ChatGPT 桌面版语音/打字实时操作 Mac"
+    },
+    {
+     "title": "Antigravity CLI 为 25MB 日志写下 287GB",
+     "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+     "metric": "472 分",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+     "time": "11-18",
+     "what": "后台任务日志每秒整文件重写，磁盘写放大"
+    },
+    {
+     "title": "反对对开源模型做身份核查（TRACE 法案）",
+     "en": "Tell Congress: No ID Checks for Open Models",
+     "metric": "397 分",
+     "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
+     "time": "12-14",
+     "what": "倡导组织发起联署，往期已报"
+    },
+    {
+     "title": "Gemini Agent 发布",
+     "en": "Gemini Agent",
+     "metric": "367 分",
+     "url": "https://gemini.google/overview/agent/",
+     "time": "12-14",
+     "what": "Google 官网介绍免费的新 Gemini agent"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Andrej Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://www.reddit.com/r/singularity/",
+     "time": "12-14",
+     "what": "r/singularity 热帖（图片帖，内容待核）"
+    },
+    {
+     "title": "哪天能在普通电脑上本地跑 Sonnet 级模型就太疯狂了",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "12-14",
+     "what": "r/ClaudeAI 讨论本地模型"
+    },
+    {
+     "title": "GTA 5、COD 等大批游戏被 vibe coding 移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ported to browser",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/",
+     "time": "12-14",
+     "what": "r/singularity 转 Destructoid 报道"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-14",
+     "what": "用户体验帖，社区声称"
+    },
+    {
+     "title": "10–16GB 显存能跑的模型全排名",
+     "en": "Every model that can be run on 10/16GB VRAM ranked",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "12-14",
+     "what": "r/LocalLLaMA 榜单帖"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "OpenAI：Skydive 上线 ChatGPT",
+     "en": "You speak. Skydive does.",
+     "metric": "4.0 万赞",
+     "url": "https://x.com/OpenAI/status/2132557293476823050",
+     "time": "12-14",
+     "what": "OpenAI 官方帖，经 Ai Lately 汇总核对数字，转述"
+    },
+    {
+     "title": "DeepSeek Flash 新版：Terminal-Bench 4.1 得 61.1",
+     "en": "DeepSeek V4.1 Flash 1214",
+     "metric": "32 帖 · 480 万浏览",
+     "url": "https://offmedian.com/daily?date=2026-12-14",
+     "time": "12-14",
+     "what": "OffMedian 汇总，转述"
+    },
+    {
+     "title": "GPT-6.3 Astra：Plus/Pro/Business 用量为 GPT-6.2 的 3 倍",
+     "en": "GPT-6.3 Astra usage x3",
+     "metric": "21 帖 · 160 万浏览",
+     "url": "https://offmedian.com/daily?date=2026-12-14",
+     "time": "12-14",
+     "what": "转述，往期已有"
+    },
+    {
+     "title": "Claude 可按描述生成手机主屏小组件",
+     "en": "Claude builds custom Home Screen widgets",
+     "metric": "—",
+     "url": "https://testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+     "time": "12-14",
+     "what": "TestingCatalog 报道，Pro/Max/Ultra 测试版"
+    },
+    {
+     "title": "阿里 HappyWan 登顶 Artificial Analysis 六项视频榜",
+     "en": "HappyWan tops six video leaderboards",
+     "metric": "—",
+     "url": "https://aiaulis.com/en/numero/2026-12-14/",
+     "time": "12-14",
+     "what": "聚合站转述，待核"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "heygen-com/hyperframes",
+     "en": "heygen-com/hyperframes",
+     "metric": "+1,514",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "time": "12-15",
+     "what": "开源 AI 视频编辑器"
+    },
+    {
+     "title": "mksglu/context-mode",
+     "en": "mksglu/context-mode",
+     "metric": "+1,527",
+     "url": "https://github.com/mksglu/context-mode",
+     "time": "12-15",
+     "what": "让工具输出不占用 coding agent 上下文的本地插件"
+    },
+    {
+     "title": "KeygraphHQ/shannon",
+     "en": "KeygraphHQ/shannon",
+     "metric": "+673",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "time": "12-15",
+     "what": "面向 Web 应用和 API 的 AI 渗透测试"
+    },
+    {
+     "title": "NousResearch/hermes-agent",
+     "en": "NousResearch/hermes-agent",
+     "metric": "+671",
+     "url": "https://github.com/NousResearch/hermes-agent",
+     "time": "12-15",
+     "what": "会成长的 agent"
+    },
+    {
+     "title": "AlexsJones/llmfit",
+     "en": "AlexsJones/llmfit",
+     "metric": "+547",
+     "url": "https://github.com/AlexsJones/llmfit",
+     "time": "12-15",
+     "what": "一条命令查你的硬件能跑哪些模型"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "语言模型面对错误的 Lean 4 报告",
+     "en": "Language Models Under False Lean 4 Reports",
+     "metric": "1 赞",
+     "url": "https://huggingface.co/papers/2612.02471",
+     "time": "12-14",
+     "what": "研究模型被误导时的证明判断"
+    },
+    {
+     "title": "前沿语言模型的自我意识",
+     "en": "Self-Awareness in Frontier Language Models",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.18003",
+     "time": "12-14",
+     "what": "论文页热度最高"
+    },
+    {
+     "title": "EfficientJev：无数据的类型化决策加速",
+     "en": "EfficientJev",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.17597",
+     "time": "12-14",
+     "what": "论文"
+    },
+    {
+     "title": "ProbTraj：概率轨迹预测基准与后训练",
+     "en": "ProbTraj",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.12443",
+     "time": "12-14",
+     "what": "论文"
+    },
+    {
+     "title": "Σ-0：从任意演示学人形全身灵巧操作",
+     "en": "Σ-0",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.18396",
+     "time": "12-14",
+     "what": "论文"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "OpenAI 称 Skydive 让 ChatGPT 操作电脑比你还快",
+     "en": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "time": "12-14",
+     "what": "Verge 报道"
+    },
+    {
+     "title": "Perplexity 以 350 亿美元估值融资，英伟达参投",
+     "en": "Perplexity raises at $35 billion valuation",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "time": "12-14",
+     "what": "TechCrunch"
+    },
+    {
+     "title": "Google 新 Gemini agent 对标 Muse 和 Instinct",
+     "en": "Google's new Gemini agent takes on Muse and Instinct",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "time": "12-14",
+     "what": "TechCrunch"
+    },
+    {
+     "title": "出版商称 Meta 策划大规模扫描图书训练 AI",
+     "en": "Publishers say Meta planned book-scanning operation to train AI",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+     "time": "12-14",
+     "what": "Verge，诉讼文件披露"
+    },
+    {
+     "title": "苹果推迟 Siri Recap 和 Live Rewind",
+     "en": "Apple says Siri Recap and Live Rewind won't ship",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "time": "12-14",
+     "what": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "ChatGPT 负责人离职 OpenAI，被曝转投 Anthropic",
+     "en": "ChatGPT负责人离职OpenAI",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517110.html",
+     "time": "15 小时前",
+     "what": "量子位，据报道，待核"
+    },
+    {
+     "title": "OpenAI 好大的瓜，奥特曼又要失位 CEO 了…",
+     "en": "OpenAI好大的瓜",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516972.html",
+     "time": "21 小时前",
+     "what": "量子位，传闻"
+    },
+    {
+     "title": "刚刚，TRAE 上线 Agent Team",
+     "en": "刚刚，TRAE上线Agent Team",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517059.html",
+     "time": "16 小时前",
+     "what": "量子位"
+    },
+    {
+     "title": "2026 年度 AI 十大趋势发布",
+     "en": "2026年度AI十大趋势发布",
+     "metric": "量子位智库",
+     "url": "https://www.qbitai.com/2026/12/516918.html",
+     "time": "前天",
+     "what": "量子位智库"
+    },
+    {
+     "title": "Qwen-SVG：连声音都能 Coding",
+     "en": "Qwen-SVG离大谱",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516721.html",
+     "time": "首页",
+     "what": "量子位"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "OpenAI 推出 Skydive：语音操控电脑，比现有语音快 17 倍",
+     "en": "OpenAI 推出 Skydive",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/825.htm",
+     "time": "12-14",
+     "what": "IT之家"
+    },
+    {
+     "title": "谷歌发布 Gemini Agent，能帮你打电话买东西",
+     "en": "谷歌发布全新 AI 智能体 Gemini Agent",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/827.htm",
+     "time": "12-14",
+     "what": "IT之家"
+    },
+    {
+     "title": "Apple 智能中国首秀，阿里千问成关键伙伴",
+     "en": "iOS 27.3 推送",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/823.htm",
+     "time": "12-14",
+     "what": "IT之家"
+    },
+    {
+     "title": "快手可灵 Kling 4.5 Preview 发布",
+     "en": "快手可灵视频模型 Kling 4.5 Preview",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/808.htm",
+     "time": "12-14",
+     "what": "45 秒直出"
+    },
+    {
+     "title": "曝 Meta 试图扫描 2000 万册图书训练 AI",
+     "en": "或导致珍稀书籍被毁",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/830.htm",
+     "time": "12-14",
+     "what": "IT之家"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "没有家",
+     "en": "No home",
+     "metric": "82 分",
+     "url": "https://ethanmarcotte.com/wrote/no-home/",
+     "time": "12-14",
+     "what": "Lobsters 热榜"
+    },
+    {
+     "title": "像 1995 年那样写代码",
+     "en": "Let's Code Like It's 1995",
+     "metric": "55 分",
+     "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+     "time": "12-14",
+     "what": "HTML Hell 降临历"
+    },
+    {
+     "title": "一门没人要的语言",
+     "en": "A Language For Nobody",
+     "metric": "52 分",
+     "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+     "time": "12-13",
+     "what": "Armin Ronacher 博客"
+    },
+    {
+     "title": "立方根攻击",
+     "en": "Cube-root attacks",
+     "metric": "24 分",
+     "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+     "time": "12-14",
+     "what": "Project Bullrun 声明"
+    },
+    {
+     "title": "Oxide RFD 801：技术评审",
+     "en": "RFD 801 Technical Review at Oxide",
+     "metric": "13 分",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801",
+     "time": "12-14",
+     "what": "Oxide RFD"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "OpenAI Skydive：实时看屏幕、语音操控 Mac，响应快 17 倍",
+   "url": "https://openai.com/index/meet-skydive/",
+   "why": "一手官方页；HN 916、X 4 万赞；官方称任务耗时 11 分钟→约 2 分钟，准确率与旧版相近",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214：API 价格不变，加入自动电脑操作",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "why": "一手更新日志；HN 1803 分；Terminal Bench 4.1 得 61.1，OSWorld V2.1 无网子集 83.3",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Google 免费 Gemini agent：后台办事，发送/预订/付款前要确认",
+   "url": "https://gemini.google/overview/agent/",
+   "why": "一手官网；HN 367；美加澳韩先开放",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Antigravity CLI 日志重写 287GB（issue #1641）",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+   "why": "一手 issue；HN 472；多人复现至 1.5.30",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "Perplexity 350 亿美元估值融资，英伟达参投",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "why": "TC 报道，金额细节待读原文",
+   "pick": false,
+   "status": "二手"
+  },
+  {
+   "title": "Meta 被指策划扫描 2000 万册图书训练 AI",
+   "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "why": "Verge/IT之家同报，来自出版商诉讼文件，属指控",
+   "pick": false,
+   "status": "二手"
+  },
+  {
+   "title": "ChatGPT 负责人离职 OpenAI，被曝转投 Anthropic",
+   "url": "https://www.qbitai.com/2026/12/517110.html",
+   "why": "仅量子位等转述，未见官方确认",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Claude 可生成手机主屏小组件",
+   "url": "https://testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+   "why": "TestingCatalog 报道，Pro/Max/Ultra 测试版",
+   "pick": false,
+   "status": "二手"
+  }
+ ]
+}

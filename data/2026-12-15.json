@@ -1,0 +1,552 @@
+{
+ "date": "2026-12-15",
+ "weekday": "周二",
+ "issue": 46,
+ "title": "AI 抢着替你动鼠标",
+ "subtitle": "Skydive / DeepSeek Flash 1214 / Gemini agent",
+ "lead": "OpenAI 上线 Skydive，实时看屏幕、语音操控 Mac；DeepSeek 把电脑操作加进价格不变的 Flash；Google 推出免费的 Gemini agent，能后台办事、代打电话。三家都写明：发送、付款、删除前先问你。",
+ "headlines": [
+  {
+   "title": "OpenAI 推出 Skydive：ChatGPT 实时看屏幕、语音操控 Mac，称比旧版快 17 倍",
+   "body": "12 月 14 日，OpenAI 在 macOS 版 ChatGPT 里上线 Skydive：不再一张张截图，而是把桌面画面和语音实时送进模型，边说边做，随时可打断。官方称响应速度比旧版电脑操作快 17 倍，同类任务约 2 分钟完成，旧版要 11 分钟，准确率相近。",
+   "why": "仅限 Pro 和 Business Premium，欧盟、英国、瑞士暂不开放；Pro 100 套餐用满额度约每周 5 小时。发消息、永久删文件前会停几秒让你确认。速度数据为 OpenAI 自测。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+    "credit": "OpenAI",
+    "w": 1600,
+    "h": 900
+   }
+  },
+  {
+   "title": "DeepSeek-V4.1-Flash-1214：价格不变，加入自动电脑操作",
+   "body": "12 月 14 日，DeepSeek 把 V4.1 Flash 升到 1214 版，网页、App、API 同步换新，调用名与价格不变。官方称 Terminal Bench 4.1 得 61.1，OSWorld V2.1 无网子集得 83.3，可在 Claude Code 等框架操作电脑。",
+   "why": "分数均为官方自报，OSWorld 成绩来自 82 题的无网子集，口径与完整测试不同，尚待独立评测。官方还称新版靠并行工具调用缩短了任务耗时，输出长度与前代相近。",
+   "source": "DeepSeek API 文档",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "image_skip": "DeepSeek 更新日志页只有站点社交卡（logo），与这次更新无关"
+  },
+  {
+   "title": "Google 推出免费 Gemini agent：后台办事，发送、预订、付款前要你确认",
+   "body": "12 月 14 日，Google 在 Gemini 里新增“Agent”标签页，连接 Gmail、日历和云端硬盘，可在后台研究商品、读邮件、代打电话问店，锁屏后继续跑。美国、加拿大、澳大利亚、韩国的个人账号用户免费使用。",
+   "why": "官网称发送消息、改日程、预订和付款前都会请你确认；美加澳可代打电话，美国可用 Google Pay 结账。TechCrunch 吐槽 Google 的 agent 产品线互相重叠，难分清各自能干什么。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672",
+    "credit": "TechCrunch",
+    "w": 1200,
+    "h": 672
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "DeepSeek-V4.1-Flash-1214 更新",
+     "en": "DeepSeek-v4.1-Flash-1214",
+     "metric": "1803 分",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+     "title": "OpenAI 发布 Skydive",
+     "en": "Skydive",
+     "metric": "916 分",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "title": "Antigravity CLI 为 25MB 日志写下 287GB",
+     "en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+     "metric": "472 分",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+     "title": "反对对开源模型做身份核查（TRACE 法案）",
+     "en": "Tell Congress: No ID Checks for Open Models",
+     "metric": "397 分",
+     "url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
+    },
+    {
+     "title": "Gemini Agent 发布",
+     "en": "Gemini Agent",
+     "metric": "367 分",
+     "url": "https://gemini.google/overview/agent/"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Andrej Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://www.reddit.com/r/singularity/"
+    },
+    {
+     "title": "哪天能在普通电脑上本地跑 Sonnet 级模型就太疯狂了",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/"
+    },
+    {
+     "title": "GTA 5、COD 等大批游戏被 vibe coding 移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ported to browser",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/"
+    },
+    {
+     "title": "10–16GB 显存能跑的模型全排名",
+     "en": "Every model that can be run on 10/16GB VRAM ranked",
+     "metric": "热帖",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "OpenAI：Skydive 上线 ChatGPT",
+     "en": "You speak. Skydive does.",
+     "metric": "4.0 万赞",
+     "url": "https://x.com/OpenAI/status/2132557293476823050"
+    },
+    {
+     "title": "DeepSeek Flash 新版：Terminal-Bench 4.1 得 61.1",
+     "en": "DeepSeek V4.1 Flash 1214",
+     "metric": "32 帖 · 480 万浏览",
+     "url": "https://offmedian.com/daily?date=2026-12-14"
+    },
+    {
+     "title": "GPT-6.3 Astra：Plus/Pro/Business 用量为 GPT-6.2 的 3 倍",
+     "en": "GPT-6.3 Astra usage x3",
+     "metric": "21 帖 · 160 万浏览",
+     "url": "https://offmedian.com/daily?date=2026-12-14"
+    },
+    {
+     "title": "Claude 可按描述生成手机主屏小组件",
+     "en": "Claude builds custom Home Screen widgets",
+     "metric": "—",
+     "url": "https://testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
+    },
+    {
+     "title": "阿里 HappyWan 登顶 Artificial Analysis 六项视频榜",
+     "en": "HappyWan tops six video leaderboards",
+     "metric": "—",
+     "url": "https://aiaulis.com/en/numero/2026-12-14/"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "heygen-com/hyperframes",
+     "en": "heygen-com/hyperframes",
+     "metric": "+1,514",
+     "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+     "title": "mksglu/context-mode",
+     "en": "mksglu/context-mode",
+     "metric": "+1,527",
+     "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+     "title": "KeygraphHQ/shannon",
+     "en": "KeygraphHQ/shannon",
+     "metric": "+673",
+     "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+     "title": "NousResearch/hermes-agent",
+     "en": "NousResearch/hermes-agent",
+     "metric": "+671",
+     "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+     "title": "AlexsJones/llmfit",
+     "en": "AlexsJones/llmfit",
+     "metric": "+547",
+     "url": "https://github.com/AlexsJones/llmfit"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "语言模型面对错误的 Lean 4 报告",
+     "en": "Language Models Under False Lean 4 Reports",
+     "metric": "1 赞",
+     "url": "https://huggingface.co/papers/2612.02471"
+    },
+    {
+     "title": "前沿语言模型的自我意识",
+     "en": "Self-Awareness in Frontier Language Models",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.18003"
+    },
+    {
+     "title": "EfficientJev：无数据的类型化决策加速",
+     "en": "EfficientJev",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.17597"
+    },
+    {
+     "title": "ProbTraj：概率轨迹预测基准与后训练",
+     "en": "ProbTraj",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.12443"
+    },
+    {
+     "title": "Σ-0：从任意演示学人形全身灵巧操作",
+     "en": "Σ-0",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.18396"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "OpenAI 称 Skydive 让 ChatGPT 操作电脑比你还快",
+     "en": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "title": "Perplexity 以 350 亿美元估值融资，英伟达参投",
+     "en": "Perplexity raises at $35 billion valuation",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+     "title": "Google 新 Gemini agent 对标 Muse 和 Instinct",
+     "en": "Google's new Gemini agent takes on Muse and Instinct",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "title": "出版商称 Meta 策划大规模扫描图书训练 AI",
+     "en": "Publishers say Meta planned book-scanning operation to train AI",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    },
+    {
+     "title": "苹果推迟 Siri Recap 和 Live Rewind",
+     "en": "Apple says Siri Recap and Live Rewind won't ship",
+     "metric": "TC",
+     "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "ChatGPT 负责人离职 OpenAI，被曝转投 Anthropic",
+     "en": "ChatGPT负责人离职OpenAI",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517110.html"
+    },
+    {
+     "title": "OpenAI 好大的瓜，奥特曼又要失位 CEO 了…",
+     "en": "OpenAI好大的瓜",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516972.html"
+    },
+    {
+     "title": "刚刚，TRAE 上线 Agent Team",
+     "en": "刚刚，TRAE上线Agent Team",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517059.html"
+    },
+    {
+     "title": "2026 年度 AI 十大趋势发布",
+     "en": "2026年度AI十大趋势发布",
+     "metric": "量子位智库",
+     "url": "https://www.qbitai.com/2026/12/516918.html"
+    },
+    {
+     "title": "Qwen-SVG：连声音都能 Coding",
+     "en": "Qwen-SVG离大谱",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/516721.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "OpenAI 推出 Skydive：语音操控电脑，比现有语音快 17 倍",
+     "en": "OpenAI 推出 Skydive",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/825.htm"
+    },
+    {
+     "title": "谷歌发布 Gemini Agent，能帮你打电话买东西",
+     "en": "谷歌发布全新 AI 智能体 Gemini Agent",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/827.htm"
+    },
+    {
+     "title": "Apple 智能中国首秀，阿里千问成关键伙伴",
+     "en": "iOS 27.3 推送",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/823.htm"
+    },
+    {
+     "title": "快手可灵 Kling 4.5 Preview 发布",
+     "en": "快手可灵视频模型 Kling 4.5 Preview",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/808.htm"
+    },
+    {
+     "title": "曝 Meta 试图扫描 2000 万册图书训练 AI",
+     "en": "或导致珍稀书籍被毁",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/041/830.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "没有家",
+     "en": "No home",
+     "metric": "82 分",
+     "url": "https://ethanmarcotte.com/wrote/no-home/"
+    },
+    {
+     "title": "像 1995 年那样写代码",
+     "en": "Let's Code Like It's 1995",
+     "metric": "55 分",
+     "url": "https://www.htmhell.dev/adventcalendar/2026/11/"
+    },
+    {
+     "title": "一门没人要的语言",
+     "en": "A Language For Nobody",
+     "metric": "52 分",
+     "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"
+    },
+    {
+     "title": "立方根攻击",
+     "en": "Cube-root attacks",
+     "metric": "24 分",
+     "url": "https://projectbullrun.org/statements/20261214-cuberoot.html"
+    },
+    {
+     "title": "Oxide RFD 801：技术评审",
+     "en": "RFD 801 Technical Review at Oxide",
+     "metric": "13 分",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "电脑操作",
+   "kicker": "OpenAI 拼速度，DeepSeek 拼价格，Google 拼入口",
+   "items": [
+    {
+     "title": "Verge：OpenAI 称 Skydive 比你自己操作更快",
+     "note": "标题点明是 OpenAI 的说法，速度数据为官方自测。",
+     "src": "The Verge",
+     "metric": "12-14",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    },
+    {
+     "title": "Skydive 吃用量：Pro 500 默认档每周 25 小时",
+     "note": "最快档只够 2.7 小时，Pro 100 约 5 小时。",
+     "src": "OpenAI",
+     "metric": "12-14",
+     "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+     "title": "TC：Gemini agent 对标 Muse 和 Instinct",
+     "note": "在同一个对话串里转交上下文，TC 称产品线太乱。",
+     "src": "TechCrunch",
+     "metric": "12-14",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "title": "IT之家：Skydive 比现有语音功能快 17 倍",
+     "note": "IT之家写“语音功能”，OpenAI 原文比的是旧版电脑操作。",
+     "src": "IT之家",
+     "metric": "12-14",
+     "url": "https://www.ithome.com/1/041/825.htm"
+    }
+   ]
+  },
+  {
+   "name": "Agent 的账单",
+   "kicker": "能干活之后，成本和代价也跟着来",
+   "items": [
+    {
+     "title": "Antigravity CLI：25MB 日志写了 287GB",
+     "note": "issue 状态仍是 Todo，12-13 有人称 1.5.30 仍复现。",
+     "src": "GitHub",
+     "metric": "HN 472 分",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+     "title": "同一 issue：macOS 用户实测写放大约 46 倍",
+     "note": "用户 12-04 实测 9.6MB 输出写了约 446MB，单人测量。",
+     "src": "GitHub",
+     "metric": "12-04",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+     "title": "Perplexity 以 350 亿美元估值融资，英伟达参投",
+     "note": "金额未披露，CEO 称企业收入占 48%，出自其 LinkedIn。",
+     "src": "TechCrunch",
+     "metric": "12-14",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    },
+    {
+     "title": "Meta「Vellum」计划扫描至多 2000 万册书",
+     "note": "据诉讼文件，是否毁书不明，Meta 称属合理使用。",
+     "src": "The Verge",
+     "metric": "12-14",
+     "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+    }
+   ]
+  },
+  {
+   "name": "视频与本地",
+   "kicker": "视频模型继续拉长，本地模型还差一截",
+   "items": [
+    {
+     "title": "可灵 Kling 4.5 预览版：最长 45 秒直出",
+     "note": "会员先试，部分企业开放 API，正式版仍在迭代。",
+     "src": "IT之家",
+     "metric": "12-14",
+     "url": "https://www.ithome.com/1/041/808.htm"
+    },
+    {
+     "title": "r/ClaudeAI：想在普通电脑跑 Sonnet 级模型",
+     "note": "889 赞的愿望帖，不是技术进展。",
+     "src": "Reddit",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/"
+    },
+    {
+     "title": "llmfit：一条命令查你的硬件能跑哪些模型",
+     "note": "GitHub Trending 今日新增约 547 星。",
+     "src": "GitHub Trending",
+     "metric": "+547 星",
+     "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+     "title": "Claude 可按描述生成手机主屏小组件",
+     "note": "TestingCatalog 报道，Pro、Max、Ultra 测试版。",
+     "src": "TestingCatalog",
+     "metric": "12-14",
+     "url": "https://testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "Skydive 的 17 倍比的是 OpenAI 自家旧版，不是人。真正的变化是把截图循环换成了连续视频流。",
+  "DeepSeek 把电脑操作放进价格不变的 Flash 档，竞争点从“谁会用电脑”变成了“谁用得起”。",
+  "OpenAI 和 Google 都写明发送、付款、删除前要确认：速度越快，那几秒停顿越值钱。"
+ ],
+ "xhs": {
+  "title": "AI 开始替你动鼠标了",
+  "cover": "AI 开始\n替你动鼠标",
+  "deck": "电脑操作三家同台",
+  "intro": "今天三件事：OpenAI 上线 Skydive，实时看屏幕、语音操控 Mac；DeepSeek 的 Flash 新版加入电脑操作，价格不变；Google 推出免费的 Gemini agent，能后台办事、代打电话。",
+  "oneliner": "AI 动手越来越快，真正的功能是动手前那几秒的确认。",
+  "closing": "如果 AI 能替你操作电脑，你最想先交给它哪件事？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "OpenAI",
+   "Skydive",
+   "DeepSeek",
+   "Gemini",
+   "AI agent",
+   "科技资讯",
+   "电脑操作",
+   "大模型"
+  ]
+ },
+ "sources": [
+  "OpenAI",
+  "DeepSeek API 文档",
+  "TechCrunch",
+  "The Verge",
+  "IT之家",
+  "GitHub",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "Lobsters"
+ ]
+}

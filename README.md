@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-15｜AI 抢着替你动鼠标**（Skydive、DeepSeek Flash 1214、Gemini agent）· [网页](reports/2026-12-15/index.html) · 公众号 reports/2026-12-15/wechat/ · 小红书 reports/2026-12-15/xhs/
+- **2026-12-16｜守门的人今天很忙**（iOS 零日 hotd0g、AI-Hulud、英伟达停售对华芯片）· [网页](reports/2026-12-16/index.html) · 公众号 reports/2026-12-16/wechat/ · 小红书 reports/2026-12-16/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/

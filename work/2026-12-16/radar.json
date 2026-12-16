@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "研究员在 Apple 五个月没回应后公开 iOS 零日",
+     "en": "Researcher releases iOS zero-day after no response from Apple",
+     "metric": "1640 分",
+     "url": "https://github.com/lostfnm/hotd0g",
+     "time": "12-15",
+     "what": "iOS 15.0–27.3 RC 沙盒逃逸漏洞，PoC 已公开"
+    },
+    {
+     "title": "Ask HN：怎么才能不变笨",
+     "en": "Ask HN: How do I stop getting dumber",
+     "metric": "538 分",
+     "url": "https://news.ycombinator.com/item?id=50906074",
+     "time": "12-15",
+     "what": "讨论过度依赖 AI 后的能力退化"
+    },
+    {
+     "title": "循环工程的原则",
+     "en": "Principles of Loop Engineering",
+     "metric": "507 分",
+     "url": "https://jonathannen.com/principles-of-loop-engineering/",
+     "time": "12-15",
+     "what": "agent 编程的工程方法论长文"
+    },
+    {
+     "title": "OpenPilot 1.0",
+     "en": "OpenPilot 1.0",
+     "metric": "490 分",
+     "url": "https://blog.comma.ai/openpilot1.0/",
+     "time": "12-15",
+     "what": "comma.ai 驾驶辅助开源项目发布 1.0"
+    },
+    {
+     "title": "Go 团队：LLM 时代如何向 Go 贡献代码",
+     "en": "Go Contributions in the LLM Era",
+     "metric": "292 分",
+     "url": "https://go.dev/blog/llm-era",
+     "time": "12-14",
+     "what": "Go 要求贡献者先自审、能解释每一行"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/artificial：「网络真是离谱」",
+     "en": "The Internet is wild",
+     "metric": "2106 赞",
+     "url": "https://www.reddit.com/r/artificial/comments/1x36tu3/the_internet_is_wild/",
+     "time": "12-15",
+     "what": "梗图帖，无具体新闻"
+    },
+    {
+     "title": "r/singularity：GTA 5、使命召唤等游戏被移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ... ported to browser",
+     "metric": "820 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x38qz0/gta_5_modern_warfare_2_halo_and_many_other_games/",
+     "time": "12-15",
+     "what": "社区称借 AI 之力完成，待核"
+    },
+    {
+     "title": "r/ClaudeAI：Opus 5.5 做反编译与移植「离谱」",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-15",
+     "what": "用户经验帖"
+    },
+    {
+     "title": "r/ClaudeAI：Chat 和 Cowork 推出 Projects，吐槽",
+     "en": "New Projects rolling out for Chat and Cowork",
+     "metric": "358 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+     "time": "12-15",
+     "what": "用户担心功能堆叠"
+    },
+    {
+     "title": "r/LocalLLaMA：10–16GB 显存可跑模型排行",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "12-15",
+     "what": "社区整理的显存选型表"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Anthropic 内部约 4.3 万个 agent 同时在跑",
+     "en": "Evidence from scaling agents at Anthropic",
+     "metric": "约 170 万次浏览（转述）",
+     "url": "https://xgbn.pages.dev/",
+     "time": "12-16",
+     "what": "据汇总站转述，内部公开消息 99% 以上发生在 agent 之间，待核"
+    },
+    {
+     "title": "Claude 可按描述生成手机主屏小组件",
+     "en": "Claude builds Home Screen widgets",
+     "metric": "1050 万浏览（转述）",
+     "url": "https://postcutoff.com/e/2026-12-15-ai-news-roundup-december-14-15/",
+     "time": "12-14",
+     "what": "Pro、Max、Ultra 测试版，转述"
+    },
+    {
+     "title": "ChatGPT 的 Chat 与 Work 合并为一个体验",
+     "en": "Chat and Work are now one simplified experience",
+     "metric": "309 万浏览（转述）",
+     "url": "https://postcutoff.com/e/2026-12-15-ai-news-roundup-december-14-15/",
+     "time": "12-14",
+     "what": "Pro 先上，Plus、Business 本周晚些"
+    },
+    {
+     "title": "卡兹克：GPT-6.3 Astra 24 小时复原圆明园",
+     "en": "数字生命卡兹克",
+     "metric": "213 万曝光",
+     "url": "https://xzhishu.com/tweets/a23f2354-b5b8-4d09-b4cc-c94722670387",
+     "time": "12-14",
+     "what": "中文 X 24 小时热推第 1"
+    },
+    {
+     "title": "浙大博一学生称「彻底解决 JEPA」，尚无论文代码",
+     "en": "JEPA claim",
+     "metric": "122.7 万曝光",
+     "url": "https://xzhishu.com/tweets/cdcbca1b-9d17-4ad0-b6a4-8bdee1ce9aa0",
+     "time": "12-14",
+     "what": "社区传闻，待核"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "heygen-com/hyperframes",
+     "en": "heygen-com/hyperframes",
+     "metric": "+3,193 星",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "time": "12-16",
+     "what": "今日新增最多"
+    },
+    {
+     "title": "BitterSecurity/Decepticon",
+     "en": "BitterSecurity/Decepticon",
+     "metric": "+1,685 星",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "time": "12-16",
+     "what": "安全方向项目"
+    },
+    {
+     "title": "horizon-rust/horizon",
+     "en": "horizon-rust/horizon",
+     "metric": "+1,216 星",
+     "url": "https://github.com/horizon-rust/horizon",
+     "time": "12-16",
+     "what": "Rust 项目"
+    },
+    {
+     "title": "mksglu/context-mode",
+     "en": "mksglu/context-mode",
+     "metric": "+968 星",
+     "url": "https://github.com/mksglu/context-mode",
+     "time": "12-16",
+     "what": "agent 上下文工具"
+    },
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "+953 星",
+     "url": "https://github.com/mattpocock/skills",
+     "time": "12-16",
+     "what": "编程 agent skills 合集"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "HiDream Video：从原生生成到可编程、可交互的世界",
+     "en": "HiDream Video",
+     "metric": "26 赞",
+     "url": "https://huggingface.co/papers/2612.22396",
+     "time": "12-15",
+     "what": "视频生成与世界模型"
+    },
+    {
+     "title": "算子语言模型：带数值求解器精度的 PDE 世界模型",
+     "en": "Operator Language Model",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.22806",
+     "time": "12-15",
+     "what": "科学计算"
+    },
+    {
+     "title": "Optio-Audio-Jev：开放的统一音频决策接口",
+     "en": "Optio-Audio-Jev",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.04027",
+     "time": "12-15",
+     "what": "音频"
+    },
+    {
+     "title": "稀疏到粗的扩散：高效图像视频生成",
+     "en": "Coarse-to-Sparse Diffusion",
+     "metric": "2 赞",
+     "url": "https://huggingface.co/papers/2612.10446",
+     "time": "12-15",
+     "what": "扩散模型效率"
+    },
+    {
+     "title": "KV 缓存能压到多小：视觉语言导航",
+     "en": "How Far Can We Compress? KV Caching for VLN",
+     "metric": "2 赞",
+     "url": "https://huggingface.co/papers/2612.06975",
+     "time": "12-15",
+     "what": "缓存压缩"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "新型网络攻击盯上编程助手",
+     "en": "A new kind of cyberattack is targeting coding agents",
+     "metric": "TC 当日",
+     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+     "time": "12-15",
+     "what": "AI-Hulud 蠕虫，385 个仓库"
+    },
+    {
+     "title": "据报道英伟达暂停对华出货 AI 芯片",
+     "en": "Nvidia reportedly pauses AI chip shipments to China",
+     "metric": "TC 当日",
+     "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+     "time": "12-15",
+     "what": "转述路透社匿名消息"
+    },
+    {
+     "title": "纽约时报与 Google 达成 AI 授权协议",
+     "en": "The New York Times reaches AI licensing deal with Google",
+     "metric": "Verge 当日",
+     "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+     "time": "12-15",
+     "what": "新闻授权"
+    },
+    {
+     "title": "Wikimedia：硬件成本涨到三倍，AI 爬虫不帮忙",
+     "en": "Wikimedia says its hardware costs have tripled",
+     "metric": "Verge 当日",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "time": "12-15",
+     "what": "AI 爬虫流量"
+    },
+    {
+     "title": "Goodfire 融资 2 亿美元，估值 21 亿",
+     "en": "Goodfire raises $200M at $2.1B valuation",
+     "metric": "TC 当日",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "time": "12-15",
+     "what": "OpenAI 安全审计方之一"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "阿里发布世界模型 HappyOyster 1.5，画面 1 秒响应",
+     "en": "HappyOyster 1.5",
+     "metric": "12 月 15 日首页",
+     "url": "https://www.qbitai.com/2026/12/517377.html",
+     "time": "12-15",
+     "what": "新增实时文本指令控制"
+    },
+    {
+     "title": "国产超节点「旗舰」来了：单柜 192 卡全互连",
+     "en": "中科曙光超节点",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517388.html",
+     "time": "12-15",
+     "what": "AI infra"
+    },
+    {
+     "title": "纯仿真训练效果逼近遥操，整套系统开源",
+     "en": "仿真训练",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517350.html",
+     "time": "12-15",
+     "what": "具身智能"
+    },
+    {
+     "title": "正行创新开源 Lento 1.0，闭环决策快 12.5 倍",
+     "en": "Lento 1.0",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517336.html",
+     "time": "12-15",
+     "what": "具身决策，数据为厂商自称"
+    },
+    {
+     "title": "国产 AI 用代码重建整个卢浮宫",
+     "en": "国产 Flash 模型",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517454.html",
+     "time": "12-16",
+     "what": "代码生成三维场景"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "新型自复制病毒盯上 AI 编程助手",
+     "en": "AI-Hulud",
+     "metric": "12-15",
+     "url": "https://www.ithome.com/1/042/538.htm",
+     "time": "12-15",
+     "what": "改配置文件即可传染"
+    },
+    {
+     "title": "OpenAI 提议设立联邦 AI 监管机构",
+     "en": "OpenAI federal AI agency proposal",
+     "metric": "12-15",
+     "url": "https://www.ithome.com/1/042/531.htm",
+     "time": "12-15",
+     "what": "据美联社，主张设能力上限"
+    },
+    {
+     "title": "英伟达为甲骨文 AI 基建提供 157 亿美元融资（曝）",
+     "en": "Nvidia Oracle financing",
+     "metric": "12-15",
+     "url": "https://www.ithome.com/1/042/533.htm",
+     "time": "12-15",
+     "what": "据爆料，待核"
+    },
+    {
+     "title": "Anthropic 为 Claude Code 推出语音对话",
+     "en": "Claude Code voice",
+     "metric": "12-15",
+     "url": "https://www.ithome.com/1/042/535.htm",
+     "time": "12-15",
+     "what": "语音模式"
+    },
+    {
+     "title": "英伟达推出首款开源决策模型 Nemotron 3.5 Decision",
+     "en": "Nemotron 3.5 Decision",
+     "metric": "12-15",
+     "url": "https://www.ithome.com/1/042/532.htm",
+     "time": "12-15",
+     "what": "对标 Google Gemini Decision"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Go 项目的 LLM 贡献政策",
+     "en": "Go Contributions in the LLM Era",
+     "metric": "110 分",
+     "url": "https://go.dev/blog/llm-era",
+     "time": "12-14",
+     "what": "讨论 maintainer 负担"
+    },
+    {
+     "title": "Oracle VirtualBox 似乎走到尽头",
+     "en": "The Apparent End Of The Road For Oracle VirtualBox",
+     "metric": "96 分",
+     "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+     "time": "12-15",
+     "what": "Phoronix 报道"
+    },
+    {
+     "title": "MNT Research：AI 政策",
+     "en": "MNT Research: AI Policy",
+     "metric": "90 分",
+     "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+     "time": "12-12",
+     "what": "硬件厂商的 AI 立场"
+    },
+    {
+     "title": "我早就有 OpenSSH 了",
+     "en": "I Already Had OpenSSH",
+     "metric": "34 分",
+     "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+     "time": "12-14",
+     "what": "运维笔记"
+    },
+    {
+     "title": "FreeBSD 15.2 发布",
+     "en": "FreeBSD 15.2",
+     "metric": "30 分",
+     "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+     "time": "12-15",
+     "what": "版本说明"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "iOS 沙盒逃逸零日 hotd0g 公开",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "why": "HN 1640 分居首；一手 README，作者自述 5 个月未获回应",
+   "pick": true,
+   "status": "一手（作者自述）"
+  },
+  {
+   "title": "AI-Hulud：盯上编程助手配置文件的蠕虫",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "why": "Air 一手研究报告 + TC、IT之家跟进；385 仓库",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "据报道英伟达暂停对华出货四款芯片",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "why": "TC 转述路透社匿名消息，影响字节阿里腾讯 350 亿美元备货",
+   "pick": true,
+   "status": "转述（路透，匿名消息）"
+  },
+  {
+   "title": "Go 项目 LLM 贡献政策",
+   "url": "https://go.dev/blog/llm-era",
+   "why": "HN 292 + Lobsters 110；官方政策，但属规则而非事件",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "OpenAI 提议设立联邦 AI 监管机构",
+   "url": "https://www.ithome.com/1/042/531.htm",
+   "why": "据美联社转述，细节未定，尚无原文备忘录",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Anthropic 内部约 4.3 万 agent 同时运行",
+   "url": "https://xgbn.pages.dev/",
+   "why": "X 约 170 万浏览，但只见汇总站转述，未见原报告",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Claude 手机主屏小组件 / ChatGPT Chat 与 Work 合并",
+   "url": "https://postcutoff.com/e/2026-12-15-ai-news-roundup-december-14-15/",
+   "why": "X 上热度高，但属产品小更新，无一手页",
+   "pick": false,
+   "status": "转述"
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "date": "2026-12-17",
+ "weekday": "周四",
+ "issue": 48,
+ "title": "最强的模型，先发给守门人",
+ "subtitle": "Gemini Titanium / 四州起诉 / Allstate 承认 AI 攻击",
+ "lead": "Google 发布只对审核通过的防守方开放的网络安全模型 Titanium；Allstate 向 SEC 承认 11 月宕机源于疑似 AI 驱动的攻击；四个州起诉 OpenAI、Anthropic、Google 等，要求暂停最危险模型的研发。能力在分级发放，规则开始由法院来写。",
+ "headlines": [
+  {
+   "title": "Google 推出 Gemini Titanium：只给审核过的防守方用的安全模型",
+   "body": "DeepMind 推出网络安全专用模型 Gemini Titanium，仅经新设的 Fairwind Beacon 层向审核合作方开放。官方称五组研究者 48 小时报告 100 多个零日；Chromium 测试中，已验证漏洞是同类模型的 5 倍。每百万 token 输入 6 美元、输出 30 美元。",
+   "why": "数据全部来自 Google 自己的评测和合作方证词，尚无独立复现。更值得看的是发布方式：能力强到先不公开，按资质分级发放。",
+   "source": "Google DeepMind 博客",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "credit": "Google DeepMind 博客",
+    "w": 1300,
+    "h": 731
+   }
+  },
+  {
+   "title": "四州起诉 OpenAI、Anthropic 等，称前沿 AI 是「超危险活动」",
+   "body": "新墨西哥、罗德岛、肯塔基、新罕布什尔四州总检察长在罗德岛联邦法院起诉，被告还包括 Meta、SpaceX、DeepSeek、月之暗面和阿里。诉状把最强模型比作处理生物危害废料，请求全国性初步禁令，暂停最危险模型的研发与测试，并要求部署前接受可强制执行的独立标准。",
+   "why": "「超危险活动」是新的法律主张，据 The Verge 引述《纽约时报》；法院是否受理、怎么判，目前都不知道。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "credit": "The Verge",
+    "w": 1200,
+    "h": 624
+   }
+  },
+  {
+   "title": "Allstate 向 SEC 承认：11 月的大宕机源于疑似 AI 驱动的网络攻击",
+   "body": "Allstate 在新提交的 SEC 文件中称，自 11 月 18 日起发现可疑活动，现认为是 AI 驱动的攻击，公司因此下线应用、暂停部分系统访问。调查仍在进行，公司称不会对财务造成重大影响；据 TechCrunch 获得的内部会议信息，代理商可获 500 至 15000 美元不等的补偿。",
+   "why": "「AI 驱动」是公司自己的判断，攻击细节没有披露。TechCrunch 指出，此前公司一直没有向 SEC 提交文件，直到这次。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+    "credit": "TechCrunch",
+    "w": 1200,
+    "h": 628
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anna's Archive 宣布终结",
+     "en": "The end of Anna's Archive",
+     "metric": "2044 分",
+     "url": "https://annas-archive.gl/",
+     "time": "12-16",
+     "what": "站点称疑似遭执法行动，被锁在服务器之外，团队称大概率无法继续运营"
+    },
+    {
+     "title": "Google 发布 Gemini Titanium：首个网络安全专用前沿模型",
+     "en": "Gemini Titanium",
+     "metric": "621 分",
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "time": "12-16",
+     "what": "仅向 Fairwind Beacon 审核通过的合作方开放，定价每百万 token 输入 6 美元、输出 30 美元"
+    },
+    {
+     "title": "「Own Your Phone」倡议上线",
+     "en": "Own Your Phone Initiative",
+     "metric": "560 分",
+     "url": "https://www.ownyourphone.org/",
+     "time": "12-16",
+     "what": "倡议网站，主张用户掌控自己的手机；具体诉求待核"
+    },
+    {
+     "title": "Opensky：Skydive 的开源替代",
+     "en": "Opensky – Open-source alternative to OpenAI Skydive",
+     "metric": "412 分",
+     "url": "https://github.com/saadkamal/opensky",
+     "time": "12-16",
+     "what": "MIT 协议，支持 macOS/Windows/Linux，可接 ChatGPT、Gemini Live 或本地 Ollama"
+    },
+    {
+     "title": "Allstate 被 AI 工具持续攻击",
+     "en": "Allstate has been attacked almost continuously by AI tools",
+     "metric": "395 分",
+     "url": "https://www.allstate.com/serviceupdate",
+     "time": "12-16",
+     "what": "公司服务更新页；TechCrunch 称其向 SEC 披露宕机源于 AI 驱动攻击"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Karpathy 拆解模型能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://i.redd.it/ojhmtqey0wuh1.png",
+     "time": "12-16",
+     "what": "r/singularity 热帖，截图转述，原文待核"
+    },
+    {
+     "title": "「能在普通电脑跑 Sonnet 级 AI 的那天会很疯狂」",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/",
+     "time": "12-16",
+     "what": "r/ClaudeAI 对本地大模型的讨论"
+    },
+    {
+     "title": "Opus 5.5 做反编译/移植「太猛了」",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/",
+     "time": "12-16",
+     "what": "社区经验帖，用户自述"
+    },
+    {
+     "title": "GTA 5、COD 等老游戏被「vibe coding」移植进浏览器",
+     "en": "Vibe-coded games in browsers",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/",
+     "time": "12-16",
+     "what": "Destructoid 报道，r/singularity 热议"
+    },
+    {
+     "title": "免费 Adobe 复刻作者开源 Office 的 Excel、PPT 复刻",
+     "en": "Creator of free Adobe clones unveils open-source Office clones",
+     "metric": "1481 赞",
+     "url": "https://www.tomshardware.com/software/microsoft-office/",
+     "time": "12-16",
+     "what": "Tom's Hardware 报道；该话题连续几天在榜"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "OpenAI Skydive 发布一天，Freefall 与 OpenDive 两个开源复刻上线",
+     "en": "Freefall and OpenDive: open-source Skydive clones",
+     "metric": "转述",
+     "url": "https://ai-on-x.takushio2525.com/en/articles/20261216-skydive-clones-freefall-opendive/",
+     "time": "12-16",
+     "what": "均为 MIT 协议，用自己的 API key，Freefall 可跑本地模型（转述）"
+    },
+    {
+     "title": "Tibo 演示 Skydive + GPT-6.3 Astra 持续模式",
+     "en": "Skydive + GPT-6.3 Astra in persistent mode",
+     "metric": "约 61 万浏览 / 7.8k 赞",
+     "url": "https://x.com/thsottiaux/status/2132943121143239029",
+     "time": "12-16",
+     "what": "OpenAI Codex 负责人发帖演示（浏览量据监控日志）"
+    },
+    {
+     "title": "Vals AI Harness Bench：换编程 agent 外壳，分数相差约 5 分、成本差至 2.4 倍",
+     "en": "Vals AI Harness Bench",
+     "metric": "转述",
+     "url": "https://ai-on-x.takushio2525.com/en/articles/20261216-vals-ai-harness-bench/",
+     "time": "12-16",
+     "what": "Opus 5.5、GPT-6.2 Sol、Gemini 4 Neon 在不同 harness 上对比（转述）"
+    },
+    {
+     "title": "Meta Muse 登陆 Windows",
+     "en": "Muse is rolling out on Windows",
+     "metric": "—",
+     "url": "https://x.com/Muse/status/2132871658432233952",
+     "time": "12-16",
+     "what": "Muse 官方号与扎克伯格发帖"
+    },
+    {
+     "title": "Gemini Decision 2 发布，输出 token 限免",
+     "en": "Gemini Decision 2 launches",
+     "metric": "约 4.9 万浏览",
+     "url": "https://x.com/OfficialLoganK/status/2132955991616741488",
+     "time": "12-16",
+     "what": "原生支持图像、音频、视频、PDF 与文本"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "BitterSecurity/Decepticon",
+     "en": "BitterSecurity/Decepticon",
+     "metric": "+2,614 星",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "time": "12-16",
+     "what": "红队自主黑客 agent"
+    },
+    {
+     "title": "heygen-com/hyperframes",
+     "en": "heygen-com/hyperframes",
+     "metric": "+2,118 星",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "time": "12-16",
+     "what": "HeyGen 开源 AI 视频编辑器，写 HTML 渲染 MP4"
+    },
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "+1,313 星",
+     "url": "https://github.com/mattpocock/skills",
+     "time": "12-16",
+     "what": "面向工程师的 agent skills 合集"
+    },
+    {
+     "title": "horizon-rust/horizon",
+     "en": "horizon-rust/horizon",
+     "metric": "+1,040 星",
+     "url": "https://github.com/horizon-rust/horizon",
+     "time": "12-16",
+     "what": "用 Rust 重写 Minecraft 26.3"
+    },
+    {
+     "title": "danieldaeschle/rusty-teams",
+     "en": "danieldaeschle/rusty-teams",
+     "metric": "+825 星",
+     "url": "https://github.com/danieldaeschle/rusty-teams",
+     "time": "12-16",
+     "what": "原生快速的 Microsoft Teams 客户端"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "AS1Bench：评测 agent 全生命周期的「系统一」决策",
+     "en": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.22634",
+     "time": "12-16",
+     "what": "评测基准"
+    },
+    {
+     "title": "Theta：神经网络的基础模型",
+     "en": "Theta: A Foundation Model of Neural Networks",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.25075",
+     "time": "12-16",
+     "what": "把神经网络本身作为建模对象"
+    },
+    {
+     "title": "AGX Cave：重型机械与移动机器人的物理学习框架",
+     "en": "AGX Cave",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.15111",
+     "time": "12-16",
+     "what": "基于物理仿真的机器人学习"
+    },
+    {
+     "title": "IDEdit：保持身份一致的视频编辑后训练",
+     "en": "IDEdit",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.25016",
+     "time": "12-16",
+     "what": "视频编辑"
+    },
+    {
+     "title": "WildTrack3D：野外场景度量 3D 跟踪",
+     "en": "WildTrack3D",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.12963",
+     "time": "12-16",
+     "what": "3D 跟踪"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "多个州起诉 AI 巨头，要求叫停「超危险」AI 研发",
+     "en": "States sue AI giants to halt 'ultrahazardous' AI development",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+     "time": "12-16",
+     "what": "新墨西哥、罗德岛、肯塔基、新罕布什尔四州总检察长在联邦法院起诉"
+    },
+    {
+     "title": "Allstate 终于承认大宕机源于 AI 驱动网络攻击",
+     "en": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "time": "12-16",
+     "what": "SEC 文件称 11 月 18 日起发现可疑活动，代理商补偿 500–15000 美元不等"
+    },
+    {
+     "title": "Google 推出首个网络安全前沿模型 Titanium",
+     "en": "Google launches Titanium",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "time": "12-16",
+     "what": "一手来源为 DeepMind 博客"
+    },
+    {
+     "title": "Meta Muse 登陆 Meta AI 眼镜（美国）",
+     "en": "Muse arrives on Meta AI glasses",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "time": "12-16",
+     "what": "可与 Muse 语音对话"
+    },
+    {
+     "title": "Adobe 让 Photoshop、Lightroom 可关闭生成式 AI",
+     "en": "Photoshop and Lightroom will let you disable generative AI",
+     "metric": "Verge/TC",
+     "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+     "time": "12-16",
+     "what": "新增关闭生成式 AI 的设置"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "OpenAI Skydive 刚发就被逆向，GitHub 光速 6.3k 星",
+     "en": "OpenAI Skydive reverse-engineered",
+     "metric": "21 小时前",
+     "url": "https://www.qbitai.com/2026/12/517519.html",
+     "time": "12-16",
+     "what": "量子位首页标题；正文未逐字核"
+    },
+    {
+     "title": "OpenAI 自研芯片推理性能超过英伟达，GPT 参与研发",
+     "en": "OpenAI in-house chip outperforms Nvidia on inference",
+     "metric": "21 小时前",
+     "url": "https://www.qbitai.com/2026/12/517511.html",
+     "time": "12-16",
+     "what": "量子位标题，据称，待核"
+    },
+    {
+     "title": "阿里发布世界模型 HappyOyster 1.5，新增实时文本指令控制",
+     "en": "Alibaba HappyOyster 1.5 world model",
+     "metric": "前天",
+     "url": "https://www.qbitai.com/2026/12/517377.html",
+     "time": "12-16",
+     "what": "画面 1 秒响应"
+    },
+    {
+     "title": "可灵 Preview 版：45 秒一镜到底",
+     "en": "Kling preview",
+     "metric": "前天",
+     "url": "https://www.qbitai.com/2026/12/517263.html",
+     "time": "12-16",
+     "what": "视频生成"
+    },
+    {
+     "title": "正行创新开源 Lento 1.0",
+     "en": "Lento 1.0 open-source",
+     "metric": "前天",
+     "url": "https://www.qbitai.com/2026/12/517336.html",
+     "time": "12-16",
+     "what": "称真机闭环决策快 12.5 倍（厂商称）"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "消息称苹果大幅收缩 Vision Pro 业务，重心转向智能眼镜",
+     "en": "Apple scales back Vision Pro",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/201.htm",
+     "time": "12-16",
+     "what": "消息称"
+    },
+    {
+     "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件",
+     "en": "OpenAI IPO filing",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/194.htm",
+     "time": "12-16",
+     "what": "消息称"
+    },
+    {
+     "title": "消息称 SpaceX 正与博通自研 AI 芯片",
+     "en": "SpaceX Broadcom AI chip",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/190.htm",
+     "time": "12-16",
+     "what": "消息称"
+    },
+    {
+     "title": "Meta 发布 Muse Video 2、Muse Image 2，支持最长 30 秒音画同步视频",
+     "en": "Meta Muse Video 2",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/188.htm",
+     "time": "12-16",
+     "what": "模型发布"
+    },
+    {
+     "title": "谷歌接受 10 亿美元 FTC 重罚，中小学生搜索不再强制绑定 AI",
+     "en": "Google FTC $1B settlement",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/192.htm",
+     "time": "12-16",
+     "what": "与 Verge/TC 同题"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "互联网朋友",
+     "en": "Internet Friends (xkcd)",
+     "metric": "124 分",
+     "url": "https://xkcd.com/3338/",
+     "time": "12-16",
+     "what": "xkcd 漫画"
+    },
+    {
+     "title": "给研究生 PL 课学生的最后几点想法",
+     "en": "Some final thoughts for the students in my grad PL class",
+     "metric": "64 分",
+     "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+     "time": "12-16",
+     "what": "编程语言课博客"
+    },
+    {
+     "title": "老 CPU 也很快：别再假设密码学很贵",
+     "en": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+     "metric": "49 分",
+     "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+     "time": "12-16",
+     "what": "性能实测文章"
+    },
+    {
+     "title": "Own Your Phone 倡议",
+     "en": "Own Your Phone initiative",
+     "metric": "33 分",
+     "url": "https://www.ownyourphone.org/",
+     "time": "12-16",
+     "what": "与 HN 同条"
+    },
+    {
+     "title": "用 Rust 手工重写 Paperback",
+     "en": "Rewriting Paperback in Rust, mostly by hand",
+     "metric": "14 分",
+     "url": "https://quin.fyi/posts/paperback-rust.html",
+     "time": "12-16",
+     "what": "工程复盘"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "安全赛道",
+   "kicker": "钱和人都往 agent 安全上砸",
+   "items": [
+    {
+     "title": "Cyera 融资 10 亿美元，估值 200 亿",
+     "note": "做 agent 行为监控与放行，估值较 6 月的 120 亿大涨。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+    },
+    {
+     "title": "Cognition 收购 Zellic，两个月内第二笔安全并购",
+     "note": "Devin 厂商称未来 6–12 个月最紧迫的威胁是网络安全。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+    },
+    {
+     "title": "新型攻击盯上编程助手：AI-Hulud 已波及 385 个仓库",
+     "note": "篡改 Agents.md 一类配置文件，agent 一读就中招。",
+     "src": "TechCrunch",
+     "metric": "12-15",
+     "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    },
+    {
+     "title": "Goodfire 融资 2 亿美元，估值 21 亿",
+     "note": "据 TechCrunch，它是 OpenAI 的安全审计方之一。",
+     "src": "TechCrunch",
+     "metric": "12-15",
+     "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    }
+   ]
+  },
+  {
+   "name": "Skydive 之后",
+   "kicker": "复刻比官方版本更快铺开",
+   "items": [
+    {
+     "title": "Skydive 发布次日，GitHub 已冒出至少六个开源复刻",
+     "note": "仅 Opensky 有签名安装包，都要开辅助功能和录屏权限。",
+     "src": "Tokenstrom",
+     "metric": "12-16",
+     "url": "https://tokenstrom.com/posts/skydive-for-free-the-open-source-clones-compared-and-where-local-hits/"
+    },
+    {
+     "title": "Opensky：MIT 协议，三大桌面系统都能用",
+     "note": "可接 ChatGPT、Gemini Live，也能用 Ollama 离线跑。",
+     "src": "GitHub",
+     "metric": "2.9k 星",
+     "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+     "title": "Vals AI：换 agent 外壳，成本差到 2.4 倍",
+     "note": "分数相差约 5 分，花费却差很多；X 转述，待核。",
+     "src": "X 转述",
+     "metric": "12-16",
+     "url": "https://ai-on-x.takushio2525.com/en/articles/20261216-vals-ai-harness-bench/"
+    },
+    {
+     "title": "Codex 负责人谈 agent：明年想铺得更开",
+     "note": "Verge 专访提到，公共安全担忧仍在。",
+     "src": "The Verge",
+     "metric": "12-16",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+    }
+   ]
+  },
+  {
+   "name": "平台松手",
+   "kicker": "监管与舆论逼出了「关闭键」",
+   "items": [
+    {
+     "title": "Google 付 10 亿美元和解，学校可关搜索 AI",
+     "note": "TC 称这是 COPPA 下迄今最大的和解金额。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+     "title": "Adobe 给 Photoshop 加了关闭生成式 AI 的开关",
+     "note": "需升级新版；生成填充等关掉后变灰，选区类功能保留。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+     "title": "英国 CMA 要求 WhatsApp 暂放行第三方 agent",
+     "note": "Instinct 被 Meta 限制后，监管先出手，调查仍在继续。",
+     "src": "TechCrunch",
+     "metric": "12-15",
+     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+     "title": "Meta 为青少年加休息提醒，源于 180 亿美元和解",
+     "note": "8 月达成和解，更多改动明年 2 月上线。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "Titanium 的新闻不在分数，而在它不公开：能力强到要先审查买家。",
+  "Allstate 把「AI 驱动」写进 SEC 文件，说明这个说法已经能进法律文本。",
+  "四州诉状能不能赢不好说，但它把争论从「该不该监管」挪到了「能不能先停」。"
+ ],
+ "xhs": {
+  "title": "最强模型，只发给守门人",
+  "cover": "最强的模型\n先发给\n守门人",
+  "deck": "攻防升级，法院入场",
+  "intro": "今天三件事：Google 发布只对审核过的防守方开放的网络安全模型 Gemini Titanium；Allstate 向 SEC 承认 11 月宕机源于疑似 AI 驱动的攻击；新墨西哥等四州起诉 OpenAI、Anthropic、Google 等，要求暂停最危险模型的研发。",
+  "oneliner": "能力要分级发放，规则开始由法院来写。",
+  "closing": "如果最强的模型只给审核过的人用，你觉得这个门槛该由谁来定？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "网络安全",
+   "Gemini",
+   "Google",
+   "AI监管",
+   "大模型",
+   "科技资讯",
+   "Allstate",
+   "AI安全"
+  ]
+ },
+ "sources": [
+  "Google DeepMind",
+  "The Verge",
+  "TechCrunch",
+  "GitHub",
+  "Tokenstrom",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "IT之家",
+  "Lobsters"
+ ]
+}

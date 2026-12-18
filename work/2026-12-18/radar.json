@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Own Your Phone 倡议上线",
+     "en": "Own Your Phone",
+     "metric": "1729 分",
+     "url": "https://www.ownyourphone.org/",
+     "time": "12-17",
+     "what": "呼吁让用户拥有手机的完整控制权，涉及安卓、硬件与法律"
+    },
+    {
+     "title": "加拿大 C-22 法案通过被批「一代人的错误」",
+     "en": "Bill C-22's passage is a generational mistake",
+     "metric": "1195 分",
+     "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+     "time": "12-17",
+     "what": "数字权利组织 OpenMedia 发表声明"
+    },
+    {
+     "title": "Mistral 5 Nano 与 Flash 发布",
+     "en": "Mistral 5 Nano and Flash",
+     "metric": "842 分",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "time": "12-18",
+     "what": "官方博客，95B/7B 激活与 422B/24B 激活两款开放权重模型"
+    },
+    {
+     "title": "opencode 2.6：告别 Electron，原生桌面",
+     "en": "Goodbye Electron: Native desktop and web on Rune",
+     "metric": "766 分",
+     "url": "https://opencode.ai/changelog/v2.6.0",
+     "time": "12-17",
+     "what": "更新日志"
+    },
+    {
+     "title": "Tell HN：问华为 GPU 与本地模型时触发 Opus 5.5 安全拦截",
+     "en": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU",
+     "metric": "692 分",
+     "url": "https://news.ycombinator.com/",
+     "time": "12-17",
+     "what": "用户自述，无官方回应，待核"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "「互联网太疯狂了」",
+     "en": "The Internet is wild",
+     "metric": "2106 赞",
+     "url": "https://i.redd.it/ciij72r3ztuh1.jpeg",
+     "time": "12-17",
+     "what": "r/artificial 梗图，无信息量"
+    },
+    {
+     "title": "Excel、PPT 等 Office 开源复刻者亮相",
+     "en": "Creator of free Adobe clones unveils open-source Excel, PowerPoint",
+     "metric": "1481 赞",
+     "url": "https://www.tomshardware.com/software/microsoft-office",
+     "time": "12-17",
+     "what": "往期已报，仍在榜"
+    },
+    {
+     "title": "Sonnet 级模型能在普通电脑本地跑，会很疯狂",
+     "en": "Running Sonnet-level AI locally on a regular PC",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "12-17",
+     "what": "r/ClaudeAI 讨论"
+    },
+    {
+     "title": "GTA 5、COD MW2 等被 AI 移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ported to browser",
+     "metric": "820 赞",
+     "url": "https://www.destructoid.com/vibe-coded-games-in-browsers/",
+     "time": "12-17",
+     "what": "Destructoid 报道，社区热议"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植「太强」",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-17",
+     "what": "用户自述"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "用 GPT-6.3 Astra 复原碎纸文件，视频 5170 万次观看",
+     "en": "Thijs: Astra reassembles shredded documents",
+     "metric": "93K 赞 / 5170 万观看",
+     "url": "https://x.com/thijs/status/2132926162313920640",
+     "time": "12-15",
+     "what": "斯坦福学生 Thijs Simonian 自述；Verge 已采访并部分复测"
+    },
+    {
+     "title": "四州起诉多家 AI 公司，Polymarket 转述",
+     "en": "Polymarket on four-state lawsuit",
+     "metric": "9K 赞",
+     "url": "https://x.com/Polymarket/status/2133188557766275484",
+     "time": "12-16",
+     "what": "转述，一手见 Verge"
+    },
+    {
+     "title": "Mistral 官方：Nano 与 Flash 两款开放权重模型",
+     "en": "Mistral 5 Nano and Flash launch post",
+     "metric": "官方帖",
+     "url": "https://teapawt.org/MistralAI/status/2133629913743663493",
+     "time": "12-17",
+     "what": "镜像站转录，原帖在 X"
+    },
+    {
+     "title": "Claude for Outlook 全面可用",
+     "en": "Claude for Outlook GA",
+     "metric": "X 当日浏览最高之一（转述）",
+     "url": "https://x.com/claudeai/status/2133249367868092649",
+     "time": "12-17",
+     "what": "据 xnews 汇总，待核"
+    },
+    {
+     "title": "Physical Intelligence 发布 π₁ 多模态机器人模型",
+     "en": "Physical Intelligence introduces π₁",
+     "metric": "转述",
+     "url": "https://x.com/physical_int/status/2133217799464165405",
+     "time": "12-17",
+     "what": "据 GeekXiao 日报转述"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "BitterSecurity/Decepticon",
+     "en": "BitterSecurity/Decepticon",
+     "metric": "+1,432 星",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "time": "12-17",
+     "what": "红队自主黑客 agent"
+    },
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "+1,341 星",
+     "url": "https://github.com/mattpocock/skills",
+     "time": "12-17",
+     "what": "面向真实工程师的 agent 技能集"
+    },
+    {
+     "title": "shanraisshan/claude-code-best-practice",
+     "en": "claude-code-best-practice",
+     "metric": "+1,270 星",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice",
+     "time": "12-17",
+     "what": "从 vibe coding 到 agentic engineering"
+    },
+    {
+     "title": "openai/plugins",
+     "en": "openai/plugins",
+     "metric": "+1,238 星",
+     "url": "https://github.com/openai/plugins",
+     "time": "12-17",
+     "what": "OpenAI 插件仓库"
+    },
+    {
+     "title": "danieldaeschle/rusty-teams",
+     "en": "rusty-teams",
+     "metric": "+669 星",
+     "url": "https://github.com/danieldaeschle/rusty-teams",
+     "time": "12-17",
+     "what": "原生 Microsoft Teams 客户端"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "Apriel Agent Preview：面向企业 agent 的高效后训练",
+     "en": "Apriel Agent Preview",
+     "metric": "24 赞",
+     "url": "https://huggingface.co/papers/2612.25636",
+     "time": "12-17",
+     "what": "后训练"
+    },
+    {
+     "title": "DeFormer：突破四声部的音乐源分离",
+     "en": "DeFormer",
+     "metric": "14 赞",
+     "url": "https://huggingface.co/papers/2612.27220",
+     "time": "12-17",
+     "what": "音频"
+    },
+    {
+     "title": "Lorikeet：全景摄影的理解与编辑统一模型",
+     "en": "Lorikeet",
+     "metric": "14 赞",
+     "url": "https://huggingface.co/papers/2612.26249",
+     "time": "12-17",
+     "what": "多模态"
+    },
+    {
+     "title": "RoVeRSI：噪声反馈下的滚动验证式递归自我改进",
+     "en": "RoVeRSI",
+     "metric": "11 赞",
+     "url": "https://huggingface.co/papers/2612.25282",
+     "time": "12-17",
+     "what": "自我改进"
+    },
+    {
+     "title": "幅度保持判别器让 GAN 更高效",
+     "en": "Magnitude-preserving Discriminators",
+     "metric": "7 赞",
+     "url": "https://huggingface.co/papers/2612.25388",
+     "time": "12-17",
+     "what": "GAN"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "有人把 GPT-6.3 Astra 变成监控机器",
+     "en": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "time": "12-17",
+     "what": "实测：笔迹还原成立，读唇与猜密码基本不成"
+    },
+    {
+     "title": "Lutnick：将要求芯片商让走私到中国的 GPU「变砖」",
+     "en": "Lutnick says he will require tech to 'brick' smuggled chips",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+     "time": "12-17",
+     "what": "参议院听证会表态，称一个月内可能出规则"
+    },
+    {
+     "title": "Mistral 用两款新模型瞄准中国开源",
+     "en": "Mistral takes aim at China's open AI dominance",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "time": "12-17",
+     "what": "TC 报道"
+    },
+    {
+     "title": "Mercor 承认安全事件致客户暂停项目",
+     "en": "Mercor acknowledges customers paused projects after security incident",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+     "time": "12-17",
+     "what": "CEO 在 X 回应，称多数项目本周恢复"
+    },
+    {
+     "title": "Claude 听写功能可在其他应用输入",
+     "en": "You can use Claude to dictate text in other apps",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+     "time": "12-17",
+     "what": "quick write 测试版，Windows/Mac/Linux"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "OpenAI Skydive 一夜创飞具身智能",
+     "en": "OpenAI Skydive and embodied AI",
+     "metric": "13 小时前",
+     "url": "https://www.qbitai.com/2026/12/517765.html",
+     "time": "12-17",
+     "what": "量子位首页标题，正文未逐字核"
+    },
+    {
+     "title": "机器人模型一夜跨越：PI 祭出 π₁，以 Qwen 打底",
+     "en": "PI releases π₁ on Qwen",
+     "metric": "23 小时前",
+     "url": "https://www.qbitai.com/2026/12/517636.html",
+     "time": "12-17",
+     "what": "首页标题"
+    },
+    {
+     "title": "DeepSeek 开源昇腾推理代码后，轮到国产模型优化国产芯片",
+     "en": "DeepSeek Ascend inference",
+     "metric": "12 小时前",
+     "url": "https://www.qbitai.com/2026/12/517805.html",
+     "time": "12-17",
+     "what": "首页标题"
+    },
+    {
+     "title": "腾讯混元发布 Hy Image3.5",
+     "en": "Tencent Hunyuan Hy Image3.5",
+     "metric": "19 小时前",
+     "url": "https://www.qbitai.com/2026/12/517675.html",
+     "time": "12-17",
+     "what": "内部盲测较上一代综合能力提升超 30%（稿件自述）"
+    },
+    {
+     "title": "浙大博士的 JEPA 还没发，开源复现版本已有 2 个",
+     "en": "JEPA reproductions",
+     "metric": "21 小时前",
+     "url": "https://www.qbitai.com/2026/12/517659.html",
+     "time": "12-17",
+     "what": "首页标题"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "美国国务院疑遭网络攻击，下线部分系统",
+     "en": "US State Dept suspected cyberattack",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/802.htm",
+     "time": "12-17",
+     "what": "消息称"
+    },
+    {
+     "title": "谷歌联手英伟达、苹果、英特尔，本地跑大模型提速 1.6 倍",
+     "en": "Google LiteRT with NVIDIA, Apple, Intel",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/801.htm",
+     "time": "12-18",
+     "what": "Google 开发者博客；RTX 5080 上 Gemma 4 预填充比 llama.cpp 快 1.6 倍"
+    },
+    {
+     "title": "摩根大通为近 1.1 万名财富顾问各配 25 个智能体",
+     "en": "JPMorgan agents for wealth advisors",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/779.htm",
+     "time": "12-17",
+     "what": "据 CNBC"
+    },
+    {
+     "title": "DeepSeek 上线语音助手",
+     "en": "DeepSeek voice assistant",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/783.htm",
+     "time": "12-17",
+     "what": "4 种音色，接入灵动岛"
+    },
+    {
+     "title": "AI 伪造「张家界玻璃桥坍塌」案宣判，获刑八个月",
+     "en": "AI-faked Zhangjiajie bridge collapse sentencing",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/776.htm",
+     "time": "12-17",
+     "what": "据央视"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Magnolia：欧洲运营的免费后量子 CA",
+     "en": "Magnolia, a free post-quantum CA",
+     "metric": "86 分",
+     "url": "https://blog.magnolia-ca.eu/hello/",
+     "time": "12-17",
+     "what": "密码学"
+    },
+    {
+     "title": "Linux 提权漏洞 Dirty Wrap（CVE-2026-145930）",
+     "en": "Dirty Wrap",
+     "metric": "47 分",
+     "url": "https://seclists.org/oss-sec/2026/q4/1214",
+     "time": "12-17",
+     "what": "影响 v4.20 至 v7.4-rc6 内核"
+    },
+    {
+     "title": "前 VirtualBox 开发者考虑另起分支",
+     "en": "Former VirtualBox Developers fork",
+     "metric": "26 分",
+     "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+     "time": "12-17",
+     "what": "Phoronix"
+    },
+    {
+     "title": "Own Your Phone 倡议",
+     "en": "Own Your Phone initiative",
+     "metric": "110 分",
+     "url": "https://www.ownyourphone.org/",
+     "time": "12-17",
+     "what": "与 HN 同题"
+    },
+    {
+     "title": "1Password 披露 11 月安全事件技术分析",
+     "en": "Technical analysis of the November 2026 security incident",
+     "metric": "9 分",
+     "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
+     "time": "12-17",
+     "what": "官方博客"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "GPT-6.3 Astra 被刷屏成「监控机器」：Verge 实测笔迹成立、读唇猜密码基本不成",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "why": "X 上 5170 万观看；Verge 一手复测，有配图",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Mistral 5 Nano/Flash 开放权重发布",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "why": "HN 842 分；官方博客；Flash 称 AA 指数开放权重（中国以外）第一",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Lutnick 称将要求芯片商让走私到中国的 GPU 自动变砖",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "why": "参议院听证会原话，TC 全文；有配图",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Mercor 承认安全事件，Google/Anthropic 等暂停项目",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "why": "数据供应链安全；CEO 声明，细节未披露",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "Claude quick write：桌面端语音输入进入任意应用",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "why": "产品更新，判断点弱",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "摩根大通给每位财富顾问配 25 个智能体",
+   "url": "https://www.ithome.com/1/043/779.htm",
+   "why": "agent 在金融业铺开；据 CNBC 转述",
+   "pick": false,
+   "status": "转述"
+  },
+  {
+   "title": "Google 联手英伟达、苹果、英特尔提速本地推理",
+   "url": "https://www.ithome.com/1/043/801.htm",
+   "why": "本地跑模型；IT之家转述 Google 博客",
+   "pick": false,
+   "status": "转述"
+  },
+  {
+   "title": "Anna's Archive 宣布终结",
+   "url": "https://annas-archive.gl/",
+   "why": "非 AI 议题，往期已报",
+   "pick": false,
+   "status": "一手"
+  }
+ ]
+}

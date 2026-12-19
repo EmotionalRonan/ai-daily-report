@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-19",
+ "weekday": "周六",
+ "issue": 50,
+ "title": "看得见，做得快，验证没跟上",
+ "subtitle": "GPT-Live-1.2 / Gemini Helium / Claude 生物猜想",
+ "lead": "ChatGPT 语音长出了眼睛，官方承认会看漏、看错；Gemini Helium 价格不变，第三方评测里智能分涨了 5，幻觉率也翻了一倍多；Claude 拿出数百条生物学猜想，等实验室来验。能力和点子越来越便宜，验证成了稀缺品。",
+ "headlines": [
+  {
+   "title": "ChatGPT 语音长了眼睛：GPT-Live-1.2 能边聊边看摄像头和屏幕",
+   "body": "OpenAI 发布 GPT-Live-1.2，ChatGPT 语音对话可在 iOS 和 Android 上同时处理摄像头画面或共享的手机屏幕，付费用户默认使用，免费和 Go 用户用轻量的 Quip 版本，API 同步开放。官方举例：装家具时实时指导、翻译路牌菜单。",
+   "why": "OpenAI 自己写明，使用视频时模型可能漏看快动作、读错小字，甚至声称你做完了其实跳过的步骤。能看是新门槛，看错了谁来发现，目前靠用户自己。",
+   "source": "OpenAI 官方博客",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "credit": "OpenAI 官方博客",
+    "w": 1600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Gemini Helium 取代 Hydrogen：价格不变，第三方测得智能分涨 5",
+   "body": "Google 发布 Gemini Helium，API 每百万 token 输入 1.50 美元、输出 7.50 美元，与 Hydrogen 同价。Artificial Analysis 测得最高档 55 分，比 Hydrogen 高 5 分，与 Opus 5.5 持平，单任务成本约其 32%。",
+   "why": "同一份评测里，Helium 最高档的幻觉率从 8% 升到 18%，低档更高。Google 发布稿讲的是自家测试里「编造」减少近一半，口径不同，选型要看自己的任务。",
+   "source": "Google 官方博客",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+    "credit": "Google 官方博客",
+    "w": 1300,
+    "h": 731
+   }
+  },
+  {
+   "title": "Claude 交出数百条生物学「猜想」，Anthropic 出最高 1 亿美元请人来验",
+   "body": "Anthropic 让数千个 Claude 智能体扫描公开基因组与蛋白数据，从数万个候选里筛出数百条猜想放进开放目录，并提供最高 1 亿美元资助。获批项目先拿 12 万美元现金和 10 万美元 Claude 额度，一月第一周开始审。",
+   "why": "官方强调这是证据充分但未经实验确认的猜想，有的可能已被人知道或被证伪；自家实验室目前只对其中四条有初步支持。点子变多了，验证成了瓶颈。",
+   "source": "Anthropic 官方",
+   "url": "https://www.anthropic.com/conjectures",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg",
+    "credit": "Anthropic 官方",
+    "w": 1600,
+    "h": 840
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Gemini Helium 发布",
+     "en": "Gemini Helium",
+     "metric": "577 分",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "title": "Anthropic 开源 Rattle 语言",
+     "en": "Anthropic's Rattle Language",
+     "metric": "540 分",
+     "url": "https://github.com/anthropics/rattle"
+    },
+    {
+     "title": "《谎言、该死的谎言与 AI 基准》",
+     "en": "Lies, Damned Lies, and AI Benchmarks",
+     "metric": "460 分",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+     "title": "GPT-Live-1.2 带全双工视频",
+     "en": "GPT-Live-1.2 with full-duplex video",
+     "metric": "376 分",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "title": "Meta Muse Glimmer 1.5",
+     "en": "Muse Glimmer 1.5",
+     "metric": "221 分",
+     "url": "https://dev.meta.ai/models/muse-glimmer"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "GPT 6.3 Astra 在 Vending Bench 2 上刷满分（转述）",
+     "en": "GPT 6.3 Astra saturates Vending Bench 2",
+     "metric": "2676 分",
+     "url": "https://github.com/liyedanpdx/reddit-ai-trends/blob/main/reports/latest_report_en.md"
+    },
+    {
+     "title": "r/LocalLLaMA：Mistral NemoChonk 95B-A7B（转述）",
+     "en": "NemoChonk 95B-A7B",
+     "metric": "1548 分",
+     "url": "https://github.com/liyedanpdx/reddit-ai-trends/blob/main/reports/latest_report_zh.md"
+    },
+    {
+     "title": "r/GeminiAI：Helium 以更低价达到 Opus 5.5 级别",
+     "en": "Google launches Gemini Helium: Opus 5.5-level intelligence at 62.5% lower pricing",
+     "metric": "86 评论",
+     "url": "https://reddit.com/r/GeminiAI/comments/1ynzx2u/google_launches_gemini_helium_opus_55level/"
+    },
+    {
+     "title": "r/singularity：Gemini Helium 来了",
+     "en": "Gemini Helium is out",
+     "metric": "57 评论",
+     "url": "https://reddit.com/r/singularity/comments/1ynzupz/gemini_helium_is_out/"
+    },
+    {
+     "title": "r/singularity：GPT-Live-1.2 带全双工视频",
+     "en": "GPT-Live-1.2 with full-duplex video",
+     "metric": "讨论帖",
+     "url": "https://www.techmeme.com/261218/p24"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "OpenAI 官方 GPT-Live-1.2 发布串",
+     "en": "OpenAI: GPT-Live-1.2 launch thread",
+     "metric": "约 1.75 万赞",
+     "url": "https://app.winterresearch.com/b/ai"
+    },
+    {
+     "title": "Hassabis 转发 Gemini Helium 发布帖",
+     "en": "Demis Hassabis on Gemini Helium",
+     "metric": "约 5143 赞",
+     "url": "https://app.winterresearch.com/b/ai"
+    },
+    {
+     "title": "Artificial Analysis：Helium 与 Opus 5.5 同为 55 分，单任务成本约三分之一",
+     "en": "Artificial Analysis on Gemini Helium",
+     "metric": "Techmeme 收录",
+     "url": "https://artificialanalysis.ai/articles/gemini-helium"
+    },
+    {
+     "title": "Rowan Cheung：48 小时 AI 要闻汇总",
+     "en": "Rowan Cheung 48h roundup",
+     "metric": "61.5 万粉丝",
+     "url": "https://aidukey.uk/post/2133963505602855414"
+    },
+    {
+     "title": "Skydive 登陆 Windows，节日期间限时免费试用",
+     "en": "ChatGPT Skydive on Windows",
+     "metric": "约 3543 赞",
+     "url": "https://app.winterresearch.com/b/ai"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "+1,243 星",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "shanraisshan/claude-code-best-practice",
+     "en": "shanraisshan/claude-code-best-practice",
+     "metric": "+1,184 星",
+     "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+     "title": "openai/plugins",
+     "en": "openai/plugins",
+     "metric": "+1,136 星",
+     "url": "https://github.com/openai/plugins"
+    },
+    {
+     "title": "commaai/openpilot",
+     "en": "commaai/openpilot",
+     "metric": "+719 星",
+     "url": "https://github.com/commaai/openpilot"
+    },
+    {
+     "title": "google-gemini/gemini-skills",
+     "en": "google-gemini/gemini-skills",
+     "metric": "+718 星",
+     "url": "https://github.com/google-gemini/gemini-skills"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文风向",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "ARC-AGI-3D: Benchmarking Task Execution ",
+     "en": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+     "metric": "69 赞",
+     "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+     "title": "FEAL: The First Exam for Agentic Laborat",
+     "en": "FEAL: The First Exam for Agentic Laboratories",
+     "metric": "16 赞",
+     "url": "https://huggingface.co/papers/2612.25628"
+    },
+    {
+     "title": "OctoPhys: Orthogonal Disentanglement of ",
+     "en": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.29445"
+    },
+    {
+     "title": "Training at the Capability Frontier: Sel",
+     "en": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.28290"
+    },
+    {
+     "title": "Benchmarking Embodied Fluid Intelligence",
+     "en": "Benchmarking Embodied Fluid Intelligence",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.29393"
+    }
+   ]
+  },
+  {
+   "key": "verge",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Anthropic 的 Claude 做出数千个生物学「发现」，等人类科学家验证",
+     "en": "Anthropic's AI Claude has made thousands of biological discoveries it needs human scientists to check",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+    },
+    {
+     "title": "OpenAI 给 ChatGPT 加实时视频聊天",
+     "en": "OpenAI adds live video chat to ChatGPT",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "title": "Claude 现在能用语音触发任务、写邮件",
+     "en": "Claude will now let you trigger tasks and write emails by voice",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+     "title": "Meta AI 眼镜在美国上线 Muse",
+     "en": "Muse arrives on Meta AI glasses in the US",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+     "title": "Meta AI 眼镜现在能跟 Muse 对话",
+     "en": "You can talk to Muse on Meta's AI smart glasses now",
+     "metric": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "国内 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权",
+     "en": "Jeff Dean leaves Google (QbitAI)",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/517864.html"
+    },
+    {
+     "title": "对话陈安妮：搞破产了都要做仿生 Agent",
+     "en": "Interview with Chen Anni",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/517876.html"
+    },
+    {
+     "title": "李连杰已经在用 Seedance 2.6 了",
+     "en": "Jet Li uses Seedance 2.6",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/517567.html"
+    },
+    {
+     "title": "OpenAI Skydive 刚发就被逆向，GitHub 光速 6.3k 星",
+     "en": "Skydive reverse-engineered",
+     "metric": "热门文章",
+     "url": "https://www.qbitai.com/2026/12/517519.html"
+    },
+    {
+     "title": "2 万+大学生涌入 CANN 开源社区",
+     "en": "CANN open-source community",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/517230.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内数码",
+   "color": "#d9232d",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件",
+     "en": "OpenAI IPO filing reportedly as early as late Feb",
+     "metric": "IT之家转述 The Information",
+     "url": "https://www.ithome.com/1/043/194.htm"
+    },
+    {
+     "title": "消息称苹果大幅收缩 Vision Pro 业务",
+     "en": "Apple scales back Vision Pro",
+     "metric": "转述",
+     "url": "https://www.ithome.com/1/043/201.htm"
+    },
+    {
+     "title": "谷歌上线疫情暴发预警计划，用 AI 预测埃博拉、登革热",
+     "en": "Google outbreak early-warning program",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/199.htm"
+    },
+    {
+     "title": "英伟达股价承压，黄仁勋身家近乎腰斩",
+     "en": "Jensen Huang net worth halves",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/196.htm"
+    },
+    {
+     "title": "IT 早报 1217：特朗普称愿对华出口更多芯片",
+     "en": "IT Morning Brief 1217",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/043/195.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#8a1c1c",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Anna's Archive 关停背后的讽刺",
+     "en": "The irony behind Anna's Archive shutdown",
+     "metric": "124 分",
+     "url": "https://carette.xyz/posts/money_vs_justice/"
+    },
+    {
+     "title": "8 年 Gleam 使用心得",
+     "en": "8 years with Gleam",
+     "metric": "49 分",
+     "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/"
+    },
+    {
+     "title": "终端实测：systemd 在 bash 里悄悄泄露机器信息",
+     "en": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash",
+     "metric": "36 分",
+     "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information"
+    },
+    {
+     "title": "Git 筹备 3.0 发布",
+     "en": "Git prepares for its 3.0 release",
+     "metric": "18 分",
+     "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/"
+    },
+    {
+     "title": "Anthropic 已验证的 Rattle 解析器里的三个 bug",
+     "en": "Three bugs in Anthropic's verified Rattle parser",
+     "metric": "5 分",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "验证的缺口",
+   "kicker": "生成越来越快，核对跟不上",
+   "items": [
+    {
+     "title": "Anthropic 开源 Rattle：带证明的类 Rust",
+     "note": "研究预览，官方自述未经安全审计，不可用于生产。",
+     "src": "GitHub",
+     "metric": "HN 540 分",
+     "url": "https://github.com/anthropics/rattle"
+    },
+    {
+     "title": "发布一天，外部作者找出 Rattle 解析器 3 处规格 bug",
+     "note": "证明成立，只是规格写得和作者本意有出入。",
+     "src": "modulovalue 博客",
+     "metric": "Lobsters 5 分",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+     "title": "Hamel：别拿别人的基准分去选模型",
+     "note": "Epoch 复核的 19 个基准里 12 个被判有缺陷。",
+     "src": "Hamel 博客",
+     "metric": "HN 460 分",
+     "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+     "title": "FEAL：给「智能体实验室」出的第一份考卷",
+     "note": "最好的模型，也只在 90 项实验里的 15 项全部做对。",
+     "src": "Hugging Face Papers",
+     "metric": "HF 16 赞",
+     "url": "https://huggingface.co/papers/2612.25628"
+    }
+   ]
+  },
+  {
+   "name": "入口与账单",
+   "kicker": "语音、眼镜、上市，钱和入口都在换",
+   "items": [
+    {
+     "title": "Claude 语音模式能派活了，还支持 60 种语言听写",
+     "note": "可边说边让它做演示文稿、文档，付费档可用。",
+     "src": "TechCrunch",
+     "metric": "12-17",
+     "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+     "title": "Meta AI 眼镜在美国上线 Muse 对话",
+     "note": "测试版，能用摄像头和麦克风；敏感信息仍需解锁手机。",
+     "src": "TechCrunch",
+     "metric": "12-16",
+     "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+    },
+    {
+     "title": "据报道，苹果大幅收缩 Vision Pro，重心转向智能眼镜",
+     "note": "彭博称仅 3 家美国门店支持自提，苹果拒绝置评。",
+     "src": "IT之家",
+     "metric": "12-17",
+     "url": "https://www.ithome.com/1/043/201.htm"
+    },
+    {
+     "title": "据报道，OpenAI 讨论最早明年 2 月底递交 IPO 文件",
+     "note": "The Information 称仍在评估时间表，随时可能调整。",
+     "src": "IT之家",
+     "metric": "12-17",
+     "url": "https://www.ithome.com/1/043/194.htm"
+    }
+   ]
+  },
+  {
+   "name": "开放与留存",
+   "kicker": "能力外放，也有东西要抢救",
+   "items": [
+    {
+     "title": "Meta Muse Glimmer 1.5：30B 开放权重",
+     "note": "Artificial Analysis 评 31 分，40B 以下开放权重最高。",
+     "src": "Meta / Artificial Analysis",
+     "metric": "HN 221 分",
+     "url": "https://dev.meta.ai/models/muse-glimmer"
+    },
+    {
+     "title": "Mistral 5 Nano 单卡跑到 107.9 tok/s",
+     "note": "作者自测，靠专家缓存与预取，为 4K 输入的解码中位数。",
+     "src": "GitHub",
+     "metric": "HN 171 分",
+     "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+     "title": "社区做出 Anna's Archive 种子健康看板，号召做种",
+     "note": "关停后数据靠志愿者备份，看板标出濒危种子。",
+     "src": "ATor",
+     "metric": "HN 808 分",
+     "url": "https://project-elyx.github.io/ATor/"
+    },
+    {
+     "title": "OpenAI：前 1000 大网站对其助手放行更多",
+     "note": "其称 11 月两周内拦截机器人的措施减少一半以上，系自述。",
+     "src": "IT之家",
+     "metric": "12-17",
+     "url": "https://www.ithome.com/1/043/194.htm"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "Live 的价值在「能看」，风险也在「能看错」：官方都写明会误称你完成了步骤。",
+  "Helium 的分数涨了，幻觉率也涨了；只看一个榜单分数，选型很容易选错。",
+  "Claude 一口气给出数百条猜想，真正稀缺的已经不是点子，而是能动手验证的实验室。"
+ ],
+ "xhs": {
+  "title": "看得见，做得快，验证没跟上",
+  "cover": "看得见\n做得快\n验证没跟上",
+  "deck": "看视频、省成本、待验证",
+  "intro": "今天三件事：OpenAI 发布 GPT-Live-1.2，ChatGPT 语音可以边聊边看摄像头和屏幕；Google 的 Gemini Helium 价格不变，第三方测得智能分涨 5，幻觉率却翻了一倍多；Anthropic 公布数百条 Claude 提出的生物学猜想，并拿出最高 1 亿美元请实验室来验证。",
+  "oneliner": "点子和速度越来越便宜，验证成了稀缺品。",
+  "closing": "如果 ChatGPT 能看着你的摄像头一步步教你修东西，你敢完全照它说的做吗？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "OpenAI",
+   "ChatGPT",
+   "Gemini",
+   "Claude",
+   "Anthropic",
+   "大模型",
+   "AI生物学",
+   "科技资讯"
+  ]
+ },
+ "sources": [
+  "OpenAI",
+  "Google",
+  "Anthropic",
+  "Artificial Analysis",
+  "TechCrunch",
+  "IT之家",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "Lobsters"
+ ]
+}

@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-18｜能力人人有，规矩没跟上**（Astra 隐私实测、Mistral 5、芯片变砖）· [网页](reports/2026-12-18/index.html) · 公众号 reports/2026-12-18/wechat/ · 小红书 reports/2026-12-18/xhs/
+- **2026-12-19｜看得见，做得快，验证没跟上**（GPT-Live-1.2、Gemini Helium、Claude 生物猜想）· [网页](reports/2026-12-19/index.html) · 公众号 reports/2026-12-19/wechat/ · 小红书 reports/2026-12-19/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/

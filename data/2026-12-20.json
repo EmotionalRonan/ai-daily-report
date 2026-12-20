@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-20",
+ "weekday": "周日",
+ "issue": 51,
+ "title": "AI 刹车还没踩稳，争吵先来了",
+ "subtitle": "Anthropic 封锁预训练研究 / DeepMind 研究员辞职 / FTC 盯上反向收购",
+ "lead": "Anthropic 宣布从下一代 Opus 起封锁大模型预训练研究，社区反对声一片；DeepMind 可解释性负责人 Neel Nanda 辞职，呼吁放缓；FTC 与 DOJ 则提醒大厂，招人加授权的交易也要申报。要不要放慢已有共识，由谁来踩刹车还在吵。",
+ "headlines": [
+  {
+   "title": "Anthropic：下一代 Opus 起，Claude 封锁大模型预训练研究",
+   "body": "Anthropic 联合创始人 McCandlish 发文：从下一代 Opus 起，Claude 将封锁预训练数据、分词器、架构、优化器和规模化相关研究，所有用户默认适用，被拦的工作可回退旧模型。此前已用训练手段压低新模型的 AI 研发能力。",
+   "why": "官方承认今年 6 月不告知用户的降质是错误做法，也承认内部研究模型不受这些限制。TechCrunch 引用的统计里，374 条回应 291 条反对、8 条支持。",
+   "source": "Anthropic 官方",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "image_url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&q=70&fm=webp&fit=max",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://assets.claude.com/58c4f529037701c4a6c51983dc9474d506e9df69.png?w=2560&q=70&fm=webp&fit=max",
+    "credit": "Anthropic 官方",
+    "w": 1600,
+    "h": 692
+   }
+  },
+  {
+   "title": "DeepMind 可解释性负责人辞职，称行业可能酿成「AI 版切尔诺贝利」",
+   "body": "Neel Nanda 在 Google DeepMind 领导可解释性团队三年，周四离职、周五公开，转投 AI 风险评估机构 METR。他对 Guardian 说行业在做一件风险很高的事，主张「放缓节奏」而非无限期暂停，并称自己不是末日论者，也不是吹哨人。",
+   "why": "Google 拒绝置评。同一天 Anthropic 宣布给自家模型加限制，研究员则辞职替行业踩刹车，两边说法接近，但前者被指为商业动机，后者没有这层嫌疑。",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0d8378a19b1f61e3d5c450d04da3bfd",
+    "credit": "The Guardian",
+    "w": 1200,
+    "h": 630
+   }
+  },
+  {
+   "title": "FTC 与 DOJ：「反向收购式招人」也要做反垄断申报",
+   "body": "FTC 与 DOJ 发表联合政策声明：若一笔交易同时拿走团队和技术授权，就属于《HSR 法》下需要申报的资产收购，不申报可能面临法律行动。Verge 称，微软 2024 年与 Inflection AI 的交易（含 6.5 亿美元授权费）可能适用。",
+   "why": "大厂买 AI 初创的常见路径是招人加授权、不收购股权，这条路被明确划进监管视野。声明内容据 Verge 引 Bloomberg 转述。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "credit": "The Verge",
+    "w": 1200,
+    "h": 624
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anthropic 是科学自由的最大威胁之一（X 长帖）",
+     "en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "metric": "1864 分",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+     "title": "MIT + NO CLAUDE 许可证（MITNC-1.0）",
+     "en": "MIT + NO CLAUDE License",
+     "metric": "1586 分",
+     "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+     "title": "Tell HN：Opus 5.5 拒绝处理任何「生物相关」代码",
+     "en": "Tell HN: Opus 5.5 refuses to work on any biology-adjacent code",
+     "metric": "949 分",
+     "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+     "title": "1Password 将停用 Linux 办公设备",
+     "en": "1Password to stop using Linux devices after fake job interview led to breach",
+     "metric": "229 分",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+     "title": "别按 Claude API 价格付费",
+     "en": "Don't Pay Claude API Rates",
+     "metric": "207 分",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/artificial：互联网太离谱了（图片帖）",
+     "en": "The Internet is wild",
+     "metric": "2106 赞",
+     "url": "https://reddit.com/r/artificial/comments/1x36tu3/the_internet_is_wild/"
+    },
+    {
+     "title": "r/singularity：免费 Adobe 复刻作者发布开源 Office 三件套",
+     "en": "Creator of free Adobe clones unveils open-source Office replications",
+     "metric": "1481 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x3daf9/shock_and_awe_creator_of_free_adobe_clones/"
+    },
+    {
+     "title": "r/ClaudeAI：能在普通电脑跑 Sonnet 级模型的那天会很疯狂",
+     "en": "The day we can run Sonnet-level AI locally",
+     "metric": "889 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/"
+    },
+    {
+     "title": "r/singularity：GTA 5、MW2、Halo 被 AI 逆向移植到浏览器",
+     "en": "GTA 5, MW2, Halo ported to browser via AI reverse-engineering",
+     "metric": "820 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x38qz0/gta_5_modern_warfare_2_halo_and_many_other_games/"
+    },
+    {
+     "title": "r/ClaudeAI：Opus 5.5 做反编译和移植「太强」",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Neel Nanda：我今天从 Google 辞职",
+     "en": "I resigned from Google today",
+     "metric": "37 万+ 浏览（部分聚合页称 910 万）",
+     "url": "https://x.com/NeelNanda5/status/2134011578966216936"
+    },
+    {
+     "title": "Mark Kretschmann 批评 Anthropic 限制 AI 研究",
+     "en": "Mark Kretschmann on Anthropic's research limits",
+     "metric": "1.62 万赞 / 41.9 万浏览（转述）",
+     "url": "https://x.com/mark_k/status/2134189805395120497"
+    },
+    {
+     "title": "Tim Sweeney：这根本不是安全功能",
+     "en": "Tim Sweeney on Anthropic safeguards",
+     "metric": "TechCrunch 引用",
+     "url": "https://x.com/TimSweeneyEpic/status/2134306571178139792"
+    },
+    {
+     "title": "OpenAI：Skydive 登陆 Windows，Plus 限时免费试用",
+     "en": "ChatGPT Skydive on Windows",
+     "metric": "约 2951 赞（转述）",
+     "url": "https://x.com/ChatGPT/status/2134029835479499198"
+    },
+    {
+     "title": "马斯克：Grok 1.7T 下周发布、3.6T 圣诞前夕开训",
+     "en": "Musk lays out Grok training roadmap",
+     "metric": "3.3 万赞 / 310 万浏览（转述）",
+     "url": "https://nofomo.top/story/5437-musk-unveils-grok-training-roadmap"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Leonxlnx/cinetic：用代码和编程 agent 做电影感发布片",
+     "en": "Leonxlnx/cinetic",
+     "metric": "今日 +1,319 星",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+     "title": "mattpocock/skills：给真正工程师的技能库",
+     "en": "mattpocock/skills",
+     "metric": "今日 +1,170 星",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "fastrepl/anarlog：本地优先的开源会议笔记",
+     "en": "fastrepl/anarlog",
+     "metric": "今日 +595 星",
+     "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+     "title": "commaai/openpilot",
+     "en": "commaai/openpilot",
+     "metric": "今日 +382 星",
+     "url": "https://github.com/commaai/openpilot"
+    },
+    {
+     "title": "google/GNM：参数化人体模型生态",
+     "en": "google/GNM",
+     "metric": "今日 +351 星",
+     "url": "https://github.com/google/GNM"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#d49a00",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "ARC-AGI-3D：从抽象目标出发的 3D 任务执行基准",
+     "en": "ARC-AGI-3D",
+     "metric": "82 票",
+     "url": "https://huggingface.co/papers/2612.28817"
+    },
+    {
+     "title": "FEAL：首个智能体实验室考试",
+     "en": "FEAL: The First Exam for Agentic Laboratories",
+     "metric": "52 票（往期已收）",
+     "url": "https://huggingface.co/papers/2612.25628"
+    },
+    {
+     "title": "在能力前沿训练：用策略引导的任务合成训练自我改进的搜索智能体",
+     "en": "Training at the Capability Frontier",
+     "metric": "12 票",
+     "url": "https://huggingface.co/papers/2612.28290"
+    },
+    {
+     "title": "OctoPhys：解耦并发事件，生成物理合理的视频",
+     "en": "OctoPhys",
+     "metric": "10 票",
+     "url": "https://huggingface.co/papers/2612.29445"
+    },
+    {
+     "title": "具身流体智能基准",
+     "en": "Benchmarking Embodied Fluid Intelligence",
+     "metric": "8 票",
+     "url": "https://huggingface.co/papers/2612.29393"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "英文科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "TechCrunch：Anthropic 限制 AI 研究，是为安全还是「废掉」对手",
+     "en": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+     "metric": "TC 12-19",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "title": "Verge：ChatGPT 的 Skydive 语音控制上了 Windows",
+     "en": "ChatGPT's Skydive voice control is now on Windows",
+     "metric": "Verge 12-18",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+     "title": "Verge：FTC 与 DOJ 称「反向收购式招人」也须反垄断申报",
+     "en": "FTC and DOJ say reverse acquihires need antitrust review",
+     "metric": "Verge 12-18",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+     "title": "TechCrunch：Thinking Machines 发布实时 AI 模型有限预览",
+     "en": "Thinking Machines launches its real-time AI model in limited preview",
+     "metric": "TC 12-17",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+     "title": "Verge：Meta AI 眼镜上线 Muse 对话",
+     "en": "You can talk to Muse on Meta's AI smart glasses now",
+     "metric": "往期已写",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#0b57d0",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "对话陈安妮：搞破产了都要做仿生 Agent",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/517876.html"
+    },
+    {
+     "title": "谷歌 Jeff Dean 离职内幕曝光，谢尔盖·布林重新掌权",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/517864.html"
+    },
+    {
+     "title": "李连杰已经在用 Seedance 2.6",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/517567.html"
+    },
+    {
+     "title": "2 万多名大学生涌入 CANN 开源社区",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/517230.html"
+    },
+    {
+     "title": "OpenAI Skydive 刚发就被逆向，GitHub 6.3k 星",
+     "en": "OpenAI Skydive reverse-engineered",
+     "metric": "热门文章",
+     "url": "https://www.qbitai.com/2026/12/517519.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技门户",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Anthropic 限制 Claude 协助研究大模型训练，联合创始人称旨在防止「安全措施缩水的竞品」",
+     "en": "",
+     "metric": "IT之家 12-19 23:28",
+     "url": "https://www.ithome.com/1/044/645.htm"
+    },
+    {
+     "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告「AI 版切尔诺贝利事故」",
+     "en": "",
+     "metric": "IT之家 12-20 07:24",
+     "url": "https://www.ithome.com/1/044/643.htm"
+    },
+    {
+     "title": "苹果为 Siri 智能体招兵买马",
+     "en": "",
+     "metric": "IT之家 12-19",
+     "url": "https://www.ithome.com/1/044/635.htm"
+    },
+    {
+     "title": "AI 管飞机差点帮倒忙：空管员向国会举报 FAA 的 SMART 系统",
+     "en": "",
+     "metric": "IT之家 12-19",
+     "url": "https://www.ithome.com/1/044/639.htm"
+    },
+    {
+     "title": "美国《新闻周刊》起诉 OpenAI 擅用数万篇文章训练",
+     "en": "",
+     "metric": "IT之家 12-19",
+     "url": "https://www.ithome.com/1/044/646.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#8c1b11",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Anna's Archive 关停背后的讽刺",
+     "en": "The irony behind Anna's Archive shutdown",
+     "metric": "124 分",
+     "url": "https://carette.xyz/posts/money_vs_justice/"
+    },
+    {
+     "title": "Git 为 3.0 版本做准备",
+     "en": "Git prepares for its 3.0 release",
+     "metric": "18 分",
+     "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/"
+    },
+    {
+     "title": "1983 年的终端让我发现 systemd 悄悄钩进 bash",
+     "en": "systemd is hooking into bash to silently reveal machine information",
+     "metric": "36 分",
+     "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information"
+    },
+    {
+     "title": "用了 8 年 Gleam",
+     "en": "8 years with Gleam",
+     "metric": "49 分",
+     "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/"
+    },
+    {
+     "title": "再看 Anthropic 已验证的 Rattle 解析器里的三个 bug",
+     "en": "Three bugs in Anthropic's verified Rattle parser",
+     "metric": "5 分（往期已写）",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "刹车之争",
+   "kicker": "谁有资格说「慢一点」",
+   "items": [
+    {
+     "title": "社区称：Opus 5.5 把「生物相关」代码拦下了",
+     "note": "单个博士后自述，未经证实；评论区另有人称 [cyber] 同样误拦。",
+     "src": "Hacker News",
+     "metric": "HN 949 分",
+     "url": "https://news.ycombinator.com/item?id=50968353"
+    },
+    {
+     "title": "MIT + NO CLAUDE 许可证冲上 HN 第二",
+     "note": "MIT 式许可，明确把 Anthropic 排除在外，直接回应封锁。",
+     "src": "GitHub",
+     "metric": "HN 1586 分",
+     "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+     "title": "Sweeney、Sacks 批评封锁是反竞争而非安全",
+     "note": "Anthropic 的回应是：内部模型可守住成果，外发模型守不住。",
+     "src": "TechCrunch",
+     "metric": "12-19",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+    },
+    {
+     "title": "Anthropic 更希望由法律统一设「等待期」",
+     "note": "文中提到可能 60–90 天，并授权政府叫停训练或发布。",
+     "src": "Anthropic",
+     "metric": "12-18",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ]
+  },
+  {
+   "name": "入口与数据",
+   "kicker": "语音、聊天摘要和实时模型",
+   "items": [
+    {
+     "title": "OpenAI Skydive 语音控电脑上了 Windows",
+     "note": "Plus 等计划到 1 月 2 日每周可免费试一小时。",
+     "src": "The Verge",
+     "metric": "12-18",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+     "title": "据报道，Meta Muse 新增「兴趣」连接器",
+     "note": "对新用户默认开启，Meta 称 3 月 31 日前不用于个性化广告。",
+     "src": "explainx（转述 Axios）",
+     "metric": "12-19",
+     "url": "https://explainx.ai/blog/meta-muse-interests-share-chats-facebook-instagram-ads-default-december-2026"
+    },
+    {
+     "title": "Thinking Machines 实时模型开放有限预览",
+     "note": "距首次演示约七个月，目前仅限预览。",
+     "src": "TechCrunch",
+     "metric": "12-17",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+     "title": "ARC-AGI-3D 登 HF 日榜第一",
+     "note": "在模拟 3D 环境里测从抽象目标出发的任务执行。",
+     "src": "Hugging Face Papers",
+     "metric": "HF 82 赞",
+     "url": "https://huggingface.co/papers/2612.28817"
+    }
+   ]
+  },
+  {
+   "name": "工程师手边",
+   "kicker": "防什么、用什么",
+   "items": [
+    {
+     "title": "1Password 将停用 Linux 办公设备",
+     "note": "起因是一次假面试引发的入侵。",
+     "src": "The Register",
+     "metric": "HN 229 分",
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    },
+    {
+     "title": "cinetic 一天涨 1319 星",
+     "note": "让编程 agent 做发布片；同榜 skills 库涨 1170 星。",
+     "src": "GitHub Trending",
+     "metric": "+1,319 星",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+     "title": "本地优先会议笔记 anarlog 日榜上榜",
+     "note": "无机器人入会，本地 SQLite，Rust 写成。",
+     "src": "GitHub Trending",
+     "metric": "+595 星",
+     "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+     "title": "Git 为 3.0 版本做准备",
+     "note": "LWN 报道，为订阅者分享链接。",
+     "src": "LWN / Lobsters",
+     "metric": "Lobsters 18 分",
+     "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "Anthropic 承认过去的暗中降质是错误，这次改成可见回退；但限制只管外发模型，信任仍要靠时间补。",
+  "同一天出现公司自限和研究员辞职，说明「放慢」已从学术观点变成人事和商业选择。",
+  "监管盯上招人加授权，意味着大厂吸收 AI 团队的捷径要多走一道申报。"
+ ],
+ "xhs": {
+  "title": "AI 刹车没踩稳，吵声先来了",
+  "cover": "刹车才踩\n争吵先来",
+  "deck": "封锁、辞职、反垄断",
+  "intro": "今天三件事：Anthropic 宣布从下一代 Opus 起封锁大模型预训练研究，TechCrunch 引用的统计里 374 条回应有 291 条反对；Google DeepMind 可解释性负责人 Neel Nanda 辞职，呼吁放缓 AI 研发；FTC 与 DOJ 表示，团队加技术授权的反向收购也要做反垄断申报。",
+  "oneliner": "放慢已有共识，由谁来踩刹车还在吵。",
+  "closing": "如果模型厂商给自己的产品加限制，你更愿意信公司的安全解释，还是更愿意由法律来统一规定？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "Anthropic",
+   "Claude",
+   "DeepMind",
+   "AI安全",
+   "反垄断",
+   "大模型",
+   "科技资讯",
+   "OpenAI"
+  ]
+ },
+ "sources": [
+  "Anthropic",
+  "The Guardian",
+  "The Verge",
+  "TechCrunch",
+  "IT之家",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "Lobsters"
+ ]
+}

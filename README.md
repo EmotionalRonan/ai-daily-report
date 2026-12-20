@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-19｜看得见，做得快，验证没跟上**（GPT-Live-1.2、Gemini Helium、Claude 生物猜想）· [网页](reports/2026-12-19/index.html) · 公众号 reports/2026-12-19/wechat/ · 小红书 reports/2026-12-19/xhs/
+- **2026-12-20｜AI 刹车还没踩稳，争吵先来了**（Anthropic 封锁预训练研究、DeepMind 研究员辞职、FTC 盯上反向收购）· [网页](reports/2026-12-20/index.html) · 公众号 reports/2026-12-20/wechat/ · 小红书 reports/2026-12-20/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/

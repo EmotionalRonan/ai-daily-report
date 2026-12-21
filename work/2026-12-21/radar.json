@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anthropic 流量屏蔽清单：开发者号召从自家网站拦截 Anthropic 爬虫",
+     "en": "Block Anthropic traffic from your websites",
+     "metric": "1354 分",
+     "url": "https://news.ycombinator.com/item?id=50976255",
+     "time": "12-20~21",
+     "what": "对封锁预训练研究的民间回应，项目本身未核"
+    },
+    {
+     "title": "Cloudflare 拦截试图规避指纹识别的用户",
+     "en": "Cloudflare blocks users who try to avoid being fingerprinted",
+     "metric": "642 分",
+     "url": "https://news.ycombinator.com/item?id=50975635",
+     "time": "12-20~21",
+     "what": "帖子配图为论坛截图，细节待核"
+    },
+    {
+     "title": "TypeScript 新增 Content Mapper API",
+     "en": "TypeScript's new Content Mapper API is a big deal",
+     "metric": "529 分",
+     "url": "https://colinhacks.com/essays/typescript-content-mappers",
+     "time": "12-20~21",
+     "what": "TS 7.1 让 tsc 直接读 .sql/.vue/.toml 等文件并给出类型"
+    },
+    {
+     "title": "我拿到了所有人的 Gemini 聊天标题实时流",
+     "en": "I got a live feed of everyone's Gemini chat titles",
+     "metric": "316 分",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "time": "12-20~21",
+     "what": "研究员披露 Gemini 通知通道未做归属校验，已修复并获 31,337 美元奖励"
+    },
+    {
+     "title": "Mistral 5 架构笔记",
+     "en": "Mistral 5 Architecture Notes",
+     "metric": "300 分",
+     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+     "time": "12-20~21",
+     "what": "Raschka 拆解 Mistral 5 Flash/Nano 的混合注意力与 MoE"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/ClaudeAI：能在普通电脑上本地跑 Sonnet 级 AI 的那天会很夸张",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "12-20~21",
+     "what": "讨论本地模型追上闭源的时间点"
+    },
+    {
+     "title": "r/singularity：GTA 5、使命召唤 MW2 等游戏被 AI 逆向移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo ... ported to browser thanks to AI reverse-engineering",
+     "metric": "820 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x38qz0/gta_5_modern_warfare_2_halo_and_many_other_games/",
+     "time": "12-20~21",
+     "what": "帖子来源未核"
+    },
+    {
+     "title": "r/singularity：Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x3gsc4/andrej_karpathy_breaks_down_the_capability_gap/",
+     "time": "12-20~21",
+     "what": "转发 Karpathy 的观点"
+    },
+    {
+     "title": "r/ClaudeAI：Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-20~21",
+     "what": "用户体验帖"
+    },
+    {
+     "title": "r/OpenAI：谢天谢地",
+     "en": "Thank god",
+     "metric": "485 赞",
+     "url": "https://reddit.com/r/OpenAI/comments/1x3d4z1/thank_god/",
+     "time": "12-20~21",
+     "what": "图片帖，内容待核"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "NVIDIA AI 官方号：限制研究让我们困惑",
+     "en": "Trying to restrict research confuses us",
+     "metric": "130 万+ 浏览（8 小时，转述 Axios）",
+     "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+     "time": "12-20~21",
+     "what": "Nvidia 公开表态，马斯克回复「Good point」；转述"
+    },
+    {
+     "title": "OpenAI 科学家 Dan Roberts：数学库「千禧年更新」",
+     "en": "millennial update",
+     "metric": "据 Verge 引述",
+     "url": "https://x.com/danintheory/status/2134458685774876774",
+     "time": "12-20~21",
+     "what": "宣称解出 BSD 猜想，Verge 称尚未独立验证"
+    },
+    {
+     "title": "OpenAIDevs：Skydive 支持 Windows",
+     "en": "Skydive for Windows",
+     "metric": "104 万+ 浏览（转述 AI Timeline）",
+     "url": "https://x.com/OpenAIDevs/status/2134039628982423836",
+     "time": "12-20~21",
+     "what": "计算机操控工具上 Windows；转述"
+    },
+    {
+     "title": "McCandlish 关于封锁预训练研究的帖子",
+     "en": "",
+     "metric": "1700 万+ 浏览（转述 Sach Suno，待核）",
+     "url": "https://sachsuno.com/anthropic-blocks-llm-pretraining-research-next-opus-x-backlash/",
+     "time": "12-20~21",
+     "what": "数字来自聚合站，未见一手统计"
+    },
+    {
+     "title": "Anthropic 员工回复开发者：现有模型微调不在限制内",
+     "en": "",
+     "metric": "86.5 万浏览（转述 Ai Lately）",
+     "url": "https://ailately.com/rn",
+     "time": "12-20~21",
+     "what": "澄清范围；转述"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "google/GNM：参数化人体模型与感知栈开源生态",
+     "en": "google/GNM",
+     "metric": "今日 +1,241 星",
+     "url": "https://github.com/google/GNM",
+     "time": "12-20~21",
+     "what": "从 GNM Head 起步的开放人体模型"
+    },
+    {
+     "title": "sickn33/agentic-awesome-skills：3800+ 可复用 agent 技能",
+     "en": "sickn33/agentic-awesome-skills",
+     "metric": "今日 +613 星",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "time": "12-20~21",
+     "what": "面向 Claude Code、Codex 等的技能库"
+    },
+    {
+     "title": "google-research/harness2",
+     "en": "google-research/harness2",
+     "metric": "今日 +357 星",
+     "url": "https://github.com/google-research/harness2",
+     "time": "12-20~21",
+     "what": "无简介，用途待核"
+    },
+    {
+     "title": "HiveForensics-AI/knolo-core：agent 间共享知识的开放框架",
+     "en": "HiveForensics-AI/knolo-core",
+     "metric": "今日 +326 星",
+     "url": "https://github.com/HiveForensics-AI/knolo-core",
+     "time": "12-20~21",
+     "what": "可验证的「知识镜像」，经 MCP 本地挂载"
+    },
+    {
+     "title": "antirez/ds4：DeepSeek 4 Flash/PRO 本地推理引擎",
+     "en": "antirez/ds4",
+     "metric": "今日 +202 星",
+     "url": "https://github.com/antirez/ds4",
+     "time": "12-20~21",
+     "what": "支持 Metal、CUDA、ROCm"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#d49a00",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "ARC-AGI-3D：从抽象目标出发的 3D 任务执行基准",
+     "en": "ARC-AGI-3D",
+     "metric": "88 票",
+     "url": "https://huggingface.co/papers/2612.28817",
+     "time": "12-20~21",
+     "what": "连续第二天在榜"
+    },
+    {
+     "title": "FEAL：首个面向「智能体实验室」的考试",
+     "en": "FEAL: The First Exam for Agentic Laboratories",
+     "metric": "54 票",
+     "url": "https://huggingface.co/papers/2612.25628",
+     "time": "12-20~21",
+     "what": "评测 agent 做实验的能力"
+    },
+    {
+     "title": "在能力前沿训练：用策略引导的任务合成让搜索 agent 自我提升",
+     "en": "Training at the Capability Frontier",
+     "metric": "14 票",
+     "url": "https://huggingface.co/papers/2612.28290",
+     "time": "12-20~21",
+     "what": "自我改进的搜索 agent"
+    },
+    {
+     "title": "具身流体智能基准",
+     "en": "Benchmarking Embodied Fluid Intelligence",
+     "metric": "12 票",
+     "url": "https://huggingface.co/papers/2612.29393",
+     "time": "12-20~21",
+     "what": "评测具身体对流体的理解"
+    },
+    {
+     "title": "OctoPhys：让生成视频更符合物理",
+     "en": "OctoPhys",
+     "metric": "11 票",
+     "url": "https://huggingface.co/papers/2612.29445",
+     "time": "12-20~21",
+     "what": "解耦并发事件"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "英文科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "The Verge：OpenAI 称又解出一道千禧年大奖难题",
+     "en": "OpenAI claims to have solved another prestigious Millennium Prize problem",
+     "metric": "Verge 12-20",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "time": "12-20",
+     "what": "BSD 猜想，900 页手稿加 Lean 证明，未独立验证"
+    },
+    {
+     "title": "TechCrunch：美国参议院一致通过新芯片出口管制",
+     "en": "US Senate passes new chip export controls",
+     "metric": "TC 12-20",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "time": "12-20",
+     "what": "法案转入众议院，最早周一表决"
+    },
+    {
+     "title": "TechCrunch：Chalamet 在 SNL 结尾呼吁 AI 护栏",
+     "en": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "metric": "TC 12-20",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+     "time": "12-20",
+     "what": "AI 话题进入大众娱乐节目"
+    },
+    {
+     "title": "TechCrunch：FAA 举报人称 AI 上线让空管员「困惑沮丧」",
+     "en": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+     "metric": "TC 12-19",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+     "time": "12-19",
+     "what": "AI 落地公共系统的代价"
+    },
+    {
+     "title": "The Verge：Meta 的 AI 数据中心考验国会新许可法",
+     "en": "Meta's massive AI data center is putting Congress' new permitting law to the test",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "time": "12-19",
+     "what": "新许可法首个试金石"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#0b57d0",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "华为盘古重写三大核心算子，昇腾上最高加速 3.5 倍并全开源",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/518186.html",
+     "time": "12-21",
+     "what": "国产算力栈开源"
+    },
+    {
+     "title": "马斯克、李飞飞齐刷屏：OpenAI 早期捕手预警 2027 年 AI 将 10 倍加速",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/518024.html",
+     "time": "12-21",
+     "what": "预测类文章"
+    },
+    {
+     "title": "赛力斯造了台能「过日子」的物理 AI 助手",
+     "en": "",
+     "metric": "首页置顶",
+     "url": "https://www.qbitai.com/2026/12/518025.html",
+     "time": "12-21",
+     "what": "车企做家用物理 AI"
+    },
+    {
+     "title": "A 社对外限速对内放行，下一代 Opus 不许外人用于大模型预训练",
+     "en": "",
+     "metric": "首页 15 小时前",
+     "url": "https://www.qbitai.com/2026/12/518018.html",
+     "time": "12-20",
+     "what": "国内媒体对封锁预训练研究的报道"
+    },
+    {
+     "title": "对话陈安妮：搞破产了都要做仿生 Agent",
+     "en": "",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/517876.html",
+     "time": "12-20",
+     "what": "人物访谈"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技门户",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "微软 CEO 纳德拉：前沿 AI 模型应优先供网络安全防御人员使用，且按成本价提供",
+     "en": "",
+     "metric": "IT之家 12-21 07:21",
+     "url": "https://www.ithome.com/1/044/851.htm",
+     "time": "12-21",
+     "what": "回应「向纵火犯买灭火器」的说法"
+    },
+    {
+     "title": "独立开发者将 DLSS 5 搬进浏览器，获英伟达研发人员认可",
+     "en": "",
+     "metric": "IT之家 12-21",
+     "url": "https://www.ithome.com/1/044/856.htm",
+     "time": "12-21",
+     "what": "图形技术浏览器移植"
+    },
+    {
+     "title": "IT 早报 1221：特朗普称芯片不卖中国很荒唐等",
+     "en": "",
+     "metric": "IT之家 12-21",
+     "url": "https://www.ithome.com/1/044/854.htm",
+     "time": "12-21",
+     "what": "综合早报"
+    },
+    {
+     "title": "星河动力智神星一号火箭垂直起降验证飞行，落点精度 1.72 米",
+     "en": "",
+     "metric": "IT之家 12-21",
+     "url": "https://www.ithome.com/1/044/853.htm",
+     "time": "12-21",
+     "what": "国产可回收火箭试验"
+    },
+    {
+     "title": "苹果明年起在日本向第三方配件开放通知回复、近距离配对等功能",
+     "en": "",
+     "metric": "IT之家 12-21",
+     "url": "https://www.ithome.com/1/044/850.htm",
+     "time": "12-21",
+     "what": "监管压力下的开放"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#8c1b11",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Adobe Must Die",
+     "en": "Adobe Must Die",
+     "metric": "93 分",
+     "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+     "time": "12-20~21",
+     "what": "视频"
+    },
+    {
+     "title": "这个想法太酷，我忍不住试了",
+     "en": "The idea was so cool, I just had to try it",
+     "metric": "51 分",
+     "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+     "time": "12-20~21",
+     "what": "界面设计随笔"
+    },
+    {
+     "title": "Compiler Explorer 12 月 17–19 日被攻击事件复盘",
+     "en": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+     "metric": "33 分",
+     "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+     "time": "12-20~21",
+     "what": "在线编译器遭入侵复盘"
+    },
+    {
+     "title": "Ruby 4.1 是内存效率最高的 Ruby 版本",
+     "en": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+     "metric": "23 分",
+     "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+     "time": "12-20~21",
+     "what": "Shopify 工程博客"
+    },
+    {
+     "title": "一个存在 17 年的 macOS 漏洞",
+     "en": "A 17 year old macOS bug",
+     "metric": "9 分",
+     "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+     "time": "12-20~21",
+     "what": "安全博客"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "OpenAI 称解出 BSD 猜想（千禧年大奖难题之一），附 900 页手稿与 Lean 证明，尚未独立验证",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "why": "Verge 全文已读；Clay 研究所规则要求发表后经受两年检验；与 9 月、11 月两次同类宣布连成一线",
+   "pick": true,
+   "status": "已核二手（Verge），一手为 OpenAI 数学库与 X 帖"
+  },
+  {
+   "title": "美国参议院一致通过新芯片出口管制，转入众议院",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "why": "TC 全文已读，含三部法案合并、芯片位置追踪要求；众议院最早周一表决",
+   "pick": true,
+   "status": "已核（TC 引 CNBC）"
+  },
+  {
+   "title": "Gemini 通知通道泄露他人聊天标题：研究员披露，Google 已修复并付 31,337 美元奖励",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "why": "一手研究员文章全文已读，时间线清楚；修复后复测无事件，未证明已被滥用",
+   "pick": true,
+   "status": "已核一手（研究员自述，Google 未见评论）"
+  },
+  {
+   "title": "纳德拉：前沿 AI 模型应优先、按成本价供给网络安全防御者",
+   "url": "https://www.ithome.com/1/044/851.htm",
+   "why": "IT之家全文已读，回应 Jamie Dimon 的说法；本人 X 帖未见原文",
+   "pick": false,
+   "status": "已核二手"
+  },
+  {
+   "title": "Nvidia 官方号公开批评 Anthropic 限制研究，马斯克回复",
+   "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
+   "why": "延续昨日头条，只有转述（AI Explorers Hub 引 Axios/TNW）",
+   "pick": false,
+   "status": "待核（转述）"
+  },
+  {
+   "title": "Mistral 5 Flash/Nano 开放权重发布，与 Nvidia 联合预训练",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "why": "Raschka 全文已读；发布日为 12-17，本期降为专题",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "TypeScript 7.1 Content Mappers",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "why": "HN 529 分；作者自己做了 Reylo，有利益相关，TS 官方博文未读",
+   "pick": false,
+   "status": "已核作者文章，官方待核"
+  }
+ ]
+}

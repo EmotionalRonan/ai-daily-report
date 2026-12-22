@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-21｜先宣布，后验证**（OpenAI 称解出 BSD 猜想、参议院通过芯片出口管制、Gemini 聊天标题泄露）· [网页](reports/2026-12-21/index.html) · 公众号 reports/2026-12-21/wechat/ · 小红书 reports/2026-12-21/xhs/
+- **2026-12-22｜最强的，先关进门里**（Opus 5.6 限制预训练研究、OpenAI GPT-Ada 只给合作方、国会通过芯片出口管制）· [网页](reports/2026-12-22/index.html) · 公众号 reports/2026-12-22/wechat/ · 小红书 reports/2026-12-22/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/

@@ -1,0 +1,533 @@
+{
+ "date": "2026-12-22",
+ "weekday": "周二",
+ "issue": 53,
+ "title": "最强的，先关进门里",
+ "subtitle": "Opus 5.6 限制预训练研究 / OpenAI GPT-Ada 只给合作方 / 国会通过芯片出口管制",
+ "lead": "Anthropic 发布 Opus 5.6，同时限制预训练等研究用途；OpenAI 的 GPT-Ada 只给选定合作方；美国国会两院一致通过芯片出口管制。三方都说是为了安全，门由谁开、谁来验证，现在都由发布者自己说了算。",
+ "headlines": [
+  {
+   "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6，并限制预训练等研究用途",
+   "body": "Anthropic 周一发布 Opus 5.6 和 Sonnet 5.6，价格与上一代相同，Sonnet 5.6 成为免费版默认模型。新模型对生物、网络安全、密码学和大模型预训练研究加了防护，触发时多数请求会转给旧模型。据 Verge，这些限制不适用于 Anthropic 内部模型。",
+   "why": "联合创始人 McCandlish 写道「预计这个做法不受欢迎」。批评者说这是在限制对手，Anthropic 称出于安全，并承诺随误拦减少逐步放宽。",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+    "credit": "Anthropic",
+    "w": 1600,
+    "h": 840
+   }
+  },
+  {
+   "title": "OpenAI 推出 Voyager 计划，GPT-Ada 只给选定合作方",
+   "body": "OpenAI 推出 Voyager 计划，首个模型 GPT-Ada 不公开发售，只向选定企业和研究机构开放，AMD、Shopify、Epic Games 是首批伙伴。OpenAI 称它能从零设计 64 位 RISC-V 核、一名工程师两天造出 JS 引擎，数字均为自报。",
+   "why": "OpenAI 自称 GPT-Ada 在网络安全上达到其框架的「Critical」门槛。TechCrunch 称，OpenAI 似乎没让独立评估方测试它的对齐。",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/voyager/",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "credit": "OpenAI",
+    "w": 1600,
+    "h": 900
+   }
+  },
+  {
+   "title": "国会两院一致通过三部芯片出口管制法案，送交特朗普",
+   "body": "美国众议院周一以 331 比 0 通过芯片出口管制法案包，参议院此前已一致通过。包含 AI Overwatch、MATCH、Chip Security 三部法案：加强国会对芯片出口的监督，收紧制造设备限制，并要求先进芯片具备出口前核验位置的机制。",
+   "why": "据 Verge，特朗普是否签署尚不明确，但两院票数足以推翻否决。起因是围绕黄仁勋和 Nvidia 的丑闻，涉及一名被美方怀疑与芯片走私有关的高管，她尚未被起诉。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "credit": "The Verge",
+    "w": 1200,
+    "h": 624
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6",
+     "en": "Opus 5.6 and Sonnet 5.6",
+     "metric": "873 分",
+     "url": "https://news.ycombinator.com/item?id=50995718"
+    },
+    {
+     "title": "Pi Roam：开源智能体操作系统",
+     "en": "Pi Roam",
+     "metric": "639 分",
+     "url": "https://news.ycombinator.com/item?id=50993391"
+    },
+    {
+     "title": "OpenAI Voyager 计划",
+     "en": "OpenAI Voyager",
+     "metric": "507 分",
+     "url": "https://news.ycombinator.com/item?id=50990681"
+    },
+    {
+     "title": "别退订阅，开源你的 agent 轨迹",
+     "en": "Don't cancel your subscriptions, open-source your traces",
+     "metric": "454 分",
+     "url": "https://news.ycombinator.com/item?id=50997088"
+    },
+    {
+     "title": "Google Antigravity 上线 Android 与 iOS",
+     "en": "Google Antigravity on Android and iOS",
+     "metric": "329 分",
+     "url": "https://news.ycombinator.com/item?id=50994007"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/ClaudeAI：本地跑 Sonnet 级 AI 的那天会很夸张",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/"
+    },
+    {
+     "title": "r/singularity：Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x3gsc4/andrej_karpathy_breaks_down_the_capability_gap/"
+    },
+    {
+     "title": "r/ClaudeAI：Claude 与 Cowork 的 Projects 上线",
+     "en": "New Projects rolling out for Chat and Cowork",
+     "metric": "358 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/"
+    },
+    {
+     "title": "r/LocalLLaMA：10–16GB 显存可跑模型排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/"
+    },
+    {
+     "title": "r/LocalLLaMA：RTX 5090 为何卖到 5000 美元",
+     "en": "Here's why RTX 5090 costs $5,000",
+     "metric": "463 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x37tg6/heres_why_rtx_5090_costs_5000_ai_firms_are_buying/"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Claude 官方号：Opus 5.6 与 Sonnet 5.6 发布帖",
+     "en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "metric": "约 470 万浏览（转述 bestlaunchvideos 统计）",
+     "url": "https://x.com/claudeai/status/2135097185549070631"
+    },
+    {
+     "title": "OpenAI 官方号：Voyager 发布帖",
+     "en": "OpenAI Voyager",
+     "metric": "约 230 万浏览、2.4 万赞（转述 Ai Lately）",
+     "url": "https://x.com/OpenAI/status/2135014455620846027"
+    },
+    {
+     "title": "Noam Brown：GPT-Ada 做出扑克 bot",
+     "en": "Noam Brown on GPT-Ada poker bot",
+     "metric": "据 TechCrunch 引述",
+     "url": "https://x.com/polynoamial/status/2135017304492564807"
+    },
+    {
+     "title": "Theo：Opus 5.6 早期测试「absolutely nuts」",
+     "en": "Theo on Opus 5.6",
+     "metric": "6100+ 赞（转述）",
+     "url": "https://news.nabulines.com/2026/12/21/theo-calls-early-opus-5-6-test-absolutely-nuts-and-his-new-default-model"
+    },
+    {
+     "title": "SemiAnalysis：Opus 5.6 在 GDPx 得 33.7%，与 GPT-Ada 33.6% 持平",
+     "en": "SemiAnalysis GDPx",
+     "metric": "49 条回复（转述）",
+     "url": "https://x.com/SemiAnalysis_/status/2135097998149394837"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Leonxlnx/cinetic：用代码和编码 agent 做电影级发布片",
+     "en": "Leonxlnx/cinetic",
+     "metric": "今日 +1,919 星",
+     "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+     "title": "google/GNM：参数化人体模型与感知栈",
+     "en": "google/GNM",
+     "metric": "今日 +1,826 星",
+     "url": "https://github.com/google/GNM"
+    },
+    {
+     "title": "debpalash/VoiceStudio：本地运行的开源 ElevenLabs 替代",
+     "en": "debpalash/VoiceStudio",
+     "metric": "今日 +1,738 星",
+     "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+     "title": "openhackai/OpenHack：开源渗透测试 harness",
+     "en": "openhackai/OpenHack",
+     "metric": "今日 +1,189 星",
+     "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+     "title": "fastrepl/anarlog：本地优先、无机器人入会的 AI 会议笔记",
+     "en": "fastrepl/anarlog",
+     "metric": "今日 +791 星",
+     "url": "https://github.com/fastrepl/anarlog"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#d49a00",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "视频生成模型真能学会推理吗",
+     "en": "Can Video Generation Models Really Learn to Reason?",
+     "metric": "53 票",
+     "url": "https://huggingface.co/papers/2612.19990"
+    },
+    {
+     "title": "CoTWatch：用激活预言机监控思维链",
+     "en": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+     "metric": "10 票",
+     "url": "https://huggingface.co/papers/2612.30946"
+    },
+    {
+     "title": "权重空间编程能否取代 GRPO 做后训练",
+     "en": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+     "metric": "9 票",
+     "url": "https://huggingface.co/papers/2612.25872"
+    },
+    {
+     "title": "用小型视觉语言模型做隐私保护的视频理解",
+     "en": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+     "metric": "8 票",
+     "url": "https://huggingface.co/papers/2612.08468"
+    },
+    {
+     "title": "权重平均会悄悄丢掉独有知识",
+     "en": "Weight Averaging Silently Drops Exclusive Knowledge",
+     "metric": "5 票",
+     "url": "https://huggingface.co/papers/2612.30467"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "英文科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Verge：英伟达丑闻推动国会收紧芯片出口",
+     "en": "Nvidia scandal propels Congress to crack down on chip exports",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+     "title": "Verge：Anthropic 新模型附带对 AI 研究的限制",
+     "en": "Anthropic debuts new models with controversial restrictions on AI research",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+     "title": "TechCrunch：OpenAI 为 GPT-Ada 找合作伙伴",
+     "en": "OpenAI wants partners for GPT-Ada",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+    },
+    {
+     "title": "TechCrunch：OpenAI 放宽网络安全人员使用限制",
+     "en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+     "title": "TechCrunch：Google DeepMind 研究员 Neel Nanda 辞职",
+     "en": "Another AI employee leaves Google over frontier pacing concerns",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#0b57d0",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "量子位首页抓取为空",
+     "en": "",
+     "metric": "—",
+     "url": "https://www.qbitai.com/"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技门户",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，一段话生成可 3D 打印模型",
+     "en": "",
+     "metric": "IT之家 12-22 07:06",
+     "url": "https://www.ithome.com/1/045/428.htm"
+    },
+    {
+     "title": "OpenAI 发布 GPT-6.2 Cyber，放宽护栏助力网络防御",
+     "en": "",
+     "metric": "IT之家 12-22 07:17",
+     "url": "https://www.ithome.com/1/045/429.htm"
+    },
+    {
+     "title": "SpaceX 星舰第 16 次试飞入轨，时隔近两年塔架接住超级重型助推器",
+     "en": "",
+     "metric": "IT之家 12-22 06:52",
+     "url": "https://www.ithome.com/1/045/426.htm"
+    },
+    {
+     "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
+     "en": "",
+     "metric": "IT之家 12-22 07:25",
+     "url": "https://www.ithome.com/1/045/431.htm"
+    },
+    {
+     "title": "曝 DeepSeek 将首次向普通用户收费，按量计费",
+     "en": "",
+     "metric": "IT之家 IT早报 12-22",
+     "url": "https://www.ithome.com/1/045/432.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#8c1b11",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "这个想法太酷了，我非试不可",
+     "en": "The idea was so cool, I just had to try it",
+     "metric": "85 分",
+     "url": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"
+    },
+    {
+     "title": "参与 Servo，为所有人改进 Web 平台",
+     "en": "Working on Servo and improving the web platform for everyone",
+     "metric": "69 分",
+     "url": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform"
+    },
+    {
+     "title": "我们家里也有 protobuf",
+     "en": "We have protobuf at home",
+     "metric": "60 分",
+     "url": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home"
+    },
+    {
+     "title": "Compiler Explorer 12-17 至 12-19 入侵事件复盘",
+     "en": "Postmortem on Compiler Explorer hacks",
+     "metric": "51 分",
+     "url": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks"
+    },
+    {
+     "title": "yubikey-agent 支持后量子 SSH 密钥",
+     "en": "yubikey-agent, Now with Post-Quantum SSH Keys",
+     "metric": "41 分",
+     "url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "门槛与限制",
+   "kicker": "谁能用，谁来定",
+   "items": [
+    {
+     "title": "OpenAI 发布 GPT-6.2 Cyber，放宽安全人员限制",
+     "note": "首批只向通过资质审核的防御团队开放。",
+     "src": "IT之家（转 TC）",
+     "metric": "12-22",
+     "url": "https://www.ithome.com/1/045/429.htm"
+    },
+    {
+     "title": "DeepMind 研究员 Nanda 辞职，呼吁放慢前沿",
+     "note": "据 TechCrunch 摘要，全文未读。",
+     "src": "TechCrunch",
+     "metric": "12-21",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+    },
+    {
+     "title": "GDPx 评测：Opus 5.6 与 GPT-Ada 持平",
+     "note": "33.7% 对 33.6%，SemiAnalysis 自家数字，未复现。",
+     "src": "X（转述）",
+     "metric": "X 12-21",
+     "url": "https://x.com/SemiAnalysis_/status/2135097998149394837"
+    },
+    {
+     "title": "Vals 称 Opus 5.6 因新防护拒绝了预训练类评测任务",
+     "note": "据 Vals 帖子转述；换算口径不同，排名差很大。",
+     "src": "Aligned News（转述）",
+     "metric": "X 12-21",
+     "url": "https://alignednews.com/stories/pulse-x-2135098969021903277"
+    }
+   ]
+  },
+  {
+   "name": "模型与工具",
+   "kicker": "智能体开始有了入口",
+   "items": [
+    {
+     "title": "Earendil 发布开源智能体系统 Pi Roam",
+     "note": "HN 639 分；称融资 2500 万美元，据 TC 摘要。",
+     "src": "TechCrunch",
+     "metric": "HN 639 分",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+    },
+    {
+     "title": "Instinct 成首个获准接入亚马逊商品的第三方 AI 助手",
+     "note": "结账仍要走 Alexa，亚马逊把入口握在自己手里。",
+     "src": "The Verge",
+     "metric": "12-21",
+     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "title": "Antigravity 上线 Android 与 iOS",
+     "note": "HN 329 分；官方博文未细读，功能以原文为准。",
+     "src": "Google",
+     "metric": "HN 329 分",
+     "url": "https://antigravity.google/blog/antigravity-mobile/"
+    },
+    {
+     "title": "Proton 推出主打隐私的翻译服务，对标 Google 翻译",
+     "note": "只读到 TechCrunch 标题与摘要。",
+     "src": "TechCrunch",
+     "metric": "12-21",
+     "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
+    }
+   ]
+  },
+  {
+   "name": "社区与传闻",
+   "kicker": "反应比官方快",
+   "items": [
+    {
+     "title": "据报道，DeepSeek 将首次向普通用户收费",
+     "note": "仅晚点 LatePost 爆料，官方未确认。",
+     "src": "IT之家",
+     "metric": "12-21",
+     "url": "https://www.ithome.com/1/045/432.htm"
+    },
+    {
+     "title": "谷歌删除谈 AI 搜索使点击减少的博文，称「编辑失误」",
+     "note": "博文称点击原文的人「大幅减少」，与谷歌一贯说法相反。",
+     "src": "TechCrunch",
+     "metric": "12-21",
+     "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+    },
+    {
+     "title": "skills.sh 上 4000 个恶意技能投放窃密木马",
+     "note": "JFrog 研究博客，HN 255 分；细节未逐条核。",
+     "src": "JFrog",
+     "metric": "HN 255 分",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+     "title": "Compiler Explorer 发布被入侵事件复盘",
+     "note": "12-17 至 19 日事件；作者 Matt Godbolt，正文未读。",
+     "src": "Patreon",
+     "metric": "Lobsters 51 分",
+     "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "三件事都在给能力设门槛：模型按用途拦，按客户放，芯片按位置查。",
+  "限制若不适用于自家内部模型，就很难只用安全来解释；Anthropic 自己也预计这会不受欢迎。",
+  "GPT-Ada 的数字全是 OpenAI 自报，独立评测缺位，「最强」目前只是一份自述。"
+ ],
+ "xhs": {
+  "title": "最强模型，先关进门里",
+  "cover": "最强模型\n先关进门里",
+  "deck": "限制、邀请、出口管制",
+  "intro": "今天三件事：Anthropic 发布 Opus 5.6，同时限制预训练等研究用途，据 Verge 限制不适用于内部模型；OpenAI 推出 Voyager，GPT-Ada 只给选定合作方，能力数字均为自报；美国国会两院一致通过芯片出口管制，送交特朗普。",
+  "oneliner": "理由都是安全，但门由谁开，谁来验证，目前都是发布者自己说了算。",
+  "closing": "如果最强的模型只对少数机构开放，你觉得该由谁来决定谁能用？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "Anthropic",
+   "Claude",
+   "OpenAI",
+   "GPT-Ada",
+   "芯片出口",
+   "Nvidia",
+   "大模型",
+   "科技资讯"
+  ]
+ },
+ "sources": [
+  "Anthropic",
+  "OpenAI",
+  "The Verge",
+  "TechCrunch",
+  "IT之家",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "Lobsters"
+ ]
+}

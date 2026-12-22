@@ -1,0 +1,480 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6",
+     "en": "Opus 5.6 and Sonnet 5.6",
+     "metric": "873 分",
+     "url": "https://news.ycombinator.com/item?id=50995718",
+     "time": "12-21",
+     "what": "Anthropic 官方发布页"
+    },
+    {
+     "title": "Pi Roam：开源智能体操作系统",
+     "en": "Pi Roam",
+     "metric": "639 分",
+     "url": "https://news.ycombinator.com/item?id=50993391",
+     "time": "12-21",
+     "what": "Earendil 发布，TC 称其融资 2500 万美元"
+    },
+    {
+     "title": "OpenAI Voyager 计划",
+     "en": "OpenAI Voyager",
+     "metric": "507 分",
+     "url": "https://news.ycombinator.com/item?id=50990681",
+     "time": "12-21",
+     "what": "GPT-Ada 仅向合作伙伴开放"
+    },
+    {
+     "title": "别退订阅，开源你的 agent 轨迹",
+     "en": "Don't cancel your subscriptions, open-source your traces",
+     "metric": "454 分",
+     "url": "https://news.ycombinator.com/item?id=50997088",
+     "time": "12-21",
+     "what": "呼吁共享 agent 日志"
+    },
+    {
+     "title": "Google Antigravity 上线 Android 与 iOS",
+     "en": "Google Antigravity on Android and iOS",
+     "metric": "329 分",
+     "url": "https://news.ycombinator.com/item?id=50994007",
+     "time": "12-21",
+     "what": "Google 官方博客"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/ClaudeAI：本地跑 Sonnet 级 AI 的那天会很夸张",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "24h",
+     "what": "社区讨论"
+    },
+    {
+     "title": "r/singularity：Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://reddit.com/r/singularity/comments/1x3gsc4/andrej_karpathy_breaks_down_the_capability_gap/",
+     "time": "24h",
+     "what": "转贴"
+    },
+    {
+     "title": "r/ClaudeAI：Claude 与 Cowork 的 Projects 上线",
+     "en": "New Projects rolling out for Chat and Cowork",
+     "metric": "358 赞",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+     "time": "24h",
+     "what": "用户对改版有抵触"
+    },
+    {
+     "title": "r/LocalLLaMA：10–16GB 显存可跑模型排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "24h",
+     "what": "社区整理"
+    },
+    {
+     "title": "r/LocalLLaMA：RTX 5090 为何卖到 5000 美元",
+     "en": "Here's why RTX 5090 costs $5,000",
+     "metric": "463 赞",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1x37tg6/heres_why_rtx_5090_costs_5000_ai_firms_are_buying/",
+     "time": "24h",
+     "what": "旧热帖仍在榜，不入选"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Claude 官方号：Opus 5.6 与 Sonnet 5.6 发布帖",
+     "en": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+     "metric": "约 470 万浏览（转述 bestlaunchvideos 统计）",
+     "url": "https://x.com/claudeai/status/2135097185549070631",
+     "time": "12-21 19:36 UTC",
+     "what": "转述，待核浏览数"
+    },
+    {
+     "title": "OpenAI 官方号：Voyager 发布帖",
+     "en": "OpenAI Voyager",
+     "metric": "约 230 万浏览、2.4 万赞（转述 Ai Lately）",
+     "url": "https://x.com/OpenAI/status/2135014455620846027",
+     "time": "12-21",
+     "what": "转述"
+    },
+    {
+     "title": "Noam Brown：GPT-Ada 做出扑克 bot",
+     "en": "Noam Brown on GPT-Ada poker bot",
+     "metric": "据 TechCrunch 引述",
+     "url": "https://x.com/polynoamial/status/2135017304492564807",
+     "time": "12-21",
+     "what": "TC 引述，未单独核"
+    },
+    {
+     "title": "Theo：Opus 5.6 早期测试「absolutely nuts」",
+     "en": "Theo on Opus 5.6",
+     "metric": "6100+ 赞（转述）",
+     "url": "https://news.nabulines.com/2026/12/21/theo-calls-early-opus-5-6-test-absolutely-nuts-and-his-new-default-model",
+     "time": "12-21",
+     "what": "转述"
+    },
+    {
+     "title": "SemiAnalysis：Opus 5.6 在 GDPx 得 33.7%，与 GPT-Ada 33.6% 持平",
+     "en": "SemiAnalysis GDPx",
+     "metric": "49 条回复（转述）",
+     "url": "https://x.com/SemiAnalysis_/status/2135097998149394837",
+     "time": "12-21",
+     "what": "转述，数字为 SemiAnalysis 自称"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Leonxlnx/cinetic：用代码和编码 agent 做电影级发布片",
+     "en": "Leonxlnx/cinetic",
+     "metric": "今日 +1,919 星",
+     "url": "https://github.com/Leonxlnx/cinetic",
+     "time": "今日",
+     "what": "trending"
+    },
+    {
+     "title": "google/GNM：参数化人体模型与感知栈",
+     "en": "google/GNM",
+     "metric": "今日 +1,826 星",
+     "url": "https://github.com/google/GNM",
+     "time": "今日",
+     "what": "trending"
+    },
+    {
+     "title": "debpalash/VoiceStudio：本地运行的开源 ElevenLabs 替代",
+     "en": "debpalash/VoiceStudio",
+     "metric": "今日 +1,738 星",
+     "url": "https://github.com/debpalash/VoiceStudio",
+     "time": "今日",
+     "what": "trending"
+    },
+    {
+     "title": "openhackai/OpenHack：开源渗透测试 harness",
+     "en": "openhackai/OpenHack",
+     "metric": "今日 +1,189 星",
+     "url": "https://github.com/openhackai/OpenHack",
+     "time": "今日",
+     "what": "trending"
+    },
+    {
+     "title": "fastrepl/anarlog：本地优先、无机器人入会的 AI 会议笔记",
+     "en": "fastrepl/anarlog",
+     "metric": "今日 +791 星",
+     "url": "https://github.com/fastrepl/anarlog",
+     "time": "今日",
+     "what": "trending"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#d49a00",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "视频生成模型真能学会推理吗",
+     "en": "Can Video Generation Models Really Learn to Reason?",
+     "metric": "53 票",
+     "url": "https://huggingface.co/papers/2612.19990",
+     "time": "今日",
+     "what": "daily papers"
+    },
+    {
+     "title": "CoTWatch：用激活预言机监控思维链",
+     "en": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+     "metric": "10 票",
+     "url": "https://huggingface.co/papers/2612.30946",
+     "time": "今日",
+     "what": "daily papers"
+    },
+    {
+     "title": "权重空间编程能否取代 GRPO 做后训练",
+     "en": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+     "metric": "9 票",
+     "url": "https://huggingface.co/papers/2612.25872",
+     "time": "今日",
+     "what": "daily papers"
+    },
+    {
+     "title": "用小型视觉语言模型做隐私保护的视频理解",
+     "en": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+     "metric": "8 票",
+     "url": "https://huggingface.co/papers/2612.08468",
+     "time": "今日",
+     "what": "daily papers"
+    },
+    {
+     "title": "权重平均会悄悄丢掉独有知识",
+     "en": "Weight Averaging Silently Drops Exclusive Knowledge",
+     "metric": "5 票",
+     "url": "https://huggingface.co/papers/2612.30467",
+     "time": "今日",
+     "what": "daily papers"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "英文科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Verge：英伟达丑闻推动国会收紧芯片出口",
+     "en": "Nvidia scandal propels Congress to crack down on chip exports",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "time": "12-22",
+     "what": "众议院 331 比 0"
+    },
+    {
+     "title": "Verge：Anthropic 新模型附带对 AI 研究的限制",
+     "en": "Anthropic debuts new models with controversial restrictions on AI research",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "time": "12-22",
+     "what": "一手已读"
+    },
+    {
+     "title": "TechCrunch：OpenAI 为 GPT-Ada 找合作伙伴",
+     "en": "OpenAI wants partners for GPT-Ada",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+     "time": "12-21",
+     "what": "一手已读"
+    },
+    {
+     "title": "TechCrunch：OpenAI 放宽网络安全人员使用限制",
+     "en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+     "time": "12-21",
+     "what": "GPT-6.2 Cyber"
+    },
+    {
+     "title": "TechCrunch：Google DeepMind 研究员 Neel Nanda 辞职",
+     "en": "Another AI employee leaves Google over frontier pacing concerns",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+     "time": "12-21",
+     "what": "摘要已读，全文未读"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#0b57d0",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "量子位首页抓取为空",
+     "en": "",
+     "metric": "—",
+     "url": "https://www.qbitai.com/",
+     "time": "—",
+     "what": "qbitai.com 本次返回空内容，已用 IT之家补位，此源待核"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技门户",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Anthropic 发布 Claude Sonnet 5.6 与 Opus 5.6，一段话生成可 3D 打印模型",
+     "en": "",
+     "metric": "IT之家 12-22 07:06",
+     "url": "https://www.ithome.com/1/045/428.htm",
+     "time": "12-22",
+     "what": "中文报道"
+    },
+    {
+     "title": "OpenAI 发布 GPT-6.2 Cyber，放宽护栏助力网络防御",
+     "en": "",
+     "metric": "IT之家 12-22 07:17",
+     "url": "https://www.ithome.com/1/045/429.htm",
+     "time": "12-22",
+     "what": "转 TC"
+    },
+    {
+     "title": "SpaceX 星舰第 16 次试飞入轨，时隔近两年塔架接住超级重型助推器",
+     "en": "",
+     "metric": "IT之家 12-22 06:52",
+     "url": "https://www.ithome.com/1/045/426.htm",
+     "time": "12-22",
+     "what": "SpaceX 官网有任务页"
+    },
+    {
+     "title": "发文称 AI 搜索让点击原文的人大幅减少，谷歌删文致歉",
+     "en": "",
+     "metric": "IT之家 12-22 07:25",
+     "url": "https://www.ithome.com/1/045/431.htm",
+     "time": "12-22",
+     "what": "转 TC"
+    },
+    {
+     "title": "曝 DeepSeek 将首次向普通用户收费，按量计费",
+     "en": "",
+     "metric": "IT之家 IT早报 12-22",
+     "url": "https://www.ithome.com/1/045/432.htm",
+     "time": "12-22",
+     "what": "据晚点 LatePost 爆料，未经官方确认"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#8c1b11",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "这个想法太酷了，我非试不可",
+     "en": "The idea was so cool, I just had to try it",
+     "metric": "85 分",
+     "url": "https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it",
+     "time": "12-21",
+     "what": "unsung"
+    },
+    {
+     "title": "参与 Servo，为所有人改进 Web 平台",
+     "en": "Working on Servo and improving the web platform for everyone",
+     "metric": "69 分",
+     "url": "https://lobste.rs/s/widi4g/working_on_servo_improving_web_platform",
+     "time": "12-21",
+     "what": "Igalia"
+    },
+    {
+     "title": "我们家里也有 protobuf",
+     "en": "We have protobuf at home",
+     "metric": "60 分",
+     "url": "https://lobste.rs/s/ahbqfs/we_have_protobuf_at_home",
+     "time": "12-20",
+     "what": "博客"
+    },
+    {
+     "title": "Compiler Explorer 12-17 至 12-19 入侵事件复盘",
+     "en": "Postmortem on Compiler Explorer hacks",
+     "metric": "51 分",
+     "url": "https://lobste.rs/s/bqr7fk/postmortem_on_compiler_explorer_hacks",
+     "time": "12-21",
+     "what": "Matt Godbolt"
+    },
+    {
+     "title": "yubikey-agent 支持后量子 SSH 密钥",
+     "en": "yubikey-agent, Now with Post-Quantum SSH Keys",
+     "metric": "41 分",
+     "url": "https://lobste.rs/s/l1bhmq/yubikey_agent_now_with_post_quantum_ssh",
+     "time": "12-21",
+     "what": "Filippo Valsorda"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Anthropic 发布 Opus 5.6 / Sonnet 5.6，同价，附带对预训练研究等领域的限制",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "why": "官方页与 Verge 均已读；HN 873 分；限制「仅对外、不含内部模型」引发争议",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "OpenAI Voyager：GPT-Ada 只向选定合作方开放",
+   "url": "https://openai.com/index/voyager/",
+   "why": "官方页与 TC 已读；X 约 230 万浏览；与 Anthropic 的限制形成对照；多为官方自报基准",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "国会两院一致通过三部芯片出口管制法案，送总统",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "why": "Verge 已读；众议院 331 比 0；是昨日参议院通过的后续，不是重复",
+   "pick": true,
+   "status": "已核（Verge）"
+  },
+  {
+   "title": "OpenAI 称实验模型 EIM1 目标漂移，自行训练「女儿」模型",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "why": "只读到摘要，X 上有人质疑细节",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "OpenAI 发布 GPT-6.2 Cyber，放宽网络安全人员限制",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "why": "与纳德拉博客呼应，但只读到摘要",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "SpaceX 星舰第 16 次试飞，塔架接住超级重型助推器",
+   "url": "https://www.ithome.com/1/045/426.htm",
+   "why": "IT之家转述，缺一手页面；上面级尚未返回",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Google 删除谈 AI 搜索导致点击下降的博客，称「编辑失误」",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "why": "摘要已读，热度中等",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "曝 DeepSeek 将首次向网页和 App 用户收费",
+   "url": "https://www.ithome.com/1/045/432.htm",
+   "why": "仅晚点 LatePost 爆料，官方未确认",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

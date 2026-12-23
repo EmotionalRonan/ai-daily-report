@@ -104,9 +104,16 @@ def build(dpath):
             img, d = new(); y = header(d, f'头条{CN[i]}', 'TOP STORIES')
             if im:
                 ph = Image.open(os.path.join(ROOT, 'reports', dt, im['file'])).convert('RGB')
-                tw, th = 920, 518; r = max(tw / ph.width, th / ph.height)
-                ph = ph.resize((round(ph.width * r), round(ph.height * r)), Image.LANCZOS)
-                l, t = (ph.width - tw) // 2, (ph.height - th) // 2; ph = ph.crop((l, t, l + tw, t + th))
+                tw, th = 920, 518
+                if ph.width / ph.height < 1.7:  # 图表类偏方的图：整张放进框里，不裁掉标题和图例
+                    r = min(tw / ph.width, th / ph.height)
+                    inner = ph.resize((round(ph.width * r), round(ph.height * r)), Image.LANCZOS)
+                    ph = Image.new('RGB', (tw, th), inner.getpixel((2, 2)))
+                    ph.paste(inner, ((tw - inner.width) // 2, (th - inner.height) // 2))
+                else:
+                    r = max(tw / ph.width, th / ph.height)
+                    ph = ph.resize((round(ph.width * r), round(ph.height * r)), Image.LANCZOS)
+                    l, t = (ph.width - tw) // 2, (ph.height - th) // 2; ph = ph.crop((l, t, l + tw, t + th))
                 img.paste(ph, (80, y)); d.rectangle((80, y, 80 + tw - 1, y + th - 1), outline=RULE, width=2)
                 y += th + 14
                 d.text((80, y), '图片来源：' + im['credit'], font=F('reg', 24), fill=MUTE); y += 54

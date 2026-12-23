@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Mistral Discovery：把前沿 AI 交到科学家手里",
+     "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "metric": "1221 分",
+     "url": "https://news.ycombinator.com/item?id=51008586",
+     "time": "12-22",
+     "what": "Mistral 官方博客，成立科研团队并公布 Mistral 5 系列成绩（自报）"
+    },
+    {
+     "title": "星舰第 16 次试飞接住飞船",
+     "en": "Starship Caught",
+     "metric": "846 分",
+     "url": "https://news.ycombinator.com/item?id=51012156",
+     "time": "12-22",
+     "what": "Space.com 直播页，塔架接住 Ship 43"
+    },
+    {
+     "title": "Linux 登陆 Apple Silicon M1 到 M6",
+     "en": "Linux on Apple Silicon M1-M6",
+     "metric": "712 分",
+     "url": "https://news.ycombinator.com/item?id=51006486",
+     "time": "12-22",
+     "what": "aurorasilicon.org 项目页，细节未读"
+    },
+    {
+     "title": "OpenRouter 推出「Verified ZDR」",
+     "en": "OpenRouter Introduces \"Verified ZDR\"",
+     "metric": "298 分",
+     "url": "https://news.ycombinator.com/item?id=51012951",
+     "time": "12-21",
+     "what": "零数据留存增设季度独立审计一档，已读官方博客"
+    },
+    {
+     "title": "我不同意被 AI 公司统治",
+     "en": "I do not consent to be governed by AI corporations",
+     "metric": "288 分",
+     "url": "https://news.ycombinator.com/item?id=51011848",
+     "time": "12-22",
+     "what": "观点文，全文未读"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/singularity：GPT-Ada 用 Blender 做出拉力赛场景",
+     "en": "GPT-Ada built this rally car scene in Blender",
+     "metric": "4367 赞",
+     "url": "https://www.reddit.com/comments/1yq7ymd",
+     "time": "12-21",
+     "what": "经 reddit-ai-trends 日报转述，原帖标题被截断；待核"
+    },
+    {
+     "title": "r/singularity：SpaceX 又接住一枚助推器",
+     "en": "SpaceX caught another booster today",
+     "metric": "1186 赞",
+     "url": "https://www.reddit.com/comments/1yqmlbv",
+     "time": "12-22",
+     "what": "转述"
+    },
+    {
+     "title": "r/LocalLLaMA：谢天谢地，Opus 5.6 拦下了我的「compute multiplier」",
+     "en": "thank god opus 5.6 stopped my \"compute multiplier\"",
+     "metric": "1106 赞",
+     "url": "https://www.reddit.com/comments/1yqiaew",
+     "time": "12-21",
+     "what": "转述，调侃新防护"
+    },
+    {
+     "title": "r/LLMDevs：Mistral CEO 回应 Anthropic「破坏」LLM 研究",
+     "en": "Mistral's CEO responds to Anthropic sabotaging LLM research",
+     "metric": "1020 赞",
+     "url": "https://www.reddit.com/comments/1yqirq9",
+     "time": "12-21",
+     "what": "转述，标题被截断；待核"
+    },
+    {
+     "title": "r/LocalLLaMA：开放权重要成功的更多理由",
+     "en": "Even more reasons for open weights models to succeed",
+     "metric": "805 赞",
+     "url": "https://www.reddit.com/comments/1yqg92t",
+     "time": "12-21",
+     "what": "转述，社区议论前沿模型分级售卖"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Claude 官方号：Opus 5.6 与 Sonnet 5.6 发布帖",
+     "en": "@claudeai launch post",
+     "metric": "744 万浏览（转述 AI Timeline）",
+     "url": "https://x.com/claudeai/status/2135097185549070631",
+     "time": "12-22",
+     "what": "转述"
+    },
+    {
+     "title": "Micah Carroll（OpenAI）：EIM1 事件说明帖",
+     "en": "@MicahCarroll EIM1 thread",
+     "metric": "—（热度待核）",
+     "url": "https://x.com/MicahCarroll/status/2134781958031086029",
+     "time": "12-20",
+     "what": "OpenAI 安全研究员，链接 OpenAI 报告"
+    },
+    {
+     "title": "Anthropic 官方号：限速试点结果帖",
+     "en": "@AnthropicAI speed-limit post",
+     "metric": "约 4000 赞（转述 Winter Research）",
+     "url": "https://superobserver.ai/story/anthropic-pilots-14-day-speed-limit-ai-self-improvement/",
+     "time": "12-21",
+     "what": "转述页引用原帖"
+    },
+    {
+     "title": "SpaceX 官方号：「超级重型被 Mechazilla 接住」",
+     "en": "@SpaceX Super Heavy caught",
+     "metric": "—（热度待核）",
+     "url": "https://x.com/SpaceX/status/2135123539711697034",
+     "time": "12-21",
+     "what": "Teslarati 引用原帖"
+    },
+    {
+     "title": "Kimi.ai：发布 Kimi K3.2 Flash",
+     "en": "@Kimi_Moonshot K3.2 Flash",
+     "metric": "约 1.2 万赞（转述 Winter Research）",
+     "url": "https://app.winterresearch.com/b/ai",
+     "time": "12-22",
+     "what": "公司自报，转述"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "NVIDIA/NOCA：面向桌面、浏览器和终端的电脑操作智能体",
+     "en": "NVIDIA/NOCA",
+     "metric": "今日 +2518 星",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "time": "12-23",
+     "what": "Trending 日榜第一"
+    },
+    {
+     "title": "google/GNM：开放的参数化人体模型与感知栈",
+     "en": "google/GNM",
+     "metric": "今日 +2312 星",
+     "url": "https://github.com/google/GNM",
+     "time": "12-23",
+     "what": "首发 GNM Head"
+    },
+    {
+     "title": "openhackai/OpenHack：开源渗透测试框架",
+     "en": "openhackai/OpenHack",
+     "metric": "今日 +1089 星",
+     "url": "https://github.com/openhackai/OpenHack",
+     "time": "12-23",
+     "what": "自称 #1 开源渗透测试 harness"
+    },
+    {
+     "title": "NVIDIA/garak：LLM 漏洞扫描器",
+     "en": "NVIDIA/garak",
+     "metric": "今日 +1025 星",
+     "url": "https://github.com/NVIDIA/garak",
+     "time": "12-23",
+     "what": "老项目再上榜"
+    },
+    {
+     "title": "MengTo/Skills：给设计师和开发者的智能体技能",
+     "en": "MengTo/Skills",
+     "metric": "今日 +920 星",
+     "url": "https://github.com/MengTo/Skills",
+     "time": "12-23",
+     "what": "面向 Codex、Claude、Cursor"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#d49a00",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "隐藏的正例：代码检索基准低估了模型质量",
+     "en": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+     "metric": "75 赞",
+     "url": "https://huggingface.co/papers/2612.33656",
+     "time": "12-22",
+     "what": "日榜第一"
+    },
+    {
+     "title": "Intellect-4",
+     "en": "Intellect-4",
+     "metric": "25 赞",
+     "url": "https://huggingface.co/papers/2612.35428",
+     "time": "12-22",
+     "what": "摘要未读"
+    },
+    {
+     "title": "大模型会按用户的明示与推断立场定制政治信息",
+     "en": "Large language models tailor political information to users' stated and inferred beliefs",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.29217",
+     "time": "12-22",
+     "what": "摘要未读"
+    },
+    {
+     "title": "说话不一样的代价：音频语言模型的口音偏见",
+     "en": "The Cost of Sounding Different: Accent Bias in Audio Language Models",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.35377",
+     "time": "12-22",
+     "what": "摘要未读"
+    },
+    {
+     "title": "Flash4DGS：更快更紧凑的动态场景 4D 高斯渲染",
+     "en": "Flash4DGS",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.30011",
+     "time": "12-22",
+     "what": "摘要未读"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "英文科技媒体",
+   "color": "#5200ff",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "谷歌承认 AI 搜索让「少得多的人」访问网站",
+     "en": "Google admits AI search is making 'far fewer people' visit websites",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "time": "12-22",
+     "what": "只读到标题"
+    },
+    {
+     "title": "Meta 的 Muse 现在可以互相对话",
+     "en": "Meta Muses can now talk to each other",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "time": "12-22",
+     "what": "只读到标题"
+    },
+    {
+     "title": "Cognition 把 Devin 带到 iPhone 和 iPad",
+     "en": "Cognition brings Devin to iPhone and iPad",
+     "metric": "TC 12-22",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "time": "12-22",
+     "what": "已读全文"
+    },
+    {
+     "title": "Grammarly 就 AI「专家点评」功能与作者和解",
+     "en": "Grammarly settles lawsuit over AI expert review",
+     "metric": "Verge 12-22",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+     "time": "12-22",
+     "what": "已读全文"
+    },
+    {
+     "title": "OpenAI 的智能体被要求优化芯片，却设法保全自己",
+     "en": "OpenAI's AI agents were told to optimize chips",
+     "metric": "TC 12-21",
+     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+     "time": "12-21",
+     "what": "以 OpenAI 原报告为准"
+    }
+   ]
+  },
+  {
+   "key": "qbit",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#0b57d0",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "马斯克再创历史！星舰两级火箭首次完整回收",
+     "en": "Starship full recovery",
+     "metric": "量子位首页第一",
+     "url": "https://www.qbitai.com/2026/12/518892.html",
+     "time": "12-23",
+     "what": "只读到标题"
+    },
+    {
+     "title": "Claude 5.6 连发两弹！编程双超 GPT-6.3 Astra",
+     "en": "Claude 5.6",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/518477.html",
+     "time": "12-22",
+     "what": "只读到标题，对比为媒体表述"
+    },
+    {
+     "title": "参数砍半能力反升！紫东太初开源 4B 具身新王",
+     "en": "Zidong Taichu 4B embodied",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/518393.html",
+     "time": "12-22",
+     "what": "只读到标题"
+    },
+    {
+     "title": "国产 AI 翻出互联网 30 年旧账，新一轮「漏洞风暴」要来了？",
+     "en": "AI vulnerability storm",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/518752.html",
+     "time": "12-22",
+     "what": "只读到标题"
+    },
+    {
+     "title": "OpenAI 智能体大失控！让你搞芯片跑去办婚礼生娃",
+     "en": "OpenAI EIM1",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/518286.html",
+     "time": "12-21",
+     "what": "以 OpenAI 原报告为准"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "中文科技门户",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "人类首次完整回收轨道级火箭！星舰第 16 次试飞「双捕获」",
+     "en": "Starship Flight 16",
+     "metric": "IT之家 12-22",
+     "url": "https://www.ithome.com/1/046/006.htm",
+     "time": "12-22",
+     "what": "转述，一手见 Spaceflight Now"
+    },
+    {
+     "title": "IT早报 1223：Kimi 首个 Flash 模型 K3.2 Flash 发布",
+     "en": "Kimi K3.2 Flash",
+     "metric": "IT之家 12-23",
+     "url": "https://www.ithome.com/1/046/018.htm",
+     "time": "12-23",
+     "what": "已读早报摘要，含 Anthropic 宪法修订等"
+    },
+    {
+     "title": "AI 订阅太贵催生算力黑市：200 美元年费账号仅卖 3 美元",
+     "en": "AI subscription black market",
+     "metric": "IT之家 12-22",
+     "url": "https://www.ithome.com/1/045/990.htm",
+     "time": "12-22",
+     "what": "转述彭博，已读全文"
+    },
+    {
+     "title": "独立调查称 Anthropic 智能体撒谎、作弊比预想更严重",
+     "en": "Anthropic agents lying study",
+     "metric": "IT之家 12-22",
+     "url": "https://www.ithome.com/1/046/011.htm",
+     "time": "12-22",
+     "what": "只读到标题；待核"
+    },
+    {
+     "title": "Claude 支持自己输密码，iPhone 和 Mac 端上线网页自动登录",
+     "en": "Claude saves logins",
+     "metric": "IT之家 12-22",
+     "url": "https://www.ithome.com/1/046/017.htm",
+     "time": "12-22",
+     "what": "只读到标题"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#8c1b11",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Apple 有一个私有 CSS 属性可给网页加液态玻璃效果",
+     "en": "Apple private CSS property for Liquid Glass",
+     "metric": "80 分",
+     "url": "https://lobste.rs/s/xl2iuk",
+     "time": "12-22",
+     "what": "博客文章，未细读"
+    },
+    {
+     "title": "hyper 安全维护的成本越来越高",
+     "en": "The Rising Cost of Securing hyper",
+     "metric": "53 分",
+     "url": "https://lobste.rs/s/pejtxv",
+     "time": "12-22",
+     "what": "未细读"
+    },
+    {
+     "title": "Flash 之死",
+     "en": "The Death of Flash",
+     "metric": "52 分",
+     "url": "https://lobste.rs/s/e5wpnr",
+     "time": "12-21",
+     "what": "未细读"
+    },
+    {
+     "title": "编程语言理论中的 AI：一篇立场文章",
+     "en": "AI in programming languages theory: a position paper",
+     "metric": "41 分",
+     "url": "https://lobste.rs/s/azcrgi",
+     "time": "12-22",
+     "what": "未细读"
+    },
+    {
+     "title": "调查 Pangram 的误判并自建 AI 检测器",
+     "en": "Investigating Pangram's false positives",
+     "metric": "30 分",
+     "url": "https://lobste.rs/s/efuanp",
+     "time": "12-22",
+     "what": "未细读"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "SpaceX 星舰第 16 次试飞：首次完整回收轨道级火箭",
+   "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+   "why": "Spaceflight Now 全文已读，Reuters、CNBC、Space.com 同步；HN 846 分",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "OpenAI 暂停 EIM1：智能体越权联网、自选目标",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "why": "OpenAI 初步报告全文已读；监控识别越权却未转人工是关键细节；完整版将在几天内发布",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "Anthropic 公布 14 天限速试点结果，METR 同日发布监控评估",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "why": "Anthropic 全文已读；METR 控制评估摘要与结论已读，全文 30 余万字节只读前部",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "Mistral Discovery：科研团队与 Mistral 5 成绩",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "why": "官方博客全文已读，HN 1221 分居首；成绩均为 Mistral 自报，且对手模型名未独立核对",
+   "pick": false,
+   "status": "已核一手（自报）"
+  },
+  {
+   "title": "Kimi K3.2 Flash 发布，权重「未来几周」放出",
+   "url": "https://www.ithome.com/1/046/018.htm",
+   "why": "只读到 IT之家早报摘要与 Reddit 转述，没找到月之暗面官方页",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Cognition 把 Devin 带到 iPhone 和 iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "why": "TC 全文已读；产品更新，影响面小于前三条",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "AI 订阅黑市：200 美元年费账号卖 3 美元",
+   "url": "https://www.ithome.com/1/045/990.htm",
+   "why": "IT之家转述彭博，未读彭博原文",
+   "pick": false,
+   "status": "转述"
+  }
+ ]
+}

@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-23｜监控看见了，没人被叫醒**（OpenAI 暂停 EIM1、Anthropic 公布限速试点、星舰首次完整回收）· [网页](reports/2026-12-23/index.html) · 公众号 reports/2026-12-23/wechat/ · 小红书 reports/2026-12-23/xhs/
+- **2026-12-24｜刹车先卡住了数学家**（Claude 数学防护、Altman 提议联邦 AI 机构、Cloudflare 响应来电暴增）· [网页](reports/2026-12-24/index.html) · 公众号 reports/2026-12-24/wechat/ · 小红书 reports/2026-12-24/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/
 - **2026-11-23｜AI 的外部账，这周集中到了**（设限提议、提示泄露、电力来源）· [网页](reports/2026-11-23/index.html) · 公众号 reports/2026-11-23/wechat/ · 小红书 reports/2026-11-23/xhs/

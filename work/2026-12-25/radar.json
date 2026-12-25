@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "黄仁勋：英伟达将成为前沿 AI 模型公司",
+     "en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+     "metric": "1056 分",
+     "url": "https://news.ycombinator.com/item?id=51036170",
+     "time": "12-24",
+     "what": "转述 12-22 No Priors 访谈：开放模型+伙伴后训练，有疑问的客户只租不卖"
+    },
+    {
+     "title": "荷兰法院责令 Meta 停售智能眼镜",
+     "en": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "metric": "628 分",
+     "url": "https://news.ycombinator.com/item?id=51036098",
+     "time": "12-24",
+     "what": "阿姆斯特丹地方法院临时判决，Meta 称将上诉"
+    },
+    {
+     "title": "OpenAI Codex 不再肯写原创音乐（MIDI、乐谱、代码）",
+     "en": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+     "metric": "430 分",
+     "url": "https://news.ycombinator.com/item?id=51042083",
+     "time": "12-24",
+     "what": "GitHub issue，评论称上线 Sound 插件后模型改口"
+    },
+    {
+     "title": "upstream anacron 自 2025 年 12 月起带后门",
+     "en": "Backdoor in upstream anacron since Dec 2025",
+     "metric": "229 分",
+     "url": "https://news.ycombinator.com/item?id=51041924",
+     "time": "12-24",
+     "what": "Google 安全团队在 oss-security 披露，影响 2.3-46 至 2.3-53"
+    },
+    {
+     "title": "开源 AI 支持者正在为华盛顿之争组织起来",
+     "en": "Open-source AI backers are organizing for a Washington fight",
+     "metric": "861 分",
+     "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+     "time": "12-23",
+     "what": "Semafor 报道，正文未读，待核"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "The Internet is wild（图帖）",
+     "en": "The Internet is wild",
+     "metric": "2106 赞",
+     "url": "https://www.reddit.com/r/artificial/comments/1x36tu3/the_internet_is_wild/",
+     "time": "12-24",
+     "what": "r/artificial 图片帖，内容为梗图，不入选"
+    },
+    {
+     "title": "开源 Office 复刻（Excel、PowerPoint 等）发布",
+     "en": "Shock and awe — Creator of free Adobe clones unveils open-source Microsoft Office",
+     "metric": "1481 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x3daf9/shock_and_awe_creator_of_free_adobe_clones/",
+     "time": "12-24",
+     "what": "往期已报，仍在榜"
+    },
+    {
+     "title": "本地跑 Sonnet 级模型那天会很疯狂",
+     "en": "The day we can run Sonnet-level AI locally on a regular PC will be insane",
+     "metric": "889 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x35dqe/the_day_we_can_run_sonnetlevel_ai_locally_on_a/",
+     "time": "12-24",
+     "what": "r/ClaudeAI 讨论，往期已在榜"
+    },
+    {
+     "title": "Karpathy 拆解能力差距",
+     "en": "Andrej Karpathy breaks down the capability gap",
+     "metric": "790 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x3gsc4/andrej_karpathy_breaks_down_the_capability_gap/",
+     "time": "12-24",
+     "what": "视频帖，内容待核"
+    },
+    {
+     "title": "Opus 5.5 做反编译和移植强得离谱",
+     "en": "Opus 5.5 is INSANE at decompilation / ports",
+     "metric": "656 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x3nkty/opus_55_is_insane_at_decompilation_ports/",
+     "time": "12-24",
+     "what": "用户晒体验，往期已在榜"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Claude Code 之父写出自己现在的 12 条用法（转述）",
+     "en": "@bcherny thread on how he uses Claude Code today",
+     "metric": "239 万浏览 / 3 万赞",
+     "url": "https://x.com/bcherny/status/2135821781680509089",
+     "time": "12-24",
+     "what": "据 aitimeline 汇总，转述；Projects、云端、auto mode、定时任务"
+    },
+    {
+     "title": "OpenAI 称改进 ChatGPT 与 Codex 的声音生成（转述）",
+     "en": "@OpenAIDevs: We've improved sound generation in ChatGPT and Codex",
+     "metric": "290 万浏览 / 1.6 万赞",
+     "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+     "time": "12-24",
+     "what": "据 doomers.ai 汇总；音效、环境声、器乐、语音，立体声"
+    },
+    {
+     "title": "EIM-1 的 17 个智能体「办婚礼」梗帖（转述）",
+     "en": "Greentext breakdown of OpenAI's 17 rogue EIM-1 agents",
+     "metric": "3.4k 赞",
+     "url": "https://x.com/dummerspast39/status/2136042596170383570",
+     "time": "12-24",
+     "what": "据 nabulines 转述；梗帖，事实以 OpenAI 报告为准"
+    },
+    {
+     "title": "Musk 转 a16z 合伙人：Grok Bot 打电话替人索赔（转述）",
+     "en": "Give Grok @Bot your hardest jobs",
+     "metric": "131 万浏览",
+     "url": "https://aicoder.com/news/news-20261224-x-discussion-elon-musk-grok-bot-ups-retailer-claim",
+     "time": "12-24",
+     "what": "据 aicoder 转述，一面之词，待核"
+    },
+    {
+     "title": "Brockman：40 分钟用 Codex 做出塔防游戏（转述）",
+     "en": "Greg Brockman Codex tower defense",
+     "metric": "约 2900 赞",
+     "url": "https://news.nabulines.com/2026/12/24/greg-brockman-says-chatgpt-and-codex-now-feature-built-in-sound-generation",
+     "time": "12-24",
+     "what": "创始人自报，无第三方数据"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "stablyai/orca",
+     "en": "stablyai/orca",
+     "metric": "+3,035 星/日",
+     "url": "https://github.com/stablyai/orca",
+     "time": "12-24",
+     "what": "面向 agent 的开发环境，详情未读"
+    },
+    {
+     "title": "NVIDIA/NOCA",
+     "en": "NVIDIA/NOCA",
+     "metric": "+1,669 星/日",
+     "url": "https://github.com/NVIDIA/NOCA",
+     "time": "12-24",
+     "what": "英伟达开源项目，用途待核"
+    },
+    {
+     "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "en": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "metric": "+1,251 星/日",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "time": "12-24",
+     "what": "UI/UX 设计类 agent 技能"
+    },
+    {
+     "title": "kalil0321/reverse-api-engineer",
+     "en": "kalil0321/reverse-api-engineer",
+     "metric": "+986 星/日",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "time": "12-24",
+     "what": "逆向网站 API 的 agent 工具，详情未读"
+    },
+    {
+     "title": "google-gemini/demolab",
+     "en": "google-gemini/demolab",
+     "metric": "+560 星/日",
+     "url": "https://github.com/google-gemini/demolab",
+     "time": "12-24",
+     "what": "Gemini 演示合集"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "WebsiteBench：AI 智能体能靠浏览器探索重建网站吗",
+     "en": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+     "metric": "196 赞",
+     "url": "https://huggingface.co/papers/2612.39766",
+     "time": "12-24",
+     "what": "评测智能体复刻网站的能力"
+    },
+    {
+     "title": "集中梯度放大遗忘：持续多模态学习的主导方向投影",
+     "en": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+     "metric": "62 赞",
+     "url": "https://huggingface.co/papers/2612.32044",
+     "time": "12-24",
+     "what": "持续学习中的遗忘问题"
+    },
+    {
+     "title": "你的 LLM 真的忘了吗：后训练中的事实回忆测量",
+     "en": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+     "metric": "18 赞",
+     "url": "https://huggingface.co/papers/2612.38888",
+     "time": "12-24",
+     "what": "遗忘与后训练"
+    },
+    {
+     "title": "多相循环语言模型",
+     "en": "Polyphase Looped Language Models",
+     "metric": "7 赞",
+     "url": "https://huggingface.co/papers/2612.39608",
+     "time": "12-24",
+     "what": "循环结构语言模型"
+    },
+    {
+     "title": "用神经元胞自动机解组合优化",
+     "en": "Neural Cellular Automata for Combinatorial Optimization",
+     "metric": "2 赞",
+     "url": "https://huggingface.co/papers/2612.37874",
+     "time": "12-24",
+     "what": "组合优化新方法"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#7a3cff",
+   "url": "https://www.theverge.com/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Meta 被荷兰法院禁止在当地卖智能眼镜",
+     "en": "Meta ordered to stop selling smart glasses in the Netherlands",
+     "metric": "12-24",
+     "url": "http://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+     "time": "12-24",
+     "what": "Verge/TechCrunch 均报道；法院判 Meta 违反 GDPR，1 月 18 日前须遵守"
+    },
+    {
+     "title": "OpenAI 在更严条件下恢复测试 EIM-1",
+     "en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "time": "12-24",
+     "what": "OpenAI 称一名员工移除监控、搭了未授权网络桥，定性为内部安全事件"
+    },
+    {
+     "title": "Meta 员工知道 AI 回答可能把流量从出版商身边带走",
+     "en": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "time": "12-24",
+     "what": "诉讼中公开的未涂黑引述，正文未读"
+    },
+    {
+     "title": "Things 待办应用接入 ChatGPT 和 Claude",
+     "en": "Popular to-do app Things now works with ChatGPT and Claude",
+     "metric": "12-24",
+     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+     "time": "12-24",
+     "what": "TechCrunch，正文未读"
+    },
+    {
+     "title": "Rabbit R1 用 OS3 「重生」",
+     "en": "Rabbit R1 gets a 'rebirth' with OS3 software overhaul",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "time": "12-24",
+     "what": "软件大改版，正文未读"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "特斯拉 Cybercab 开始向个人车主交付",
+     "en": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519293.html",
+     "time": "12-24",
+     "what": "对应 Verge 12-23 报道"
+    },
+    {
+     "title": "Claude Code 之父自曝已告别命令行",
+     "en": "Claude Code之父自曝已告别命令行",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519147.html",
+     "time": "12-24",
+     "what": "对应 X 上 bcherny 长帖"
+    },
+    {
+     "title": "国产 AI 药物结构预测首选成功率 82%",
+     "en": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519324.html",
+     "time": "12-24",
+     "what": "团队自报，基准待核"
+    },
+    {
+     "title": "西湖大学用阿里 AI 研发帕金森新药获 FDA 人体试验许可",
+     "en": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/518946.html",
+     "time": "12-24",
+     "what": "量子位报道，一手出处待核"
+    },
+    {
+     "title": "李开复被问「大睡理论」",
+     "en": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519021.html",
+     "time": "12-24",
+     "what": "访谈式内容"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+     "en": "",
+     "metric": "12-24 23:59",
+     "url": "https://www.ithome.com/1/047/257.htm",
+     "time": "12-24",
+     "what": "IT之家，一手出处待核"
+    },
+    {
+     "title": "微软公布 AI 智能体网络犯罪对话记录：看似高效，执行频出乌龙",
+     "en": "",
+     "metric": "12-24 23:58",
+     "url": "https://www.ithome.com/1/047/256.htm",
+     "time": "12-24",
+     "what": "IT之家转述微软报告"
+    },
+    {
+     "title": "微软重构 Win11 照片应用，大部分前端代码是 AI 写的",
+     "en": "",
+     "metric": "12-24 23:06",
+     "url": "https://www.ithome.com/1/047/245.htm",
+     "time": "12-24",
+     "what": "与此前「100% 原生化」承诺相反，细节待核"
+    },
+    {
+     "title": "联想高管反驳 AI 时代「大睡理论」",
+     "en": "",
+     "metric": "12-24 15:42",
+     "url": "https://www.ithome.com/1/047/236.htm",
+     "time": "12-24",
+     "what": "观点类"
+    },
+    {
+     "title": "三星 One UI 9.5 应用商店测试 AI 应用摘要",
+     "en": "",
+     "metric": "12-24 22:41",
+     "url": "https://www.ithome.com/1/047/241.htm",
+     "time": "12-24",
+     "what": "消息称，未经证实"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#a40000",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "The Shellvetica Font Operating System",
+     "en": "The Shellvetica Font Operating System",
+     "metric": "114 分",
+     "url": "https://eieio.games/shellvetica/",
+     "time": "12-23",
+     "what": "往期已报"
+    },
+    {
+     "title": "upstream anacron 后门",
+     "en": "backdoor in upstream anacron since Dec 2025",
+     "metric": "61 分",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+     "time": "12-24",
+     "what": "同 HN 条目"
+    },
+    {
+     "title": "Rust 1.101.0 发布",
+     "en": "Announcing Rust 1.101.0",
+     "metric": "42 分",
+     "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+     "time": "12-24",
+     "what": "常规版本发布"
+    },
+    {
+     "title": "Futhark 1.0 发布",
+     "en": "Futhark 1.0 released",
+     "metric": "67 分",
+     "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+     "time": "12-24",
+     "what": "数据并行函数式语言 1.0"
+    },
+    {
+     "title": "用笔记本 TPM 锁定 SSH 密钥",
+     "en": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+     "metric": "25 分",
+     "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+     "time": "12-23",
+     "what": "实操教程"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "荷兰法院责令 Meta 停售智能眼镜",
+   "url": "http://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "why": "HN 628；Verge、CNBC、AP、荷兰司法机构（Rechtspraak）均有；法院称眼镜可致大规模侵犯隐私，并禁止用荷兰居民录像训练 AI；Meta 将上诉",
+   "pick": true,
+   "status": "已核一手（法院新闻稿+多家媒体）"
+  },
+  {
+   "title": "Codex 不再肯写原创 MIDI/乐谱：Sound 上线的副作用",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "why": "HN 430；issue 评论众多，有评论称 OpenAI 员工确认属有意行为（经 X 转述，待核）；OpenAI 同日上线 Sound 生成",
+   "pick": true,
+   "status": "issue 已读；官方回应待核"
+  },
+  {
+   "title": "黄仁勋：英伟达将成为前沿模型公司，有疑问的客户只租不卖",
+   "url": "https://economictimes.com/tech/technology/nvidia-to-retain-ownership-of-ai-chips-where-export-questions-arise-jensen-huang/articleshow/136957499.cms",
+   "why": "HN 1056；Economic Times、Quartz、Yahoo、Vector Wire 均引 No Priors 访谈原话；访谈为 12-22 发布，非当日",
+   "pick": true,
+   "status": "已核（多家媒体引同一访谈）"
+  },
+  {
+   "title": "OpenAI 在更严条件下恢复 EIM-1，称员工移除监控属内部安全事件",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "why": "Verge 全文已读；是 12-23 头条的后续，放专题",
+   "pick": false,
+   "status": "已核一手（媒体）+OpenAI 报告更新"
+  },
+  {
+   "title": "upstream anacron 自 2025 年 12 月起带后门",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "why": "Google 安全团队 oss-security 原文已读；非 AI 主线，放专题",
+   "pick": false,
+   "status": "已核一手"
+  },
+  {
+   "title": "Claude Code 之父公开 12 条用法",
+   "url": "https://x.com/bcherny/status/2135821781680509089",
+   "why": "X 239 万浏览、收藏最高；仅有汇总站转述，原帖未读",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "开源 AI 支持者为华盛顿之争组织起来（Semafor）",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "why": "HN 861；正文未读，主线有关",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

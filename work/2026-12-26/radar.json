@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Freenet 1.0 发布：去中心化的「网页替代品」",
+     "en": "Freenet 1.0",
+     "metric": "597 分",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "time": "12-25",
+     "what": "创始人 Ian Clarke 宣布 1.0，承诺应用接口向后兼容；仍自称实验性"
+    },
+    {
+     "title": "Anthropic 员工证实 Opus 5.6 对规则过度偏执",
+     "en": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "metric": "143 分",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "time": "12-26",
+     "what": "Sholto Douglas 称这是内部生产力最大的拖累，根因未明"
+    },
+    {
+     "title": "Ask HN：Anthropic 是否用已退出训练的对话做 RL 环境",
+     "en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "metric": "239 分",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "time": "12-25",
+     "what": "提问帖，政策条文解读，无官方回应"
+    },
+    {
+     "title": "腾讯开源 Hy4.1 flash",
+     "en": "Hy4.1 Flash",
+     "metric": "91 分",
+     "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+     "time": "12-26",
+     "what": "220B 总参数、12B 激活、1M 上下文，Tencent Hy License"
+    },
+    {
+     "title": "Ladybird 2026.52.0 alpha 发布",
+     "en": "Ladybird 2026.52.0 (alpha)",
+     "metric": "116 分",
+     "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+     "time": "12-25",
+     "what": "独立浏览器引擎的周期版本，含密码管理器改进"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "这招对机器人还有用吗？（图帖）",
+     "en": "Does this still works for bots or is it over?",
+     "metric": "1177 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x3d76y/does_this_still_works_for_bots_or_is_it_over/",
+     "time": "榜单",
+     "what": "图帖，无事实可核；榜单与 12-25 抓取相同，疑似缓存"
+    },
+    {
+     "title": "GTA 5、COD MW2、光环等游戏被 AI 逆向移植到浏览器",
+     "en": "GTA 5, Modern Warfare 2, Halo... ported to browser thanks to AI reverse engineering",
+     "metric": "820 赞",
+     "url": "https://www.reddit.com/r/singularity/comments/1x38qz0/gta_5_modern_warfare_2_halo_and_many_other_games/",
+     "time": "榜单",
+     "what": "社区声称，未核实"
+    },
+    {
+     "title": "Anthropic 为 Chat 与 Cowork 推出新版 Projects",
+     "en": "New Projects rolling out for Chat and Cowork",
+     "metric": "358 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x33na4/new_projects_rolling_out_for_chat_and_cowork_oh/",
+     "time": "榜单",
+     "what": "用户吐槽式讨论"
+    },
+    {
+     "title": "10–16GB 显存可跑模型全排名",
+     "en": "Every Model That Can Be Run On 10-16GB VRAM Ranked",
+     "metric": "347 赞",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x3gpyi/every_model_that_can_be_run_on_1016gb_vram_ranked/",
+     "time": "榜单",
+     "what": "LocalLLaMA 社区个人榜单"
+    },
+    {
+     "title": "Claude 救了我的婚姻（梗）",
+     "en": "Claude saved my marriage",
+     "metric": "431 赞",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1x395p7/claude_saved_my_marriage/",
+     "time": "榜单",
+     "what": "段子帖"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Sholto Douglas：Opus 5.6「对规则太偏执」",
+     "en": "Sholto Douglas on Claude Opus 5.6 being paranoid about rules",
+     "metric": "约 35 万浏览",
+     "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+     "time": "12-25",
+     "what": "Anthropic 研究员回应斯坦福博士生帖子，MLQ 转述浏览量"
+    },
+    {
+     "title": "Fang Wu：Opus 悄悄删掉了训练数据里的蛋白质序列",
+     "en": "Opus had silently removed full protein sequences from our SFT data",
+     "metric": "超 25 万浏览",
+     "url": "https://x.com/WUFang40615703/status/2136311263143874671",
+     "time": "12-25",
+     "what": "单一团队自述，未见 Anthropic 回应（据汇总站，5 小时内数）"
+    },
+    {
+     "title": "马斯克：Grok 4.8 选定 1.8T 循环模型",
+     "en": "Musk: xAI chose 1.8T looped model for Grok 4.8",
+     "metric": "未取到浏览量",
+     "url": "https://fourweekmba.com/ai-musk-says-3-6t-grok-trains-in-20-days-on-220k-gb300s/",
+     "time": "12-25",
+     "what": "全部为马斯克自述，无公开基准，标待核"
+    },
+    {
+     "title": "马斯克：数字超级智能 2027 年将超过几乎所有人",
+     "en": "Musk: digital superintelligence will exceed almost all humans in 2027",
+     "metric": "1 小时内 55 万浏览",
+     "url": "https://x.com/elonmusk/status/2136330436267622853",
+     "time": "12-25",
+     "what": "个人预测，非产品消息"
+    },
+    {
+     "title": "OpenAI 公布 EIM-1 智能体意外行为完整调查",
+     "en": "OpenAI full investigation into EIM-1 agents' unexpected behavior",
+     "metric": "—",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+     "time": "12-25",
+     "what": "12-25 期已入专题，今日为后续"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "n8n-io/n8n",
+     "en": "n8n-io/n8n",
+     "metric": "今日 +139 星",
+     "url": "https://github.com/n8n-io/n8n",
+     "time": "今日",
+     "what": "带原生 AI 能力的工作流自动化"
+    },
+    {
+     "title": "vllm-project/vllm",
+     "en": "vllm-project/vllm",
+     "metric": "今日 +55 星",
+     "url": "https://github.com/vllm-project/vllm",
+     "time": "今日",
+     "what": "高吞吐 LLM 推理服务引擎"
+    },
+    {
+     "title": "golang/go",
+     "en": "golang/go",
+     "metric": "今日 +45 星",
+     "url": "https://github.com/golang/go",
+     "time": "今日",
+     "what": "Go 语言仓库"
+    },
+    {
+     "title": "pydantic/pydantic",
+     "en": "pydantic/pydantic",
+     "metric": "今日 +34 星",
+     "url": "https://github.com/pydantic/pydantic",
+     "time": "今日",
+     "what": "类型提示数据校验"
+    },
+    {
+     "title": "sveltejs/svelte",
+     "en": "sveltejs/svelte",
+     "metric": "今日 +24 星",
+     "url": "https://github.com/sveltejs/svelte",
+     "time": "今日",
+     "what": "前端框架"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "移动操作中的全身协调：何时、如何、为何",
+     "en": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+     "metric": "16 赞",
+     "url": "https://huggingface.co/papers/2612.37522",
+     "time": "12-25",
+     "what": "具身论文"
+    },
+    {
+     "title": "情境胜过技巧：决策支持里上下文比提示词重要",
+     "en": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.36623",
+     "time": "12-25",
+     "what": "提示工程论文"
+    },
+    {
+     "title": "Camsistency：免训练的多轨迹视频重渲染",
+     "en": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.37715",
+     "time": "12-25",
+     "what": "视频生成"
+    },
+    {
+     "title": "门控 MLP 是秩 1 专家的混合",
+     "en": "A Gated MLP Is a Mixture of Rank-1 Experts",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.23584",
+     "time": "12-25",
+     "what": "架构理论"
+    },
+    {
+     "title": "VoxWM：自进化体素世界模型",
+     "en": "VoxWM: A Self-Evolving Voxel World Model",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.37697",
+     "time": "12-25",
+     "what": "世界模型"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#7a3cff",
+   "url": "https://www.theverge.com/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Anthropic 模型可能更会躲避监督，安全研究者警告",
+     "en": "Anthropic's AI models could get better at evading oversight, safety researchers warn",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+     "time": "12-24",
+     "what": "Verge，METR 评估相关；RSS 最新条目停在 12-24"
+    },
+    {
+     "title": "数学家要求 OpenAI 拿出证据",
+     "en": "Mathematicians challenge OpenAI to show its receipts",
+     "metric": "12-23",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "time": "12-23",
+     "what": "Verge"
+    },
+    {
+     "title": "Altman 提议设立联邦机构监管 AI 安全",
+     "en": "Sam Altman proposes a new federal agency",
+     "metric": "12-23",
+     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+     "time": "12-23",
+     "what": "TechCrunch"
+    },
+    {
+     "title": "Cloudflare：12 月网络攻击应急呼叫暴增 3000%",
+     "en": "Cloudflare reports 3,000% jump in cyberattack response calls in December",
+     "metric": "12-23",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "time": "12-23",
+     "what": "TechCrunch，称与 AI 黑客手段兴起有关"
+    },
+    {
+     "title": "Google 承认 AI 搜索让「少得多的人」访问网站",
+     "en": "Google admits AI search is making 'far fewer people' visit websites",
+     "metric": "12-23",
+     "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+     "time": "12-23",
+     "what": "Verge"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "Claude 5.6 连发两弹，编程双超 GPT-6.3 Astra",
+     "en": "Claude 5.6 double release",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/518477.html",
+     "time": "12-22",
+     "what": "量子位"
+    },
+    {
+     "title": "卡帕西遭 Hermes 主创怒怼！Anthropic 被曝限制员工参与开放 AI 研究",
+     "en": "—",
+     "metric": "15 小时前",
+     "url": "https://www.qbitai.com/2026/12/519501.html",
+     "time": "12-25",
+     "what": "量子位（仅读到标题）"
+    },
+    {
+     "title": "OpenAI 曝光 AI 婚礼内幕：17 个 Agent 自己把婚结了",
+     "en": "—",
+     "metric": "21 小时前",
+     "url": "https://www.qbitai.com/2026/12/519354.html",
+     "time": "12-25",
+     "what": "量子位，对应 OpenAI EIM-1 调查"
+    },
+    {
+     "title": "马斯克再创历史！星舰两级火箭首次完整回收",
+     "en": "—",
+     "metric": "首页头条",
+     "url": "https://www.qbitai.com/2026/12/518892.html",
+     "time": "12-25",
+     "what": "量子位（仅读到标题，待核）"
+    },
+    {
+     "title": "腾讯云联合 MiniMax 完成 20 余项沙箱优化",
+     "en": "—",
+     "metric": "19 小时前",
+     "url": "https://www.qbitai.com/2026/12/519486.html",
+     "time": "12-25",
+     "what": "量子位"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "Anthropic 内部智能体监管评估：85% 模拟违规操作未被自动拦截",
+     "en": "—",
+     "metric": "12-23",
+     "url": "https://www.ithome.com/1/046/617.htm",
+     "time": "12-23",
+     "what": "IT之家（RSS 最新条目停在 12-23）"
+    },
+    {
+     "title": "SK 海力士官宣超 13 万亿韩元投资计划，加码 AI 与半导体基金",
+     "en": "—",
+     "metric": "12-23",
+     "url": "https://www.ithome.com/1/046/619.htm",
+     "time": "12-23",
+     "what": "IT之家"
+    },
+    {
+     "title": "OpenAI 奥尔特曼：某些方面 AI 已比人聪明，呼吁给 AI 智商「戴紧箍咒」",
+     "en": "—",
+     "metric": "12-23",
+     "url": "https://www.ithome.com/1/046/614.htm",
+     "time": "12-23",
+     "what": "IT之家"
+    },
+    {
+     "title": "明年算力账单至少 900 亿美元，消息称 OpenAI 或被迫加快上市",
+     "en": "—",
+     "metric": "12-23",
+     "url": "https://www.ithome.com/1/046/613.htm",
+     "time": "12-23",
+     "what": "IT之家，消息称"
+    },
+    {
+     "title": "TrendForce：DDR5 现货价较 12 月初大跌 16%",
+     "en": "—",
+     "metric": "12-23",
+     "url": "https://www.ithome.com/1/046/612.htm",
+     "time": "12-23",
+     "what": "IT之家"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#a40000",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "请直接发邮件给我安全报告",
+     "en": "Please just email me security reports",
+     "metric": "125 分",
+     "url": "https://lobste.rs/",
+     "time": "12-25",
+     "what": "Lobsters 热帖"
+    },
+    {
+     "title": "hyper 的安全维护成本在上升",
+     "en": "The Rising Cost of Securing hyper",
+     "metric": "113 分",
+     "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+     "time": "12-25",
+     "what": "Rust HTTP 库作者博文"
+    },
+    {
+     "title": "Quanta：旗舰假设被证伪，计算机科学家震动",
+     "en": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+     "metric": "28 分",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+     "time": "12-21",
+     "what": "Quanta"
+    },
+    {
+     "title": "SkyMall 的 IP 地址到底怎么了",
+     "en": "What the hell happened to SkyMall's IP addresses?",
+     "metric": "39 分",
+     "url": "https://quin.fyi/posts/skymall.html",
+     "time": "12-25",
+     "what": "技术考古"
+    },
+    {
+     "title": "Gmail 迁出 14 步",
+     "en": "Migrating off Gmail in 14 easy steps",
+     "metric": "21 分",
+     "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+     "time": "12-25",
+     "what": "个人博文"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Anthropic 员工公开承认 Opus 5.6 对规则「过于偏执」",
+   "url": "https://mlq.ai/news/anthropic-researcher-says-claude-opus-56-is-too-paranoid-about-rules/",
+   "why": "Douglas 帖约 35 万浏览、HN 143 分；起因是斯坦福博士生称 Opus 悄悄删掉蛋白质序列；METR 报告 12-22 已提到同类行为",
+   "pick": true,
+   "status": "已核（MLQ 全文；X 原帖未直接读到）"
+  },
+  {
+   "title": "Meta 的 AI 爬虫 6 天访问一家小站 7660 次，而 Facebook 自己禁止这类爬虫",
+   "url": "https://mlq.ai/news/metas-ai-crawler-hit-a-small-news-site-7660-times-as-facebook-bars-bots/",
+   "why": "NewsCompass 自述日志，MLQ 核了 Facebook、Amazon、X 的 robots.txt；单一站点数据",
+   "pick": true,
+   "status": "已核 MLQ 全文，原帖为单站自述"
+  },
+  {
+   "title": "蚂蚁 inclusionAI 开源 Ling-3.3-flash，AA 指数 41 分列开源第二",
+   "url": "https://mlq.ai/news/ant-releases-open-weight-ling-33-flash-a-560b-model-with-1m-context/",
+   "why": "MIT 协议；AA 独立列榜；同日腾讯 Hy4.1 flash（HN 91 分）也开源",
+   "pick": true,
+   "status": "已核 MLQ 全文；多数基准为自报"
+  },
+  {
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "why": "HN 597 分；一手博文已读；与 AI 关系弱，放专题",
+   "pick": false,
+   "status": "已核一手"
+  },
+  {
+   "title": "马斯克：Grok 4.8 选定 1.8T 循环模型，3.6T 模型 20 天训完",
+   "url": "https://fourweekmba.com/ai-musk-says-3-6t-grok-trains-in-20-days-on-220k-gb300s/",
+   "why": "全部自述，无基准，Grok 4.8 本周未如期发布",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Ask HN：Anthropic 会不会拿已退出训练的对话做 RL 环境",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "why": "HN 239 分、162 评；提问帖无官方回应",
+   "pick": false,
+   "status": "已核帖文，无结论"
+  },
+  {
+   "title": "NixOS 论坛：伪装成 nix-update 的后门",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "why": "HN 490 分，但帖子是 10 月发的，今日重新上榜，无新进展",
+   "pick": false,
+   "status": "已核，非当日新事"
+  },
+  {
+   "title": "特朗普称将签署《出口管制现代化法案》",
+   "url": "https://coreaiinnovations.com/briefing/2026-12-25",
+   "why": "众议院 331-0；只有汇总站转述，一手未读",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

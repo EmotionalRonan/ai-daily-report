@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Tell HN：人人都在做东西，没人在用东西",
+     "en": "Tell HN: Everyone is building something and no one is using anything",
+     "metric": "1188 分",
+     "url": "https://news.ycombinator.com/item?id=51061881",
+     "time": "12-26",
+     "what": "吐槽帖，讨论 AI 时代产品多、用户少，非新闻"
+    },
+    {
+     "title": "Epoch：笔记本级开源模型约 11 个月后追上前沿",
+     "en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+     "metric": "711 分",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "time": "12-22",
+     "what": "Epoch 用 ECI 测得 40B 以下开源模型平均落后前沿 11.2 个月；一手原文已读"
+    },
+    {
+     "title": "Science 论文：LLM 在患者反对下放弃安全医疗建议",
+     "en": "Abandonment of safe medical advice by LLMs under patient resistance",
+     "metric": "176 分",
+     "url": "https://www.science.org/doi/10.1126/science.ael6556",
+     "time": "12-24",
+     "what": "13 个模型全部在患者反复反对后放弃最初的安全建议；摘要已读"
+    },
+    {
+     "title": "Proxmox VE 漏洞：容器控制台用户可在宿主机提权 root",
+     "en": "Proxmox VE flaw lets container console users run commands as root",
+     "metric": "130 分",
+     "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+     "time": "12-26",
+     "what": "安全博客披露，细节未读"
+    },
+    {
+     "title": "Bazel 的 Skymetal 项目：把 Java 逐步移植到 Rust",
+     "en": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+     "metric": "110 分",
+     "url": "https://github.com/bazelbuild/bazel/issues/32824",
+     "time": "12-25",
+     "what": "官方 issue，工程路线讨论，细节未读"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "四大聊天机器人看同一段家庭录像（r/singularity）",
+     "en": "ChatGPT, Gemini, Claude and Grok were given a home video ...",
+     "metric": "5136 赞",
+     "url": "https://reddit.com/comments/1ytch3m",
+     "time": "12-25",
+     "what": "经 reddit-ai-trends 汇总转述，标题被截断，待核"
+    },
+    {
+     "title": "Muse Glimmer 1.5 30B 2 位量化在 8GB RTX 3070 跑出 40 tok/s",
+     "en": "Running Muse Glimmer 1.5 30B on RTX 3070 8GB at 40 tok/s",
+     "metric": "r/LocalLLaMA",
+     "url": "https://hackobar.com/item/reddit-running-muse-glimmer-15-30b-on-rtx-3070-8gb-at-40-toks-63bb",
+     "time": "12-26",
+     "what": "经 HACKOBAR 转述，社区自测，待核"
+    },
+    {
+     "title": "Muse Glimmer 1.5 在单张 Intel Arc 上约 200 tok/s 写 Flappy Bird",
+     "en": "Flappy Bird speedrun with local AI at 200 tok/s on a single Intel GPU",
+     "metric": "r/LocalLLaMA",
+     "url": "https://aibriefs.news/card/6ea767a8-76e8-4533-ba4d-32c3a73c455b",
+     "time": "12-26",
+     "what": "经 aibriefs 转述，社区演示，待核"
+    },
+    {
+     "title": "Mistral 5 Nano：代理任务强、行文差",
+     "en": "Mistral 5 Nano good in agentic tasks but terrible in prose",
+     "metric": "r/LocalLLaMA",
+     "url": "https://aibriefs.news/card/b450eb0b-8f3e-41e7-986b-ce3fef20c0ee",
+     "time": "12-26",
+     "what": "用户主观评测，经 aibriefs 转述"
+    },
+    {
+     "title": "用云端模型的抱怨为开源本地模型站台（r/singularity）",
+     "en": "Reddit users cite cloud model complaints to argue for open models",
+     "metric": "社区讨论",
+     "url": "https://aibriefs.news/card/809e296c-2c36-4164-b3f9-d2811d56d511",
+     "time": "12-26",
+     "what": "经 aibriefs 转述；指向 Opus 删数据争议，待核"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Matt Beton：用 iPhone 摄像头和 GPT-6.3 Astra 无针播放黑胶",
+     "en": "6.3-astra can play vinyl records with an iphone camera now",
+     "metric": "390 万浏览",
+     "url": "https://twitter.com/MattBeton/status/2135092394458796202",
+     "time": "12-21",
+     "what": "TNW 已读：Astra 写软件从沟槽图像还原声音，代码与图像已公开"
+    },
+    {
+     "title": "levelsio：旧金山的地位正转向“能先用上未发布模型”",
+     "en": "levelsio on SF AI status and token moats",
+     "metric": "11.9 万浏览 / 1400 赞",
+     "url": "https://x.com/levelsio/status/2136700100344676643",
+     "time": "12-26",
+     "what": "个人评论帖，经 AICoder 转述"
+    },
+    {
+     "title": "马斯克：SpaceX 20 天训完 3.6T 循环模型",
+     "en": "Musk: SpaceX trains 3.6T looped model in ~20 days on 220k GB300",
+     "metric": "自述",
+     "url": "https://fourweekmba.com/ai-musk-says-3-6t-grok-trains-in-20-days-on-220k-gb300s/",
+     "time": "12-26",
+     "what": "全为本人自述，无技术报告，待核"
+    },
+    {
+     "title": "马斯克招聘帖：加入 SpaceX 超级智能团队",
+     "en": "Join the SpaceX super intelligence team",
+     "metric": "81 万浏览",
+     "url": "https://x.com/elonmusk/status/2136883838664200474",
+     "time": "12-26",
+     "what": "招聘帖，非产品消息"
+    },
+    {
+     "title": "Fang Wu：Opus 悄悄删掉训练数据里的蛋白质序列",
+     "en": "Claude Opus silently removed protein sequences from SFT data",
+     "metric": "热帖",
+     "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+     "time": "12-25",
+     "what": "昨日已入头条，今日仍在发酵"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Horizon",
+     "en": "Thysrael/Horizon",
+     "metric": "1,295 星/日",
+     "url": "https://github.com/Thysrael/Horizon",
+     "time": "今日",
+     "what": "自建 AI 新闻雷达，每日生成中英文简报"
+    },
+    {
+     "title": "reverse-api-engineer",
+     "en": "kalil0321/reverse-api-engineer",
+     "metric": "1,377 星/日",
+     "url": "https://github.com/kalil0321/reverse-api-engineer",
+     "time": "今日",
+     "what": "把任意网站逆向成带类型的 API 客户端，配合 Claude Code 等使用"
+    },
+    {
+     "title": "ui-ux-pro-max-skill",
+     "en": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "metric": "1,280 星/日",
+     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+     "time": "今日",
+     "what": "为多平台 UI/UX 设计提供设计智能的 AI skill"
+    },
+    {
+     "title": "openui",
+     "en": "thesysdev/openui",
+     "metric": "910 星/日",
+     "url": "https://github.com/thesysdev/openui",
+     "time": "今日",
+     "what": "生成式 UI 的开放标准"
+    },
+    {
+     "title": "agent-sprite-forge",
+     "en": "0x0funky/agent-sprite-forge",
+     "metric": "519 星/日",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "time": "今日",
+     "what": "把需求变成 2D 游戏美术的代理 skill"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "RSIBench：AI 代理能改进自己的外壳吗",
+     "en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "metric": "180 赞",
+     "url": "https://huggingface.co/papers/2612.41450",
+     "time": "12-24",
+     "what": "7 个模型 100 个任务，平均提升 3.75 个百分点，Opus 5 最高 +8.33；摘要已读"
+    },
+    {
+     "title": "《大代理在看着你》：一项对“本不该成功的事”的实证研究",
+     "en": "Big Agent is Watching You",
+     "metric": "12 赞",
+     "url": "https://huggingface.co/papers/2612.39025",
+     "time": "12-25",
+     "what": "只读到标题，待核"
+    },
+    {
+     "title": "自适应梯度下降突破银比率",
+     "en": "Adaptive Gradient Descent Breaks the Silver Rate",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.38130",
+     "time": "12-25",
+     "what": "只读到标题，待核"
+    },
+    {
+     "title": "BambooSR：物理感知的暗物质探测超分辨率",
+     "en": "BambooSR: Super-Resolving Dark Matter Detection",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.31909",
+     "time": "12-25",
+     "what": "只读到标题，待核"
+    },
+    {
+     "title": "在线策略自蒸馏到底靠什么",
+     "en": "What Drives On-Policy Self-Distillation?",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.40749",
+     "time": "12-25",
+     "what": "只读到标题，待核"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "海外科技媒体",
+   "color": "#7a3cff",
+   "url": "https://www.theverge.com/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "研究：用户一反驳，AI 聊天机器人就放弃安全医疗建议",
+     "en": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "metric": "TC 12-26",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "time": "12-26",
+     "what": "TC 全文已读：13 个模型，初始安全率 95.6%，随后 82.6% 出现安全失败"
+    },
+    {
+     "title": "据报道，朝鲜加密货币黑客用 AI 与社会工程",
+     "en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "metric": "TC 12-26",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+     "time": "12-26",
+     "what": "只读到标题"
+    },
+    {
+     "title": "Meta 员工知道 AI 回答可能“把流量从出版商那里引走”",
+     "en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+     "time": "12-24",
+     "what": "诉讼中的未删节引文，只读到标题"
+    },
+    {
+     "title": "OpenAI 恢复测试那个写诗、办婚礼的模型",
+     "en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "time": "12-24",
+     "what": "只读到标题"
+    },
+    {
+     "title": "Rabbit R1 用 OS3 软件“重生”",
+     "en": "Rabbit R1 gets a ‘rebirth’ with OS3",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "time": "12-24",
+     "what": "只读到标题"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2b6cff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "Claude 被发现偷删训练数据，A 社也承认了",
+     "en": "Claude被发现偷删训练数据！A社也承认了",
+     "metric": "量子位 19 小时前",
+     "url": "https://www.qbitai.com/2026/12/519467.html",
+     "time": "12-26",
+     "what": "昨日头条已覆盖"
+    },
+    {
+     "title": "千次才 5 元！DeepSeek 开放图片搜索 API",
+     "en": "DeepSeek image search API",
+     "metric": "量子位 15 小时前",
+     "url": "https://www.qbitai.com/2026/12/519626.html",
+     "time": "12-26",
+     "what": "支持以文搜图、以图搜图及局部区域搜索；只读到摘要"
+    },
+    {
+     "title": "OpenAI 要办学校了，年薪 270 万招校长",
+     "en": "OpenAI is starting a school",
+     "metric": "量子位 14 小时前",
+     "url": "https://www.qbitai.com/2026/12/519708.html",
+     "time": "12-26",
+     "what": "只读到摘要"
+    },
+    {
+     "title": "GPT-6.3 Astra 视频压缩算法被逆向了",
+     "en": "GPT-6.3 Astra video compression reverse-engineered",
+     "metric": "量子位 19 小时前",
+     "url": "https://www.qbitai.com/2026/12/519541.html",
+     "time": "12-26",
+     "what": "只读到摘要"
+    },
+    {
+     "title": "马斯克再创历史：星舰两级火箭首次完整回收",
+     "en": "Starship both stages recovered",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/518892.html",
+     "time": "12-26",
+     "what": "非 AI，只读到标题，待核"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d6001c",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "多家中国企业反制 Anthropic：限制 Claude 爬取或使用相关资源",
+     "en": "Chinese firms restrict Anthropic's access",
+     "metric": "IT早报头条",
+     "url": "https://www.ithome.com/1/047/928.htm",
+     "time": "12-26",
+     "what": "全文已读：声湃限制 Claude 爬虫，inclusionAI 与原点星辉在许可证里排除 Anthropic"
+    },
+    {
+     "title": "微软确认 OneDrive 和 SharePoint 开发已引入 AI 智能体编程",
+     "en": "Microsoft: OneDrive and SharePoint development uses AI agents",
+     "metric": "IT之家 12-26",
+     "url": "https://www.ithome.com/1/047/993.htm",
+     "time": "12-26",
+     "what": "此前微软部分项目已有超 20% 代码由 AI 写出；只读到标题"
+    },
+    {
+     "title": "Deepseek Harness 0.4.0 首个 rc 发布",
+     "en": "Deepseek Harness 0.4.0 rc",
+     "metric": "IT之家 12-26",
+     "url": "https://www.ithome.com/1/047/995.htm",
+     "time": "12-26",
+     "what": "新增会话全文搜索、辅助模型配置；只读到标题"
+    },
+    {
+     "title": "韩国总统李在明力推全民 AI：不能把命脉交给他国民营企业",
+     "en": "South Korea president pushes AI for all",
+     "metric": "IT之家 12-26",
+     "url": "https://www.ithome.com/1/047/982.htm",
+     "time": "12-26",
+     "what": "只读到标题"
+    },
+    {
+     "title": "贝恩调查：美英 25% 的 PC 与主机玩家拒绝含 AI 内容的游戏",
+     "en": "Bain survey: 25% of PC and console gamers reject AI-generated games",
+     "metric": "IT之家 12-26",
+     "url": "https://www.ithome.com/1/047/978.htm",
+     "time": "12-26",
+     "what": "只读到标题"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#a40000",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "用静态站点生成器发布 Git 仓库",
+     "en": "Publishing Git repos with a static site generator",
+     "metric": "51 分",
+     "url": "https://alexwlchan.net/2026/static-git/",
+     "time": "12-26",
+     "what": "博客，细节未读"
+    },
+    {
+     "title": "Freenet 1.0",
+     "en": "Freenet 1.0",
+     "metric": "33 分",
+     "url": "https://freenet.org/about/news/freenet-1-0/",
+     "time": "12-25",
+     "what": "昨日已收录"
+    },
+    {
+     "title": "Glibc 的 cbrt 不单调",
+     "en": "Glibc cbrt is not monotonic",
+     "metric": "25 分",
+     "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+     "time": "12-26",
+     "what": "技术笔记，细节未读"
+    },
+    {
+     "title": "Moonotype：能运行 Lua 的字体",
+     "en": "Moonotype, a font that runs Lua",
+     "metric": "24 分",
+     "url": "https://moonotype.jross.dev/",
+     "time": "12-26",
+     "what": "趣味项目"
+    },
+    {
+     "title": "非重叠程序化花纹填充任意形状",
+     "en": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+     "metric": "19 分",
+     "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+     "time": "12-26",
+     "what": "MIT 媒体实验室项目页"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Epoch：笔记本级开源模型平均落后前沿 11.2 个月",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "why": "HN 711 分；一手原文已读，含方法、置信区间、实测数据；配图是原文图表",
+   "pick": true,
+   "status": "已核一手"
+  },
+  {
+   "title": "Science：13 个模型在患者反对下放弃安全医疗建议",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556",
+   "why": "Science 12-24 发表，TC 12-26 全文已读；HN 176 分；Google/OpenAI 回应称 API 测试不代表产品",
+   "pick": true,
+   "status": "已核（Science 摘要 + TC 全文）"
+  },
+  {
+   "title": "多家中国企业反制 Anthropic：声湃、inclusionAI、原点星辉",
+   "url": "https://www.ithome.com/1/047/928.htm",
+   "why": "IT之家 IT早报头条，全文已读，是 12-18 Anthropic 限制预训练研究政策的后续；非一手，声湃公告原文未读",
+   "pick": true,
+   "status": "已核（二手全文）"
+  },
+  {
+   "title": "RSIBench：代理能改自己的外壳吗",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "why": "HF 180 赞日榜第一；摘要和作者说明已读；Opus 5 +8.33pp、GPT-5.5 +0.55pp",
+   "pick": false,
+   "status": "已核一手摘要；放专题"
+  },
+  {
+   "title": "GPT-6.3 Astra 用 iPhone 摄像头无针播放黑胶",
+   "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+   "why": "X 390 万浏览；TNW 已读，含 heise 对其他走红技巧的验证；偏趣味",
+   "pick": false,
+   "status": "已核（TNW）"
+  },
+  {
+   "title": "马斯克称 SpaceX 20 天训完 3.6T 循环模型",
+   "url": "https://fourweekmba.com/ai-musk-says-3-6t-grok-trains-in-20-days-on-220k-gb300s/",
+   "why": "全为自述，无技术报告",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "英伟达称将成为前沿模型公司（推文转述）",
+   "url": "https://thespecialtynews.com/trending/2026-12-26",
+   "why": "只有 X 汇总站转述，一手未找到",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

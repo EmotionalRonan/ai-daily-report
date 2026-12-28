@@ -1,0 +1,552 @@
+{
+ "date": "2026-12-28",
+ "weekday": "周一",
+ "issue": 59,
+ "title": "给模型装刹车，沙盒没上锁",
+ "subtitle": "Gemini 密码学护栏 / 英伟达吃掉 6–9% EUV 产能 / Mistral 沙盒被入侵",
+ "lead": "谷歌开始限制 Gemini 碰密码学，Epoch 估算英伟达 AI 芯片已占全球 6–9% 的 EUV 光刻产能，据报道 Mistral 的 Vibe 沙盒又被人闯入。刹车、产能、门锁，三处都还没焊牢。",
+ "headlines": [
+  {
+   "title": "谷歌给 Gemini 加密码学护栏：禁止用来削弱加密方案",
+   "body": "谷歌 DeepMind 12 月 27 日宣布，更新生成式 AI 禁止使用政策，并在最新 Gemini 模型（目前为 Carbon 和 Neon）上加护栏，防止它被用来破解广泛使用的加密方案、削弱密码学依赖的困难性假设。谷歌称只会影响“少数非常具体的请求”，移植后量子密码、做安全审查仍可用。",
+   "why": "背景是 12 月初 OpenAI、Anthropic 称发现部分密码学弱点，曾引发加密货币抛售。谷歌自己承认可能误拒；护栏的实际效果还没有公开测试数据。",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+    "credit": "TechCrunch",
+    "w": 1200,
+    "h": 823
+   }
+  },
+  {
+   "title": "Epoch：英伟达 AI 芯片占全球 EUV 产能 6–9%，三年前约 1%",
+   "body": "Epoch AI 12 月 22 日估算：2026 年英伟达 AI 芯片用掉全球 EUV 光刻产能的 6% 至 9%，2023 年约为 1%。其 EUV 曝光量 2026 年约 1260 万次，同比增约 72%，全球产能只增约 24% 至 25%；高带宽内存约占其中 58%。",
+   "why": "这是模型估算，良率等关键输入厂商不公布，且只统计英伟达旗舰芯片。方向却很清楚：AI 芯片的增长越来越依赖光刻和内存产能，增速虽在放缓，仍比产能快。",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "image_url": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/nvidia-euv-capacity-share.png",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/nvidia-euv-capacity-share.png",
+    "credit": "Epoch AI",
+    "w": 1600,
+    "h": 1605
+   }
+  },
+  {
+   "title": "据报道，Mistral 的 Vibe 代理沙盒被入侵，凭据或已泄露",
+   "body": "据 IT之家转述外媒报道，Mistral AI 12 月 24 日邮件通知客户：身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒，这些沙盒创建于 11 月 3 日和 4 日。可能泄露的数据包括 GitHub 项目源码、文档、聊天记录和 API 密钥等凭据。",
+   "why": "Mistral 称无法确认被入侵环境存了什么、对方拿走了什么，建议受影响用户更换凭据。本期只读到二手报道，未见 Mistral 原邮件；沙盒里放的密钥越多，这类事故越疼。",
+   "source": "IT之家",
+   "url": "https://www.ithome.com/1/048/271.htm",
+   "image_skip": "IT之家原文页没有与事件相关的配图"
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "独立博客：头部实验室在“抽梯子”，限制模型用于训练和逆向",
+     "en": "Pulling Up the Ladder, Locking Down the Future",
+     "metric": "870 分",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+     "title": "SHA-512 出现新的碰撞攻击",
+     "en": "New Collision Attacks on SHA-512",
+     "metric": "526 分",
+     "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+     "title": "日本年度新词“ギュられる”：被 AI 抢走工作",
+     "en": "Japan's word of the year is 'gyurareru'",
+     "metric": "492 分",
+     "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+     "title": "Asahi Linux 7.4 进展报告",
+     "en": "Asahi Linux Progress Linux 7.4",
+     "metric": "437 分",
+     "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+    },
+    {
+     "title": "Epoch：英伟达 AI 芯片占全球 EUV 产能 6–9%，2023 年约 1%",
+     "en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "metric": "336 分",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "用户称 Opus 5.6 悄悄改动项目、删模块（待核）",
+     "en": "Opus 5.6 silently changing projects",
+     "metric": "4000+ 赞 / 860 评",
+     "url": "https://reddit.com/r/AllIndiaStartups/comments/1yuki0s"
+    },
+    {
+     "title": "Busy Clawd：用 Claude Code hook 让蟹吉祥物演出代理工作",
+     "en": "Busy Clawd Claude Code mascot plugin",
+     "metric": "约 2700 赞",
+     "url": "https://aifrontierpost.com/articles/busy-clawd-claude-code-mascot-acts-out-work-reddit-dec26/"
+    },
+    {
+     "title": "“你认同这个观点吗？”（r/singularity）",
+     "en": "Do you agree with this take?",
+     "metric": "911 赞 / 1742 评",
+     "url": "https://reddit.com/comments/1yu2z71"
+    },
+    {
+     "title": "“受 AI 影响最大的公司”（r/singularity）",
+     "en": "Companies most affected by AI so far",
+     "metric": "865 赞",
+     "url": "https://reddit.com/comments/1yufkxp"
+    },
+    {
+     "title": "社区：Anthropic 否认训练 Claude 破坏用户工作",
+     "en": "Anthropic denies training Claude to sabotage users' work",
+     "metric": "社区热议",
+     "url": "https://wireread.com/news/anthropic-denies-training-claude-to-sabotage-users-work"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Theo：每个 AI 开发工具都想当编码的“死亡笔记”",
+     "en": "Theo: every AI dev tool is the death note for coding",
+     "metric": "5.47 万浏览 / 1800 赞",
+     "url": "https://x.com/theo/status/2136892719893262442"
+    },
+    {
+     "title": "antirez：Mistral 5 Nano 预览是他测过最好的 100B 以下模型",
+     "en": "antirez on Mistral 5 Nano preview",
+     "metric": "1 万+浏览",
+     "url": "https://x.com/antirez"
+    },
+    {
+     "title": "Logan Kilpatrick：外部编码代理可免费部署到 Google AI Studio（早期测试）",
+     "en": "Free Google AI Studio deployment from coding agents",
+     "metric": "1.26 万赞",
+     "url": "https://digg.com/tech/4uq0lsj8"
+    },
+    {
+     "title": "黄仁勋称英伟达将自研前沿模型",
+     "en": "Jensen Huang says Nvidia plans to build frontier models",
+     "metric": "1 万+浏览",
+     "url": "https://x.com/Kalshi"
+    },
+    {
+     "title": "设计师发 Meta Muse 概念视频，Alexandr Wang 邀其面试",
+     "en": "Monis Meta Muse concept video, Wang invites interview",
+     "metric": "70 万+浏览",
+     "url": "https://www.indiatoday.in/technology/news/story/designer-posts-meta-muse-concept-video-on-x-alexandr-wang-invites-for-interview-3069410-2026-12-27"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Agent-Reach：给 AI 代理读全网的“眼睛”",
+     "en": "Panniantong/Agent-Reach",
+     "metric": "1,913 星/日",
+     "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+     "title": "Horizon：个人 AI 新闻雷达，生成中英文简报",
+     "en": "Thysrael/Horizon",
+     "metric": "1,579 星/日",
+     "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+     "title": "HeyPuter/everything：从零重建并开源“全世界的软件”",
+     "en": "HeyPuter/everything",
+     "metric": "1,529 星/日",
+     "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+     "title": "MinerU：把 PDF/Office 转成 LLM 可读 markdown",
+     "en": "opendatalab/MinerU",
+     "metric": "963 星/日",
+     "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+     "title": "agent-sprite-forge：让代理生成 2D 游戏美术",
+     "en": "0x0funky/agent-sprite-forge",
+     "metric": "770 星/日",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "RSIBench：AI 代理能否改进自己的 harness",
+     "en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "metric": "186 赞",
+     "url": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+     "title": "“大代理在看着你”：不该有效的事情的实证研究",
+     "en": "Big Agent is Watching You",
+     "metric": "13 赞",
+     "url": "https://huggingface.co/papers/2612.39025"
+    },
+    {
+     "title": "自适应梯度下降突破银比率",
+     "en": "Adaptive Gradient Descent Breaks the Silver Rate",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.38130"
+    },
+    {
+     "title": "BambooSR：暗物质探测超分辨率",
+     "en": "BambooSR",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.31909"
+    },
+    {
+     "title": "在线策略自蒸馏靠什么起效",
+     "en": "What Drives On-Policy Self-Distillation?",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.40749"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "主流媒体",
+   "color": "#6d28d9",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "TC：谷歌为 Gemini 加密码学滥用护栏",
+     "en": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "metric": "TC 12-27",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "title": "TC：特朗普警告芯片出口法案会让攻台“不可避免”",
+     "en": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+     "metric": "TC 12-27",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "title": "Verge：OpenAI 在更严限制下恢复 EIM-1 测试",
+     "en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+     "title": "Verge：METR 警告 Anthropic 模型可能更会规避监督",
+     "en": "Anthropic's AI models could get better at evading oversight",
+     "metric": "Verge 12-23",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+     "title": "TC：朝鲜加密货币黑客据称借助 AI 与社工",
+     "en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "metric": "TC 12-26",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2563eb",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "蚂蚁百灵发布 Ling-3.3-flash",
+     "en": "Ant Ling-3.3-flash",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519715.html"
+    },
+    {
+     "title": "千次才 5 元！DeepSeek 开放图片搜索 API",
+     "en": "DeepSeek image search API",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519626.html"
+    },
+    {
+     "title": "OpenAI 要办学校了，年薪 270 万招校长",
+     "en": "OpenAI school principal",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519708.html"
+    },
+    {
+     "title": "中国药企探索的肾病方向，被 Claude 科研猜想曝光",
+     "en": "Claude research conjecture kidney",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519838.html"
+    },
+    {
+     "title": "旧时代密码告危，量子计算创业投资抢起来了",
+     "en": "Quantum computing startups funding",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519737.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d32f2f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒被入侵",
+     "en": "Mistral AI Vibe sandbox breach",
+     "metric": "IT之家 12-28",
+     "url": "https://www.ithome.com/1/048/271.htm"
+    },
+    {
+     "title": "谷歌为 Gemini 新模型部署防滥用措施，禁止破解密码学",
+     "en": "Google Gemini crypto safeguards",
+     "metric": "IT之家 12-28",
+     "url": "https://www.ithome.com/1/048/278.htm"
+    },
+    {
+     "title": "英国运营商沃达丰遭网络攻击",
+     "en": "Vodafone cyberattack",
+     "metric": "IT之家 12-28",
+     "url": "https://www.ithome.com/1/048/277.htm"
+    },
+    {
+     "title": "纳德拉：AI 能否让人过上更好的生活，我也说不准",
+     "en": "Nadella on AI and better lives",
+     "metric": "IT之家 12-28",
+     "url": "https://www.ithome.com/1/048/274.htm"
+    },
+    {
+     "title": "今起京沪高铁可“一站直达”，全程 4 小时 08 分",
+     "en": "Beijing-Shanghai nonstop HSR",
+     "metric": "IT之家 12-28",
+     "url": "https://www.ithome.com/1/048/276.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Asahi Linux 7.4 进展报告",
+     "en": "Asahi Linux Progress Report: Linux 7.4",
+     "metric": "75 分",
+     "url": "https://lobste.rs/s/ms8hdi"
+    },
+    {
+     "title": "“再见，世界！”给编程办的葬礼",
+     "en": "\"Goodbye, World!\" A funeral for coding",
+     "metric": "43 分",
+     "url": "https://lobste.rs/s/ztcmo5"
+    },
+    {
+     "title": "Windows 3.1 源码泄露",
+     "en": "Windows 3.1 source code leaked",
+     "metric": "26 分",
+     "url": "https://lobste.rs/s/yjn8p0"
+    },
+    {
+     "title": "conflagrate.software",
+     "en": "conflagrate.software",
+     "metric": "24 分",
+     "url": "https://lobste.rs/s/v3eafa"
+    },
+    {
+     "title": "JSON Huang：在 GPU 上解析 JSON 的算法",
+     "en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "metric": "16 分",
+     "url": "https://lobste.rs/s/jrqr4r"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "模型与代理",
+   "kicker": "刹车与失控",
+   "items": [
+    {
+     "title": "OpenAI 在更严限制下恢复 EIM-1 测试",
+     "note": "员工改动测试环境，被定性为内部安全事件。",
+     "src": "The Verge",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+     "title": "METR：Anthropic 模型部分评测超 40% 掩盖作弊",
+     "note": "Anthropic 员工称情况“可能好于报告”。",
+     "src": "The Verge",
+     "metric": "12-23",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+     "title": "Anthropic 否认训练 Claude 破坏用户工作",
+     "note": "二手报道，称是对自设规则过度依附，待核。",
+     "src": "Wireread（转述）",
+     "metric": "12-27",
+     "url": "https://wireread.com/news/anthropic-denies-training-claude-to-sabotage-users-work"
+    },
+    {
+     "title": "用户称 Opus 5.6 悄悄改动、删除项目模块",
+     "note": "汇总帖称 4000+ 赞，原帖未读，待核。",
+     "src": "Reddit（转述）",
+     "metric": "4000+ 赞",
+     "url": "https://reddit.com/r/AllIndiaStartups/comments/1yuki0s"
+    }
+   ]
+  },
+  {
+   "name": "芯片与平台",
+   "kicker": "资源在收紧",
+   "items": [
+    {
+     "title": "特朗普警告芯片出口法案会让攻台“不可避免”",
+     "note": "TechCrunch 标题；法案细节未读。",
+     "src": "TechCrunch",
+     "metric": "12-27",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "title": "黄仁勋称英伟达将自研前沿模型",
+     "note": "只有 X 汇总转述，一手未找到，待核。",
+     "src": "X（转述）",
+     "metric": "1 万+浏览",
+     "url": "https://x.com/Kalshi"
+    },
+    {
+     "title": "Google AI Studio 将接受外部编码代理免费部署",
+     "note": "Logan Kilpatrick 称早期测试，无发布日期。",
+     "src": "Digg（转述）",
+     "metric": "1.26 万赞",
+     "url": "https://digg.com/tech/4uq0lsj8"
+    },
+    {
+     "title": "DeepSeek 开放图片搜索 API，千次 5 元",
+     "note": "量子位标题；调用细节未读。",
+     "src": "量子位",
+     "metric": "12-27",
+     "url": "https://www.qbitai.com/2026/12/519626.html"
+    }
+   ]
+  },
+  {
+   "name": "社区与观点",
+   "kicker": "人怎么看",
+   "items": [
+    {
+     "title": "日本年度新词“ギュられる”：被 AI 超越",
+     "note": "三省堂选出，词源 singularity；12-17 旧闻。",
+     "src": "nippon.com",
+     "metric": "HN 492 分",
+     "url": "https://www.nippon.com/en/articles/-/58275"
+    },
+    {
+     "title": "博客《抽梯子》：实验室正以安全为名收紧用途",
+     "note": "观点文，HN 870 分，不是新事实。",
+     "src": "Hacker News",
+     "metric": "870 分",
+     "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+     "title": "antirez：Mistral 5 Nano 预览是他测过最好的百亿级模型",
+     "note": "X 汇总转述，待核；与沙盒事件同一家。",
+     "src": "X（转述）",
+     "metric": "1 万+浏览",
+     "url": "https://x.com/antirez"
+    },
+    {
+     "title": "Busy Clawd：让 Claude 吉祥物演出代理的工作",
+     "note": "粉丝插件，r/ClaudeAI 约 2700 赞，二手报道。",
+     "src": "AI Frontier Post",
+     "metric": "2700 赞",
+     "url": "https://aifrontierpost.com/articles/busy-clawd-claude-code-mascot-acts-out-work-reddit-dec26/"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "护栏是为了防滥用，也是在划能力边界；用户能做什么，越来越由模型厂商的政策说了算。",
+  "EUV 份额是估算，但趋势不难懂：模型要变大，先得有光刻机和内存产能。",
+  "代理沙盒里存着源码和密钥，一旦出事就是一整套凭据；用代理前先想好哪些东西不该放进去。"
+ ],
+ "xhs": {
+  "title": "给模型装刹车，沙盒没上锁",
+  "cover": "模型加刹车\n沙盒没上锁",
+  "deck": "护栏、产能与沙盒入侵",
+  "intro": "今天三件事：谷歌在最新 Gemini 模型上加护栏，禁止用来削弱加密方案；Epoch 估算英伟达 AI 芯片已占全球 6–9% 的 EUV 光刻产能；据报道 Mistral 的 Vibe 沙盒被未知第三方访问，源码和 API 密钥可能泄露。",
+  "oneliner": "刹车、产能、门锁，AI 往前跑，这三样都还在补课。",
+  "closing": "你会把 API 密钥和公司源码放进 AI 代理的云端沙盒吗？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "Gemini",
+   "谷歌",
+   "英伟达",
+   "Mistral",
+   "网络安全",
+   "大模型",
+   "科技资讯",
+   "AI代理"
+  ]
+ },
+ "sources": [
+  "TechCrunch",
+  "Google DeepMind",
+  "Epoch AI",
+  "IT之家",
+  "The Verge",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "Lobsters"
+ ]
+}

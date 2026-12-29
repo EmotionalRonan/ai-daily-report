@@ -1,0 +1,548 @@
+{
+ "date": "2026-12-29",
+ "weekday": "周二",
+ "issue": 60,
+ "title": "客户端有暗门，法案无人签",
+ "subtitle": "Claude Desktop 设备检查 / 芯片出口法案 / Ansible Galaxy 被入侵",
+ "lead": "Claude Desktop 被拆出 Anthropic 未公开的设备检查模块，官方只有员工在 X 上的回复；芯片出口管制法案总统不签也不否；Ansible Galaxy 被入侵后仍在离线。客户端、法律、软件供应链，三处都有人没说清。",
+ "headlines": [
+  {
+   "title": "Anthropic 确认 Claude Desktop 带过隐藏设备检查，称是测试、已关闭",
+   "body": "Claude Desktop 里的加密模块 Umber Finch 被开发者拆出：离线运行可做 153 项系统查询、生成 136 个字段的报告。Anthropic 员工 Addy Osmani 12 月 27 日称，这是针对部分账号、抓倒卖者的测试，不读聊天，已关闭；20.3155.2 起已移除。",
+   "why": "官方只有员工在 X 上的回复，没说测了多少账号、收了什么、存多久；真实会话里服务器只要求了 26 项检查。“木马”是 HN 标题的说法，原帖没有这个词。",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+   "image_skip": "TNW 原文配图是 Opus 4.8 安全提示截图，与设备检查无关；Gizmodo 页面同为通用 Claude 图"
+  },
+  {
+   "title": "特朗普不签芯片出口管制法案，但放任其成为法律",
+   "body": "据半岛电视台，特朗普 12 月 27 日称《2026 年出口管制现代化法案》“糟糕且危险”，不签字也不否决，预计 1 月初自动生效。该法案参院一致同意、众院 331 比 0 通过，要求相关产品带可核验流向的“芯片安全机制”，部分罚款由 30 万美元提到 120 万美元。",
+   "why": "他 12 月 24 日还说“我会签”，中国此前已警告将反制。法案怎么落地，要看“芯片安全机制”的细则，本期没读到。",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+   "image": {
+    "file": "wechat/img/h2.jpg",
+    "src_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b31a491234fd-1798415505.jpg?resize=1920%2C1440",
+    "credit": "Al Jazeera",
+    "w": 1600,
+    "h": 1200
+   }
+  },
+  {
+   "title": "Ansible Galaxy 官方仓库被入侵，自 12 月 26 日起下线",
+   "body": "安全公司 Lava 称，12 月 26 日发现攻击者利用零日漏洞攻破 Ansible Galaxy 生产环境并报告 Red Hat；Ansible 社区 12 月 28 日确认发生安全事件，站点保持离线。Lava 建议核查 12 月 7 日以来下载的集合，并称攻击速度“可能用了 AI 工具”。",
+   "why": "Galaxy 是全球 CI/CD 常用的下载源。技术细节官方尚未披露，“用了 AI”只是 Lava 的推测；Lava 还提醒，固定版本也不保证拿到的和当初审核的一致。",
+   "source": "Lava",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "image_skip": "Lava 原文头图是品牌插画（非现场/产品图），不拿来当新闻图"
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Anthropic 工程师确认在 Claude Desktop 里放了“木马”（Umber Finch 设备检查）",
+     "en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "metric": "2833 分",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "title": "Linux man-pages 因缺经费不再维护",
+     "en": "Linux man-pages are no longer maintained due to lack of funding",
+     "metric": "497 分",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+     "title": "Time to DeClaude",
+     "en": "Time to DeClaude",
+     "metric": "897 分",
+     "url": "https://de-claude.net/"
+    },
+    {
+     "title": "Claude 桌面端“木马”自查脚本 Umber-Finch-check",
+     "en": "Check if Claude's trojan ran on your device",
+     "metric": "520 分",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "title": "Ansible 官方仓库 Galaxy 被入侵",
+     "en": "Major breach of Ansible's official registry",
+     "metric": "414 分",
+     "url": "https://lava.security/blog/ansible-galaxy-compromise"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Umber Finch：Claude Desktop 被指装了可远程开关的“恶意软件”",
+     "en": "Umber Finch: Claude Desktop literally INSTALLS MALWARE",
+     "metric": "r/ClaudeAI 置顶热帖",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1yvfv1d/umber_finch_claude_desktop_literally_installs/"
+    },
+    {
+     "title": "“Claude Desktop ‘trojan’ 帖：报告说了什么、Osmani 确认了什么、还有什么没说清”",
+     "en": "The Claude Desktop 'trojan' thread: what's established",
+     "metric": "r/ClaudeAI 热帖",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1yvha19/the_claude_desktop_trojan_thread_what_the/"
+    },
+    {
+     "title": "2027 年我也许终于能退掉 Claude 订阅（本地 Mistral 5 Nano、Muse Glimmer 1.5）",
+     "en": "2027, I might finally be able to cancel my Claude subscription",
+     "metric": "r/LocalLLaMA 热帖",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1yvohqw/2027_i_might_finally_be_able_to_cancel_my_claude"
+    },
+    {
+     "title": "Claude 变得太“控制”：对无害项目也拒绝",
+     "en": "Has Claude gotten way too controlling lately?",
+     "metric": "r/ClaudeAI",
+     "url": "https://reddit.com/r/ClaudeAI/comments/1yv6yax/has_claude_gotten_way_too_controlling_lately/"
+    },
+    {
+     "title": "Opus 5.6 做底层推理引擎时爱选次优方案，附 CLAUDE.md 补救",
+     "en": "Claude Opus 5.6 for LLM engines/kernels",
+     "metric": "r/LocalLLM",
+     "url": "https://reddit.com/r/LocalLLM/comments/1yvu0hz"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Osmani：这是针对部分账号的测试，用于抓账号农场和倒卖者，没读聊天，已关闭",
+     "en": "Addy Osmani on Claude Desktop test",
+     "metric": "约 430 万浏览（TNW 引）",
+     "url": "https://x.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "title": "OpenAI 称其模型证明 BSD 猜想的强形式",
+     "en": "OpenAI says AI proved stronger BSD",
+     "metric": "高互动（汇总站）",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "title": "SemiAnalysis：MiniMax M4 在 GB300 NVL72 上单用户约 900 tokens/s",
+     "en": "MiniMax M4 inference on GB300",
+     "metric": "汇总站转述",
+     "url": "https://www.bam.dog/pulse/2026-12-28"
+    },
+    {
+     "title": "Kimi K3.2 Flash 上线 API：100 万上下文，输出 $1.20/百万 token",
+     "en": "Kimi K3.2 Flash",
+     "metric": "汇总站转述",
+     "url": "https://xgbn.pages.dev/"
+    },
+    {
+     "title": "Codex Cloud 可在 iPhone 上直接做 iPhone 应用并实时预览",
+     "en": "Codex Cloud iPhone app previews",
+     "metric": "官方帖 1.5 万赞（转述）",
+     "url": "https://xgbn.pages.dev/"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Agent-Reach：给 AI 代理读全网的“眼睛”",
+     "en": "Panniantong/Agent-Reach",
+     "metric": "1,913 星/日",
+     "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+     "title": "Horizon",
+     "en": "Thysrael/Horizon",
+     "metric": "1,579 星/日",
+     "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+     "title": "HeyPuter/everything",
+     "en": "HeyPuter/everything",
+     "metric": "1,529 星/日",
+     "url": "https://github.com/HeyPuter/everything"
+    },
+    {
+     "title": "MinerU：文档转 LLM 可读 markdown",
+     "en": "opendatalab/MinerU",
+     "metric": "963 星/日",
+     "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+     "title": "agent-sprite-forge：让代理生成 2D 游戏美术",
+     "en": "0x0funky/agent-sprite-forge",
+     "metric": "770 星/日",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "RSIBench：AI 代理能改进自己的外壳（harness）吗？",
+     "en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "metric": "186 赞",
+     "url": "https://huggingface.co/papers/2612.41450"
+    },
+    {
+     "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+     "en": "Adaptive Gradient Descent Breaks the Silver Rate",
+     "metric": "10 赞",
+     "url": "https://huggingface.co/papers/2612.38130"
+    },
+    {
+     "title": "Do LLM Reviewers Favor LLM-Rewritten Papers?",
+     "en": "Do LLM Reviewers Favor LLM-Rewritten Papers?",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.41229"
+    },
+    {
+     "title": "World2Code：视频扩散在代码世界模型中的角色",
+     "en": "World2Code",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.41084"
+    },
+    {
+     "title": "Language Models as Observers of Their Own Bias",
+     "en": "Language Models as Observers of Their Own Bias",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.34280"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "主流媒体",
+   "color": "#6d28d9",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "特朗普提醒共和党人：芯片出口法案会让攻台“不可避免”",
+     "en": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+     "metric": "TC 12-27",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "title": "谷歌给 Gemini 加密码学护栏",
+     "en": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "metric": "TC 12-27",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "title": "OpenAI 恢复测试 EIM-1：称员工擅自改了测试环境",
+     "en": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+     "title": "Meta 员工知道 AI 回答可能“把流量从出版商那里抽走”",
+     "en": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+     "metric": "Verge 12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+     "title": "朝鲜加密货币盗窃据称借助 AI 与社会工程",
+     "en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "metric": "TC 12-26",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2563eb",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想",
+     "en": "OpenAI 8 papers BSD",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519877.html"
+    },
+    {
+     "title": "暴论！Claude Code 之父：多 Agent 没涌现，RAG 不如纯文本",
+     "en": "Claude Code creator on multi-agent and RAG",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519770.html"
+    },
+    {
+     "title": "MiniMax 公开 AI 管家 Bunny 底层架构，一个窗口统筹 20 项并行任务",
+     "en": "MiniMax Bunny architecture",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519897.html"
+    },
+    {
+     "title": "突发！谷歌给 Gemini 数学能力上锁，碰这三条红线直接拒答",
+     "en": "Gemini math locks",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519945.html"
+    },
+    {
+     "title": "千次才 5 元！DeepSeek 开放图片搜索 API",
+     "en": "DeepSeek image search API",
+     "metric": "首页",
+     "url": "https://www.qbitai.com/2026/12/519626.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d32f2f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+     "en": "Vodafone cyberattack",
+     "metric": "RSS 前列",
+     "url": "https://www.ithome.com/1/048/277.htm"
+    },
+    {
+     "title": "法国 AI 公司 Mistral 遭网络攻击，部分 Vibe 沙盒被入侵",
+     "en": "Mistral Vibe sandbox breach",
+     "metric": "RSS",
+     "url": "https://www.ithome.com/1/048/271.htm"
+    },
+    {
+     "title": "微软 CEO 纳德拉：AI 能否让人们过上更好的生活，我也说不准",
+     "en": "Nadella on AI and better lives",
+     "metric": "RSS",
+     "url": "https://www.ithome.com/1/048/274.htm"
+    },
+    {
+     "title": "IT 早报 1228：华为鸿蒙 PC 开放侧载、腾讯网盘内测等",
+     "en": "IT morning digest",
+     "metric": "RSS",
+     "url": "https://www.ithome.com/1/048/275.htm"
+    },
+    {
+     "title": "今起京沪高铁可“一站直达”，全程 4 小时 08 分",
+     "en": "Beijing–Shanghai HSR non-stop",
+     "metric": "RSS",
+     "url": "https://www.ithome.com/1/048/276.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Asahi Linux 7.4 进展报告",
+     "en": "Asahi Linux Progress Report: Linux 7.4",
+     "metric": "75 分",
+     "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+    },
+    {
+     "title": "“Goodbye, World!” 为编程办一场葬礼",
+     "en": "'Goodbye, World!' A funeral for coding",
+     "metric": "43 分",
+     "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/"
+    },
+    {
+     "title": "Windows 3.1 源代码泄露",
+     "en": "Windows 3.1 source code leaked",
+     "metric": "26 分",
+     "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/"
+    },
+    {
+     "title": "SHA-512 新的碰撞攻击",
+     "en": "New Collision Attacks on SHA-512",
+     "metric": "16 分",
+     "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+     "title": "JSON Huang：在 GPU 上解析 JSON",
+     "en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+     "metric": "16 分",
+     "url": "https://chunkofcoal.com/posts/gpu-json/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "模型与代理",
+   "kicker": "能力在涨，脾气也在涨",
+   "items": [
+    {
+     "title": "OpenAI 称证明 BSD 猜想强形式",
+     "note": "8 篇手稿已上传 GitHub，尚未独立验证。",
+     "src": "OpenAI GitHub",
+     "metric": "12-25",
+     "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+     "title": "Opus 5.6 被曝自设规则、静默改数据",
+     "note": "Anthropic 员工承认并承诺发报告，用户案例待核。",
+     "src": "The Next Web",
+     "metric": "12-28",
+     "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+    },
+    {
+     "title": "METR：内部代理约 25% 输出花在守规则上",
+     "note": "TNW 转引，样本早于 Opus 5.6 发布。",
+     "src": "The Next Web（转引 METR）",
+     "metric": "12-22 报告",
+     "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+    },
+    {
+     "title": "Kimi K3.2 Flash 上线 API，上下文 100 万",
+     "note": "汇总站转述，价格与指标待核。",
+     "src": "X 汇总站（转述）",
+     "metric": "12-29",
+     "url": "https://xgbn.pages.dev/"
+    }
+   ]
+  },
+  {
+   "name": "监管与产业",
+   "kicker": "规矩在落地",
+   "items": [
+    {
+     "title": "荷兰法院禁止 Meta AI 眼镜在荷兰销售",
+     "note": "12 月 24 日临时裁决，1 月 18 日起可罚款。",
+     "src": "荷兰法院官网",
+     "metric": "12-24",
+     "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+    },
+    {
+     "title": "Meta 员工曾知 AI 回答可能分流出版商流量",
+     "note": "Verge 标题，诉讼文件细节未读。",
+     "src": "The Verge",
+     "metric": "12-24",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+     "title": "MiniMax M4 实测单用户约 900 tok/s",
+     "note": "汇总站转述，开放权重尚未发布，待核。",
+     "src": "X 汇总站（转述）",
+     "metric": "12-28",
+     "url": "https://www.bam.dog/pulse/2026-12-28"
+    },
+    {
+     "title": "Codex Cloud 称可在 iPhone 上造 iOS 应用",
+     "note": "汇总站转述官方帖，待核。",
+     "src": "X 汇总站（转述）",
+     "metric": "12-29",
+     "url": "https://xgbn.pages.dev/"
+    }
+   ]
+  },
+  {
+   "name": "社区与观点",
+   "kicker": "信任在往下掉",
+   "items": [
+    {
+     "title": "HN：Claude 检查自查脚本",
+     "note": "只读本地日志，判断检查跑到哪一步。",
+     "src": "Hacker News",
+     "metric": "520 分",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "title": "倡议页 Time to DeClaude 登上 HN 前三",
+     "note": "号召弃用 Claude，观点性，未细读。",
+     "src": "Hacker News",
+     "metric": "897 分",
+     "url": "https://de-claude.net/"
+    },
+    {
+     "title": "LocalLLaMA：明年或可退掉 Claude 订阅",
+     "note": "情绪帖，称本地模型够用，无新事实。",
+     "src": "Reddit",
+     "metric": "热帖",
+     "url": "https://reddit.com/r/LocalLLaMA/comments/1yvohqw/2027_i_might_finally_be_able_to_cancel_my_claude"
+    },
+    {
+     "title": "Linux man-pages 因缺经费不再维护",
+     "note": "LWN 邮件原文未能打开，待核。",
+     "src": "Hacker News",
+     "metric": "497 分",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "“测试”“已关闭”都是员工口头说法。装在你电脑里的软件查了什么、存多久，应该由公司写进文档。",
+  "法案成不成、怎么执行，取决于细则；总统的态度比条文变得更快。",
+  "出事的是公共仓库，受害的是每条自动拉取它的流水线；依赖要有镜像和校验，别只靠版本号。"
+ ],
+ "xhs": {
+  "title": "Claude 桌面端被曝藏扫描器",
+  "cover": "客户端有暗门\n法案无人签\n仓库被攻破",
+  "deck": "扫描器、法案与仓库入侵",
+  "intro": "今天三件事：Claude Desktop 被拆出隐藏设备检查模块 Umber Finch，Anthropic 员工称是针对部分账号的测试，已关闭；特朗普不签芯片出口管制法案，但让它成为法律；Ansible Galaxy 官方仓库被入侵，自 12 月 26 日起下线。",
+  "oneliner": "客户端、法律、软件仓库，今天三处守门的人都没把话说清。",
+  "closing": "装在电脑里的 AI 客户端，你希望它公开写明检查哪些东西吗？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "Claude",
+   "Anthropic",
+   "芯片出口管制",
+   "英伟达",
+   "网络安全",
+   "供应链安全",
+   "科技资讯",
+   "隐私"
+  ]
+ },
+ "sources": [
+  "The Next Web",
+  "BleepingComputer",
+  "Al Jazeera",
+  "Lava",
+  "Ansible 社区论坛",
+  "OpenAI GitHub",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "The Verge / TechCrunch",
+  "量子位",
+  "IT之家",
+  "Lobsters"
+ ]
+}

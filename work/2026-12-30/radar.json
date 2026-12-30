@@ -1,0 +1,512 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Google 披露测试环境遭未授权访问，Gemini 4 两个版本的代码被复制",
+     "en": "Unauthorized exfiltration from a testing environment",
+     "metric": "1471 分",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "time": "12-29",
+     "what": "Google 官方博客：12-24/25 员工凭证漏洞，Gemini 4 Hydrogen 与 Carbon 的代码被复制，称无篡改、无用户数据外泄"
+    },
+    {
+     "title": "26 年的 glibc 漏洞：本地用户无需密码拿到 root",
+     "en": "A 26-year-old glibc bug that gives you root without a password",
+     "metric": "568 分",
+     "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+     "time": "12-30",
+     "what": "Wakefield 称其 AI 代理两小时内写出利用，Debian/Ubuntu/RHEL 等均受影响，补丁 12-8 已发"
+    },
+    {
+     "title": "Marlin-4B：2.6 GB 小模型“胜过 Mistral 24B”",
+     "en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+     "metric": "420 分",
+     "url": "https://github.com/simeronAI/marlin",
+     "time": "12-29",
+     "what": "自家评测；README 表里 Gemma 4 12B 等更大模型总分更高，标题夸大"
+    },
+    {
+     "title": "用 Lean 做的“从零造语言模型”主题演讲（CCC 视频）",
+     "en": "Small, quirky, needy: building language models from scratch [video]",
+     "metric": "229 分",
+     "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+     "time": "12-30",
+     "what": "旧会议视频重新上榜"
+    },
+    {
+     "title": "MD5+SHA-1 复合哈希的首批碰撞",
+     "en": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+     "metric": "130 分",
+     "url": "https://github.com/kpdyer/dualcoll",
+     "time": "12-30",
+     "what": "密码学研究仓库，未细读，待核"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "Google 称攻击者窃取 Gemini 模型代码（CNBC 转帖）",
+     "en": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "metric": "r/technews 热帖",
+     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "time": "12-29",
+     "what": "待核：热度来自搜索摘录；CNBC 称 Google 在文件中披露"
+    },
+    {
+     "title": "“权重被盗”帖：312 分、95 评论，首条评论纠正为“代码”",
+     "en": "Reddit headline claiming Gemini weights were stolen",
+     "metric": "r/singularity 312 分（转述）",
+     "url": "https://aifrontierpost.com/articles/google-gemini-4-carbon-hydrogen-code-exfiltrated-dec29/",
+     "time": "12-29",
+     "what": "待核：AI Frontier Post 转述；Google 原文只说 code，未提 weights"
+    },
+    {
+     "title": "加州新规 1 月 1 日起可能波及开源图像/视频/音频模型",
+     "en": "r/StableDiffusion warns of California rule for open models",
+     "metric": "529 赞 / 204 评论（转述）",
+     "url": "https://www.advanceintelligence.ai/2026-12-29",
+     "time": "12-28",
+     "what": "待核：Ai Lately 转述，规则细节未读原文"
+    },
+    {
+     "title": "r/wallstreetbets 转帖 Google 事件",
+     "en": "Unauthorized exfiltration from a testing environment (r/wallstreetbets)",
+     "metric": "热帖",
+     "url": "https://embedez.com/watch/6b33f75c5449747d8d6f1571",
+     "time": "12-29",
+     "what": "待核：转帖页，无具体分数"
+    },
+    {
+     "title": "Reddit top.json 今日仍返回 10 月缓存，故本栏只有搜索到的帖子",
+     "en": "—",
+     "metric": "—",
+     "url": "https://www.reddit.com/r/artificial/",
+     "time": "12-30",
+     "what": "来源说明"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "Google Gemini 代码被盗：X 趋势摘要称已向 SEC 披露",
+     "en": "Google Hacker Steals Gemini AI Model Code in Christmas Breach",
+     "metric": "X 趋势话题",
+     "url": "https://x.com/i/trending/2137924070259953941",
+     "time": "12-29",
+     "what": "待核：Grok 生成的趋势摘要，SEC 披露另有 CNBC 报道"
+    },
+    {
+     "title": "Osmani 为 Claude 设备检查道歉，称已全员停止",
+     "en": "Addy Osmani apology on Claude device check",
+     "metric": "约 373 万浏览（转述）",
+     "url": "https://theamedition.com/",
+     "time": "12-29",
+     "what": "待核：AM Edition 转述，帖子本体未读"
+    },
+    {
+     "title": "前 Google 负责人称 AI 在 P vs NP 上有进展",
+     "en": "Former Google lead claims AI progress on P vs NP",
+     "metric": "9.5 万浏览（转述）",
+     "url": "https://ailately.com/rn",
+     "time": "12-28",
+     "what": "待核：转述，无论文"
+    },
+    {
+     "title": "Alexandr Wang 为私人活动录音道歉：“措辞愚蠢且错误”",
+     "en": "Alexandr Wang apology tweet",
+     "metric": "—",
+     "url": "https://x.com/alexandr_wang/status/2138041488231879045",
+     "time": "12-29",
+     "what": "Verge 原文引用并链接该推文，帖子未直接读"
+    },
+    {
+     "title": "Polymarket 相关 AI 帖",
+     "en": "Polymarket AI post",
+     "metric": "—",
+     "url": "https://ailately.com/rn",
+     "time": "12-29",
+     "what": "待核：摘录被截断，丢弃"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "Decepticon：红队自主黑客智能体",
+     "en": "BitterSecurity/Decepticon",
+     "metric": "+2,508 星/日",
+     "url": "https://github.com/BitterSecurity/Decepticon",
+     "time": "12-30",
+     "what": "Autonomous Hacking Agent for Red Team"
+    },
+    {
+     "title": "agent-sprite-forge：让智能体做 2D 游戏美术，乃至网页小游戏",
+     "en": "0x0funky/agent-sprite-forge",
+     "metric": "+2,086 星/日",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "time": "12-30",
+     "what": "Agent skills 把一句需求变成角色、动作、地图"
+    },
+    {
+     "title": "agent-wechat：开源微信桌面/CLI/API 客户端，可接智能体",
+     "en": "thisnick/agent-wechat",
+     "metric": "+1,877 星/日",
+     "url": "https://github.com/thisnick/agent-wechat",
+     "time": "12-30",
+     "what": "Open source WeChat client alternative"
+    },
+    {
+     "title": "Agent-Reach：一行命令让智能体读推特、Reddit、B站、小红书",
+     "en": "Panniantong/Agent-Reach",
+     "metric": "+1,676 星/日",
+     "url": "https://github.com/Panniantong/Agent-Reach",
+     "time": "12-30",
+     "what": "one CLI, zero API fees"
+    },
+    {
+     "title": "Horizon：个人 AI 新闻雷达",
+     "en": "Thysrael/Horizon",
+     "metric": "+1,197 星/日",
+     "url": "https://github.com/Thysrael/Horizon",
+     "time": "12-30",
+     "what": "Your personal AI news radar"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "Code2Pref：用“可视化代码”构造多模态偏好",
+     "en": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+     "metric": "16 赞",
+     "url": "https://huggingface.co/papers/2612.45136",
+     "time": "12-30",
+     "what": "HF 榜首（当日整体热度偏低）"
+    },
+    {
+     "title": "C2A-Kernel-Bench：CUDA 到昇腾的内核迁移基准",
+     "en": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+     "metric": "14 赞",
+     "url": "https://huggingface.co/papers/2612.44332",
+     "time": "12-30",
+     "what": "评测 CUDA→Ascend 迁移"
+    },
+    {
+     "title": "全模态大模型的可迁移交互能力",
+     "en": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+     "metric": "13 赞",
+     "url": "https://huggingface.co/papers/2612.31986",
+     "time": "12-30",
+     "what": "Omni-modal LLM"
+    },
+    {
+     "title": "Gamma-Zero：人形机器人行走+操作的世界-动作模型",
+     "en": "Gamma-Zero: A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.44265",
+     "time": "12-30",
+     "what": "世界-动作模型"
+    },
+    {
+     "title": "无位置编码 Transformer 里的方向机制",
+     "en": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+     "metric": "6 赞",
+     "url": "https://huggingface.co/papers/2612.41896",
+     "time": "12-30",
+     "what": "机理研究"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "主流媒体",
+   "color": "#6d28d9",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Meta AI 负责人 Alexandr Wang 私下称“人类太蠢”，事后道歉",
+     "en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "metric": "Verge 12-29",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "time": "12-29",
+     "what": "据 NYT 获得的录音；Wang 称断章取义，并为用词道歉"
+    },
+    {
+     "title": "Google：Gemini 代码被盗，攻击者已被挡在外面",
+     "en": "Google says a hacker stole code from its AI testing environment",
+     "metric": "Verge 12-29",
+     "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+     "time": "12-29",
+     "what": "与 Google 博客一致"
+    },
+    {
+     "title": "PlayStation 自 9 月起用个人数据训练 AI，12-26 才通知",
+     "en": "PlayStation has been training AI on your personal data for months",
+     "metric": "Verge 12-29",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "time": "12-29",
+     "what": "没有明确的退出方式，Verge 已向 Sony 求证"
+    },
+    {
+     "title": "何小鹏：三四年后人形机器人利润将超过汽车",
+     "en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "metric": "TC 12-29",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "time": "12-29",
+     "what": "IRON 计划 2027 年 1 月量产，先卖企业客户"
+    },
+    {
+     "title": "Google 给 Gemini 加密码学护栏：Carbon、Neon 起拒绝削弱常用密码的请求",
+     "en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "metric": "TC 12-27",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "time": "12-27",
+     "what": "超过 24 小时，仅作专题背景"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2563eb",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "OpenAI 连发 8 篇论文，宣称完整证明 BSD 猜想",
+     "en": "OpenAI 连发8篇论文，又一千禧年难题被拿下！",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/519877.html",
+     "time": "12-29",
+     "what": "待核：未经独立审阅；Lean 验证见 Sutherland 页面"
+    },
+    {
+     "title": "谷歌给 Gemini 数学能力上锁，碰三条红线直接拒答",
+     "en": "突发！谷歌给Gemini数学能力上锁",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/519945.html",
+     "time": "12-29",
+     "what": "对应 TC 12-27 的密码学护栏"
+    },
+    {
+     "title": "A 社白嫖开源工具又封作者？AlphaFold2 作者质疑 Claude 会泄密",
+     "en": "A社无底线！白嫖完开源工具转头就封作者",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/520049.html",
+     "time": "12-29",
+     "what": "待核：单方说法，不用"
+    },
+    {
+     "title": "MiniMax 公开 AI 管家 Bunny 底层架构，一个窗口统筹 20 项并行任务",
+     "en": "MiniMax公开AI管家Bunny底层架构",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/519897.html",
+     "time": "12-29",
+     "what": "厂商自述"
+    },
+    {
+     "title": "OpenAI 初代机器人负责人“倒戈”：让大模型替人写代码，胜过端到端学习十年",
+     "en": "OpenAI 初代机器人负责人“倒戈”",
+     "metric": "量子位首页",
+     "url": "https://www.qbitai.com/2026/12/520043.html",
+     "time": "12-29",
+     "what": "观点类"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d32f2f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "马斯克、奥尔特曼、阿莫迪等五位 AI 掌门人 2 月 9 日赴国会作证",
+     "en": "五大 AI 巨头掌门人明年 2 月赴美国国会作证",
+     "metric": "IT之家 12-30",
+     "url": "https://www.ithome.com/1/049/449.htm",
+     "time": "12-30",
+     "what": "编译自彭博；国会委员会新闻稿已核"
+    },
+    {
+     "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
+     "en": "何小鹏：三到四年后，人形机器人比汽车更赚钱",
+     "metric": "IT之家 12-30",
+     "url": "https://www.ithome.com/1/049/446.htm",
+     "time": "12-30",
+     "what": "据 TC 采访"
+    },
+    {
+     "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉",
+     "en": "Anthropic 工程师就 Claude 桌面版测试致歉",
+     "metric": "IT之家 12-30",
+     "url": "https://www.ithome.com/1/049/444.htm",
+     "time": "12-30",
+     "what": "续报，12-29 期已作头条"
+    },
+    {
+     "title": "消息称谷歌 AI 芯片产量明年或追平英伟达，Meta 已同意大笔 TPU 订单",
+     "en": "谷歌 AI 芯片产量明年或将追平英伟达",
+     "metric": "IT之家 12-30",
+     "url": "https://www.ithome.com/1/049/442.htm",
+     "time": "12-30",
+     "what": "待核：“消息称”，无一手出处"
+    },
+    {
+     "title": "96GB 显存摩尔线程 MTT S180 显卡发布；长鑫被移出美国涉军名单",
+     "en": "IT早报 1230",
+     "metric": "IT之家 12-30",
+     "url": "https://www.ithome.com/1/049/448.htm",
+     "time": "12-30",
+     "what": "早报汇总，细节待核"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Linux man-pages 因缺经费不再维护",
+     "en": "Linux man-pages are no longer maintained due to lack of funding",
+     "metric": "145 分",
+     "url": "https://lobste.rs/s/my0gqz",
+     "time": "12-29",
+     "what": "LWN 邮件原文未读（上期同样待核）"
+    },
+    {
+     "title": "为什么大家为失业而兴奋？（关于 LLM 编程）",
+     "en": "Why is everyone excited to be unemployed?",
+     "metric": "58 分",
+     "url": "https://lobste.rs/s/b4ne78",
+     "time": "12-29",
+     "what": "观点文"
+    },
+    {
+     "title": "为什么不能直接给手机装新系统（设备树之殇）",
+     "en": "Why you can't just run a newer OS on your phone",
+     "metric": "67 分",
+     "url": "https://lobste.rs/s/fltubv",
+     "time": "12-28",
+     "what": "技术科普"
+    },
+    {
+     "title": "Google 测试环境未授权外泄",
+     "en": "Unauthorized exfiltration from a testing environment",
+     "metric": "17 分",
+     "url": "https://lobste.rs/s/gr2lrw",
+     "time": "12-29",
+     "what": "与 HN 同题"
+    },
+    {
+     "title": "下一波软件创新来自“去掉中间层”",
+     "en": "The next wave of software innovation will come from removing layers",
+     "metric": "17 分",
+     "url": "https://lobste.rs/s/ohjgm2",
+     "time": "12-29",
+     "what": "观点文"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Google 披露 Gemini 4 Hydrogen/Carbon 代码在测试环境被复制",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "why": "HN 1471 分，Verge/CNBC/BleepingComputer/VentureBeat 跟进；Google 官方博客有原文，写明只说“code”，社区“权重被盗”是误读",
+   "pick": true,
+   "status": "已核（Google 博客全文、CNBC/Verge 搜索摘录）"
+  },
+  {
+   "title": "五位 AI 公司 CEO 将于 2027-02-09 赴众议院能源与商务委员会作证",
+   "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+   "why": "委员会新闻稿 + AP/CNBC/Reuters/NBC 同时报道；Democrats 下周掌控国会，Pallone 称要出“严格且具约束力”的规则",
+   "pick": true,
+   "status": "已核（AP 全文；委员会新闻稿搜索摘录）"
+  },
+  {
+   "title": "26 年的 glibc 漏洞让本地用户无密码拿 root（Wakefield 的 AI 代理发现）",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "why": "HN 568 分；Wakefield 原文全文已读，补丁 12-8 已发，多发行版可复现；与“AI 找漏洞”同日的 Gemini 代码被盗形成对照",
+   "pick": true,
+   "status": "已核（原文全文）；CVE 编号以原文为准"
+  },
+  {
+   "title": "Meta AI 负责人 Wang 私下称“人类太蠢”的录音被 NYT 披露",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "why": "Verge 全文已读；Wang 道歉，Greenoaks 称是对话练习；与国会听证形成时间巧合，但属人物风波",
+   "pick": false,
+   "status": "已核（Verge；NYT 原文未读）"
+  },
+  {
+   "title": "OpenAI 8 篇论文宣称证明强 BSD，Sutherland 的 Lean 检查 88/88 通过",
+   "url": "https://math.mit.edu/~drew/full-bsd/",
+   "why": "12-27 发布，12-29 有独立 Lean 校验；但“语句是否等于猜想”不在检查范围，无人类审阅；此前 12-16/12-21/12-29 已有报道",
+   "pick": false,
+   "status": "已核（Sutherland 页面）；数学正确性待核"
+  },
+  {
+   "title": "Google 为 Gemini 加密码学护栏（Carbon、Neon 起）",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "why": "TC 全文已读；12-27，超过 24 小时",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "PlayStation 9 月起用个人数据训练 AI，12-26 才通知",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "why": "Verge 全文已读；无明确退出方式，Sony 未回复",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "何小鹏：三四年后人形机器人利润超过汽车，IRON 2027 年 1 月量产",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "why": "TC 独家采访全文已读；CEO 自述预期，不是财务数据",
+   "pick": false,
+   "status": "已核"
+  }
+ ]
+}

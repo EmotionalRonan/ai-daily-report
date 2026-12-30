@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-29｜客户端有暗门，法案无人签**（Claude Desktop 设备检查、芯片出口法案、Ansible Galaxy 被入侵）· [网页](reports/2026-12-29/index.html) · 公众号 reports/2026-12-29/wechat/ · 小红书 reports/2026-12-29/xhs/
+- **2026-12-30｜代码被偷，CEO 被传，漏洞被挖**（Gemini 代码被盗、国会 2 月 9 日听证、glibc 26 年旧漏洞）· [网页](reports/2026-12-30/index.html) · 公众号 reports/2026-12-30/wechat/ · 小红书 reports/2026-12-30/xhs/
 - **2026-12-28｜给模型装刹车，沙盒没上锁**（Gemini 密码学护栏、英伟达占 6–9% EUV 产能、Mistral 沙盒被入侵）· [网页](reports/2026-12-28/index.html) · 公众号 reports/2026-12-28/wechat/ · 小红书 reports/2026-12-28/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/

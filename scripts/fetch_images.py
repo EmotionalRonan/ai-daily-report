@@ -60,7 +60,10 @@ def main(dpath):
             print(f'头条{i} 跳过配图：{h["image_skip"]}'); continue
         try:
             allc = candidates(h['url']) if not h.get('image_url') else [h['image_url']]
-            cand_log[f'h{i}'] = allc if not h.get('image_url') else candidates(h['url'])
+            if h.get('image_url'):
+                try: cand_log[f'h{i}'] = candidates(h['url'])
+                except Exception: cand_log[f'h{i}'] = [h['image_url']]
+            else: cand_log[f'h{i}'] = allc
             cands = allc
             if not cands: raise ValueError('原文页没有图片')
             im = src = None; why = []

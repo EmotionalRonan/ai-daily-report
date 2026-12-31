@@ -1,0 +1,547 @@
+{
+ "date": "2026-12-31",
+ "weekday": "周四",
+ "issue": 62,
+ "title": "答案被蒸馏，代码被偷",
+ "subtitle": "SpaceX 被曝蒸馏 Claude / Gemini 代码案 FBI 介入 / Ladybird 上 Windows",
+ "lead": "《纽约时报》称 SpaceX 工程师一年多来拿 Claude 的回答训练 Grok，马斯克说是他自己切断了访问；Gemini 4 代码被盗一案已有 FBI 介入，权重是否外流仍无证据；自研引擎的 Ladybird 浏览器发布了 Windows 版 alpha。",
+ "headlines": [
+  {
+   "title": "NYT：SpaceX 一年多来用 Claude 训练 Grok，马斯克称是他切断的访问",
+   "body": "据《纽约时报》引述现任和前任员工，SpaceX（已并入 xAI）的工程师一年多来拿 Claude 的回答训练 Grok，被封后改用个人账号和 Blackbox AI 绕开。11 月 Anthropic 向 SpaceX 高层投诉，访问随即被关。马斯克反驳：是他自己切断的，相关样本“微乎其微”。",
+   "why": "蒸馏是各家条款明禁、业内常有的做法。特别的是对象：据 Anthropic 招股书，算力交付齐后它每月约付 SpaceX 31 亿美元，客户与供应商打到了一起。报道靠匿名信源，Anthropic 暂无公开置评。",
+   "source": "Engadget（转述 NYT）",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+   "image_credit": "Engadget",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+    "credit": "Engadget",
+    "w": 1600,
+    "h": 899
+   }
+  },
+  {
+   "title": "Gemini 4 代码被盗案：FBI 介入，权重是否外流仍无定论",
+   "body": "据《金融时报》引述知情人，FBI 正协助 Google 调查 12 月 24、25 日对 Gemini 测试环境的入侵。Google 在 SEC 文件里称其为“重大网络安全事件”，但仍只说被复制的是 Gemini 4 Hydrogen 与 Carbon 的“代码”，没有说明范围，也没提权重。",
+   "why": "X 和 Reddit 上“权重被盗”的说法至今没有证据，Google 也未回应 Verge 关于被盗内容的提问。它同时说，已看到不少针对各家 AI 公司模型的窃取、蒸馏企图。",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "image_skip": "Verge 配图是 Gemini 标志的库存图，与事件无关"
+  },
+  {
+   "title": "Ladybird 浏览器发布 Windows 版 alpha",
+   "body": "Ladybird 自 2026.53.0 起提供原生 Windows 构建：用 Direct3D 绘制页面，GPU 解码视频，网页内容在沙箱中运行，目前只支持 x64 电脑。团队称原本打算晚些再做，因为用户一再要求，改成了优先事项。",
+   "why": "官方明说仍是 alpha，不承诺安全。它自己写浏览器引擎，不靠 Chromium 或 WebKit，如今覆盖 Windows、macOS、Linux 三个桌面平台。",
+   "source": "Ladybird 官方博客",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "image_skip": "官方博客页只有 Ladybird 标志，无新闻图"
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "Ladybird 浏览器推出 Windows 版 alpha",
+     "en": "Ladybird is now available for Windows",
+     "metric": "839 分",
+     "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+     "title": "图解大模型如何工作",
+     "en": "How LLMs work, an intuitive and visual guide",
+     "metric": "652 分",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+     "title": "加州将立法保障“转人工”的权利",
+     "en": "In California, the right to speak to a human",
+     "metric": "508 分",
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+    },
+    {
+     "title": "Shrooms.md：给智能体的“迷幻剂”",
+     "en": "Shrooms.md – recreational drugs for your agent",
+     "metric": "352 分",
+     "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+     "title": "Withings 在压力下撤销对 GrapheneOS 的封禁",
+     "en": "Withings reverses banning GrapheneOS after pressure",
+     "metric": "212 分",
+     "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/artificial/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "若 5TB 的“Gemini Carbon 权重”种子是真的…（r/singularity）",
+     "en": "If that 5TB torrent of alleged Gemini Carbon weights is r…",
+     "metric": "1185 赞 / 442 评",
+     "url": "https://reddit.com/comments/1ywnorw"
+    },
+    {
+     "title": "让 Claude Code 去查 Polymarket 内幕交易（r/ClaudeAI）",
+     "en": "Had Claude Code hunt for insiders with a Polymarket MCP",
+     "metric": "1140 赞 / 80 评",
+     "url": "https://www.reddit.com/r/ClaudeAI/"
+    },
+    {
+     "title": "Claude Opus 5.6 给 1990 年超任写汇编（r/singularity）",
+     "en": "Claude Opus 5.6 wrote assembly for a stock SNES",
+     "metric": "740 赞 / 103 评",
+     "url": "https://www.reddit.com/r/singularity/"
+    },
+    {
+     "title": "“xAI 真的急着追赶”（r/singularity）",
+     "en": "xAI is truly desperate to catch up",
+     "metric": "450+ 赞（发帖一小时内）",
+     "url": "https://reddit.com/r/singularity/comments/1yxguda/xai_is_truly_desperate_to_catch_up/"
+    },
+    {
+     "title": "“Anthropic 自己训练也靠别人的作品，凭什么哭蒸馏”（r/LocalLLM）",
+     "en": "Anthropic is crying about distillation after training on everyone’s work",
+     "metric": "—",
+     "url": "https://reddit.com/r/LocalLLM/comments/1yxesgj"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "舆论场",
+   "color": "#111111",
+   "url": "https://x.com/explore",
+   "short": "X",
+   "items": [
+    {
+     "title": "NYT：SpaceX 工程师一年多来蒸馏 Claude 训练 Grok",
+     "en": "NYT: SpaceX used Claude to train Grok",
+     "metric": "41.6 万浏览",
+     "url": "https://x.com/synthwavedd/status/2138305556473319664"
+    },
+    {
+     "title": "马斯克回应：是我切断的 Anthropic，数据“微乎其微”",
+     "en": "Musk: I cut them off",
+     "metric": "—",
+     "url": "https://x.com/elonmusk/status/2138338069463912780"
+    },
+    {
+     "title": "Victor Taelin 称付 10 万美元后被禁研究类提示词、拒退款",
+     "en": "Taelin: Anthropic refused to refund $100k",
+     "metric": "5.29 万赞 / 400 万浏览",
+     "url": "https://x.com/VictorTaelin/status/2138069426578805175"
+    },
+    {
+     "title": "ABC News：Gemini 4 代码在圣诞入侵中被盗",
+     "en": "ABC: Gemini 4 code stolen in Christmas intrusion",
+     "metric": "2.97 万浏览",
+     "url": "https://x.com/ABC/status/2138187084498387383"
+    },
+    {
+     "title": "Codex 团队再次重置用量额度",
+     "en": "Tibo announces another Codex reset",
+     "metric": "1.1 万赞",
+     "url": "https://x.com/thsottiaux/status/2137685978311720999"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热度",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "cursor/plugins",
+     "en": "cursor/plugins",
+     "metric": "今日 +2574 星",
+     "url": "https://github.com/cursor/plugins"
+    },
+    {
+     "title": "0x0funky/agent-sprite-forge",
+     "en": "agent-sprite-forge",
+     "metric": "今日 +2326 星",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+     "title": "BitterSecurity/Decepticon",
+     "en": "Decepticon",
+     "metric": "今日 +2052 星",
+     "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "今日 +1689 星",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "pbakaus/impeccable",
+     "en": "impeccable",
+     "metric": "今日 +1065 星",
+     "url": "https://github.com/pbakaus/impeccable"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "DaCapo：分钟级视频的实时角色替换",
+     "en": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+     "metric": "12 赞",
+     "url": "https://huggingface.co/papers/2612.41409"
+    },
+    {
+     "title": "Cast：面向多智能体 LLM 服务的局部性感知共置",
+     "en": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.46239"
+    },
+    {
+     "title": "FlashLVSM：常数时间的视角合成 Transformer",
+     "en": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.46632"
+    },
+    {
+     "title": "DesignX：面向推荐的视觉设计编码与生成",
+     "en": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2612.43775"
+    },
+    {
+     "title": "Astreon：与传感器无关的天文多波段自监督学习",
+     "en": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.45362"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "主流媒体",
+   "color": "#6d28d9",
+   "url": "https://techcrunch.com/category/artificial-intelligence/",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Google 的 Gemini 代码泄露案由 FBI 调查",
+     "en": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+    },
+    {
+     "title": "英伟达扶持了一堆 AI 公司，现在可能撒手",
+     "en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+     "title": "Google 撤下 Pixel 的 Camera Coach",
+     "en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    },
+    {
+     "title": "2027：AI 使用更便宜，构建更贵",
+     "en": "AI will get cheaper to use, and pricier to build, in 2027",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+    },
+    {
+     "title": "何小鹏：人形机器人利润可能超过汽车",
+     "en": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI 媒体",
+   "color": "#2563eb",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "阿里发布 Qwen-Audio-4：语音合成登顶全球第一",
+     "en": "阿里发布新一代语音模型Qwen-Audio-4",
+     "metric": "量子位",
+     "url": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+     "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型",
+     "en": "小米发布Xiaomi-Robotics-2",
+     "metric": "量子位",
+     "url": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+     "title": "元点机器人宣布 5000 台消费级人形机器人量产交付",
+     "en": "元点机器人达成全球首个5000台消费级人形机器人量产交付",
+     "metric": "量子位",
+     "url": "https://www.qbitai.com/2026/12/520116.html"
+    },
+    {
+     "title": "OpenAI 新功能：用 iPhone 直接开发 App",
+     "en": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+     "metric": "量子位",
+     "url": "https://www.qbitai.com/2026/12/520014.html"
+    },
+    {
+     "title": "高德发布具身仿真平台 ABot-Sim 0",
+     "en": "高德发布具身仿真平台ABot-Sim 0",
+     "metric": "量子位",
+     "url": "https://www.qbitai.com/2026/12/520106.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "国内科技",
+   "color": "#d32f2f",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "字节 TRAE Agent Team 支持本地运行",
+     "en": "字节 TRAE Agent Team 官宣支持本地运行",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/050.htm"
+    },
+    {
+     "title": "马斯克被曝用 Anthropic 模型训练 Grok，SpaceX 员工被永久切断",
+     "en": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/061.htm"
+    },
+    {
+     "title": "曝 Anthropic 也发现并挫败类似入侵企图",
+     "en": "黑客盯上的不只谷歌最强 AI 模型？",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/069.htm"
+    },
+    {
+     "title": "智谱等国产大模型推进国产芯片适配，称近期有好消息",
+     "en": "玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/053.htm"
+    },
+    {
+     "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+     "en": "前微软高管：C# 扼杀 Win11 客户端开发",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/070.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "技术社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Gleam v1.20.0：禁用 ZeroVer 并校验 SemVer",
+     "en": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+     "metric": "83 分",
+     "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/"
+    },
+    {
+     "title": "Knuth 的悬赏支票背后的故事",
+     "en": "The story of my reward check from Don Knuth",
+     "metric": "39 分",
+     "url": "https://mathstodon.xyz/@byorgey/117673139818437657"
+    },
+    {
+     "title": "字符串操作是邪恶的",
+     "en": "String operations are evil (2025)",
+     "metric": "35 分",
+     "url": "https://boppreh.com/strings"
+    },
+    {
+     "title": "升级 SSH 密钥",
+     "en": "Upgrading SSH keys",
+     "metric": "29 分",
+     "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/"
+    },
+    {
+     "title": "NSA 发布后量子密码迁移联合声明",
+     "en": "USG follow-up joint statement on post-quantum cryptography",
+     "metric": "2 分",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "蒸馏之争",
+   "kicker": "谁在抄谁，谁说了算",
+   "items": [
+    {
+     "title": "马斯克：Grok 训练超 130 万亿 token",
+     "note": "称 Anthropic 样本微乎其微，自述未核。",
+     "src": "Reuters / CNA",
+     "metric": "12-30",
+     "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+    },
+    {
+     "title": "Tesla 上周与 Anthropic 签长期协议",
+     "note": "马斯克自述，与 NYT 的切断说法并存。",
+     "src": "Reuters / CNA",
+     "metric": "12-30",
+     "url": "https://www.channelnewsasia.com/business/musk-says-he-cut-anthropic-spacex-tesla-over-tainted-data-dispute-6743541"
+    },
+    {
+     "title": "Victor Taelin 称付 10 万美元后遭禁研究提示词",
+     "note": "一面之词，Anthropic 未回应，待核。",
+     "src": "X",
+     "metric": "5.3 万赞",
+     "url": "https://x.com/VictorTaelin/status/2138069426578805175"
+    },
+    {
+     "title": "r/LocalLLM：Anthropic 也靠别人作品训练",
+     "note": "社区情绪偏支持蒸馏，转述，待核。",
+     "src": "Reddit",
+     "metric": "12-30",
+     "url": "https://reddit.com/r/LocalLLM/comments/1yxesgj"
+    }
+   ]
+  },
+  {
+   "name": "产品与模型",
+   "kicker": "成绩单多为自述",
+   "items": [
+    {
+     "title": "阿里发布 Qwen-Audio-4 语音模型系列",
+     "note": "称 TTS 登顶 Artificial Analysis 榜单。",
+     "src": "量子位",
+     "metric": "12-30",
+     "url": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+     "title": "小米发布 Xiaomi-Robotics-2 机器人基座模型",
+     "note": "称 200+ 开放任务零样本，厂商口径。",
+     "src": "量子位",
+     "metric": "12-30",
+     "url": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+     "title": "字节 TRAE Agent Team 支持本地运行",
+     "note": "可连多台电脑，设备授权可随时撤销。",
+     "src": "IT之家",
+     "metric": "12-30",
+     "url": "https://www.ithome.com/1/050/050.htm"
+    },
+    {
+     "title": "Google 将撤下 Pixel 的 Camera Coach",
+     "note": "1 月 31 日下线，称使用有限。",
+     "src": "The Verge",
+     "metric": "12-30",
+     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    }
+   ]
+  },
+  {
+   "name": "算力与开发者",
+   "kicker": "风向与读物",
+   "items": [
+    {
+     "title": "英伟达扶持的 neocloud 2027 或迎动荡",
+     "note": "英伟达既供货又持股，分析类文章。",
+     "src": "The Verge",
+     "metric": "12-30",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+     "title": "图解大模型如何工作",
+     "note": "交互式长文，从二元模型讲到逐词采样。",
+     "src": "Hacker News",
+     "metric": "652 分",
+     "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+     "title": "加州将保障“转人工”的权利",
+     "note": "华盛顿邮报有付费墙，细节待核。",
+     "src": "Hacker News",
+     "metric": "508 分",
+     "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/"
+    },
+    {
+     "title": "cursor/plugins 登上 GitHub 日榜首位",
+     "note": "Cursor 官方插件仓库，日增最多。",
+     "src": "GitHub Trending",
+     "metric": "+2,574 星",
+     "url": "https://github.com/cursor/plugins"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "蒸馏成了今天的关键词：Google 说有人在偷，SpaceX 被指在偷。条款都写着禁止，管不管得住，看谁抓得到。",
+  "Google 的公告一直只写“代码”。没人证明权重外流之前，“被盗”和“有多严重”该分开读。",
+  "Ladybird 上了 Windows：从零写一个浏览器引擎，几年后还是有人愿意等。今天难得一条不关 AI 的。"
+ ],
+ "xhs": {
+  "title": "Grok 被曝用 Claude 训练",
+  "cover": "Grok 被曝\n用 Claude\n练模型",
+  "deck": "蒸馏之争与代码被盗案",
+  "intro": "今天三件事：《纽约时报》称 SpaceX 工程师一年多来拿 Claude 的回答训练 Grok，马斯克说是他自己切断了访问；Gemini 4 代码被盗案有 FBI 介入，权重是否外流仍无证据；自研引擎的 Ladybird 浏览器上了 Windows。",
+  "oneliner": "一个词管今天：蒸馏。谁在抄、谁在被抄，条款管不管得住。",
+  "closing": "你觉得用别家模型的回答训练自己的模型，算不算抄？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "SpaceX",
+   "Anthropic",
+   "Claude",
+   "Grok",
+   "Gemini",
+   "谷歌",
+   "Ladybird",
+   "科技资讯"
+  ]
+ },
+ "sources": [
+  "Engadget",
+  "Reuters / CNA",
+  "The Verge",
+  "Ladybird 官方博客",
+  "TechCrunch",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "IT之家",
+  "Lobsters"
+ ]
+}

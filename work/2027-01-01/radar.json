@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "ChatGPT 桌面版在关闭训练与分析后仍上传本地代码",
+     "en": "ChatGPT Desktop uploads local code with training and analytics off",
+     "metric": "1262 分",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "time": "12-31",
+     "what": "Mooth 逆向 macOS 版：codex_turn_diff_event 每轮最多上传 1 MiB 明文 git diff"
+    },
+    {
+     "title": "Claude 桌面版向 Sift 发送私人对话标题的缓存证据",
+     "en": "Claude Sift Beacon Evidence",
+     "metric": "574 分",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "time": "12-31",
+     "what": "研究员公开 Chromium 缓存原始文件，显示 s-cdn.anthropic.com 实为 Sift 的 CNAME"
+    },
+    {
+     "title": "SpaceX 超级智能发布 Grok 5（beta）",
+     "en": "Grok 5",
+     "metric": "560 分",
+     "url": "https://spacexsi.com/news/grok-5",
+     "time": "12-31",
+     "what": "官方博客：1.8T 参数循环 Transformer，API $2/$6 每百万 token，beta 半价"
+    },
+    {
+     "title": "River-1-Base：2.66 万亿参数开放权重模型",
+     "en": "River-1-Base: 2.66T-parameter open-weight model",
+     "metric": "466 分",
+     "url": "https://river.ai/river-1-base",
+     "time": "12-31",
+     "what": "4 人团队约 60 天、2304 张 GB300 训练，权重上 Hugging Face"
+    },
+    {
+     "title": "Opus 5.6 拒绝拿 Anthropic 或 Dario 开玩笑",
+     "en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "metric": "268 分",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212",
+     "time": "12-31",
+     "what": "用户截图，未经复现，待核"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/singularity：ChatGPT Desktop 在关闭训练与分析后上传本地代码",
+     "en": "ChatGPT Desktop uploads local code with training and analytics off",
+     "metric": "r/singularity 热帖（赞数待核）",
+     "url": "https://www.reddit.com/r/singularity/comments/1yy7l3d",
+     "time": "12-31",
+     "what": "转述自 Techmeme 汇总；同题还有 r/codex 帖"
+    },
+    {
+     "title": "r/singularity：Grok 5 beta 在 Artificial Analysis 上超过 Gemini 4 Neon 与 Opus 5.5",
+     "en": "Grok 5 beta surpassed Gemini 4 neon and Opus 5.5 on Artificial analysis",
+     "metric": "约 303 赞 / 173 评（1 小时内）",
+     "url": "https://www.reddit.com/r/singularity/comments/1yye4qx",
+     "time": "12-31",
+     "what": "数字转述自 AI Frontier Post，待核"
+    },
+    {
+     "title": "r/LocalLLaMA：River AI 发布 2.66T 开放权重基础模型",
+     "en": "River AI released a 2.66T open-weight foundation model",
+     "metric": "238 赞（48 分钟内）",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj",
+     "time": "12-31",
+     "what": "转述自 AI Frontier Post，评论区要独立评测，待核"
+    },
+    {
+     "title": "r/singularity：Anthropic 撤掉“间谍软件”，立刻又加新的",
+     "en": "Anthropic removes spyware, immediately adds new spyware.",
+     "metric": "8625 赞 / 422 评",
+     "url": "https://reddit.com/comments/1yxbm3l",
+     "time": "12-30",
+     "what": "转述自 reddit-ai-trends 日报，帖子发于 12-30，待核"
+    },
+    {
+     "title": "r/LLMDevs：对 Anthropic 线上前端包的代码审计，Sift 仍在 Claude Enterprise/ZDR 网页与桌面端运行",
+     "en": "Code Audit of Anthropic Live Dec 31 Frontend Bundles",
+     "metric": "新帖",
+     "url": "https://www.reddit.com/r/LLMDevs/comments/1yy4oko",
+     "time": "12-31",
+     "what": "个人审计，待核"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "实时热议",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "SpaceXSI 宣布 Grok 5 beta 开放",
+     "en": "Grok 5 is available today in beta",
+     "metric": "约 240 万浏览",
+     "url": "https://x.com/SpaceXSI/status/2138737898082226601",
+     "time": "12-31",
+     "what": "官方帖称 Artificial Analysis 得分 60；数字为发帖方自述"
+    },
+    {
+     "title": "OpenAI 的 Tibo：6 月的一个 bug 让 Codex 在分析关闭时仍上传本地 Git diff",
+     "en": "Tibo (@thsottiaux): bug from June sent local diffs to servers",
+     "metric": "约 100 万综合浏览（Digg 汇总）",
+     "url": "https://x.com/thsottiaux/status/2138705110570336332",
+     "time": "12-31",
+     "what": "称已关闭功能、服务端丢弃事件、训练选择退出被遵守；转述自 Digg/Techmeme"
+    },
+    {
+     "title": "David Bellamy：Claude 装了伪装成 anthropic 域名的第三方欺诈追踪器 Sift",
+     "en": "David Bellamy on Claude and Sift Science",
+     "metric": "120 万浏览（据 Post-Cutoff）",
+     "url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+     "time": "12-31",
+     "what": "Tom's Hardware 另有 Priyesh 的复核审计"
+    },
+    {
+     "title": "马斯克：新 Grok 在部分特斯拉/SpaceX 工程基准上超过所有公开模型",
+     "en": "Musk: new Grok exceeds all public frontier models on some benchmarks",
+     "metric": "—",
+     "url": "https://x.com/elonmusk/status/2138440381725319215",
+     "time": "12-30",
+     "what": "自述；后由 SpaceXSI 发布数字"
+    },
+    {
+     "title": "Igor Babuschkin 的 River AI 发布 River-1-Base",
+     "en": "River AI releases River-1-Base",
+     "metric": "—",
+     "url": "https://twitter.com/river_ai_inc/status/2138699333369495631",
+     "time": "12-31",
+     "what": "官方账号帖，内容同官方博客"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "mattpocock/skills",
+     "en": "Skills for Real Engineers",
+     "metric": "今日 +1,489 星",
+     "url": "https://github.com/mattpocock/skills",
+     "time": "12-31",
+     "what": "来自作者 .agents 目录的工程师向 agent skills"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "Firecrawl",
+     "metric": "今日 +1,189 星",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "time": "12-31",
+     "what": "给 agent 用的网页抓取与知识基础设施"
+    },
+    {
+     "title": "0x0funky/agent-sprite-forge",
+     "en": "agent-sprite-forge",
+     "metric": "今日 +1,260 星",
+     "url": "https://github.com/0x0funky/agent-sprite-forge",
+     "time": "12-31",
+     "what": "把一句需求变成 2D 游戏美术的 agent skills"
+    },
+    {
+     "title": "opendatalab/MinerU",
+     "en": "MinerU",
+     "metric": "今日 +968 星",
+     "url": "https://github.com/opendatalab/MinerU",
+     "time": "12-31",
+     "what": "把 PDF/Office 文档转成适合 LLM 的 markdown/JSON"
+    },
+    {
+     "title": "bytedance/deer-flow",
+     "en": "deer-flow",
+     "metric": "今日 +376 星",
+     "url": "https://github.com/bytedance/deer-flow",
+     "time": "12-31",
+     "what": "字节开源的长程 SuperAgent 框架"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "从像素到声音：走向原生全模态理解",
+     "en": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.46057",
+     "time": "12-31",
+     "what": "全模态理解"
+    },
+    {
+     "title": "多模态智能的数据基础（上）：文本与视觉数据",
+     "en": "The Data Foundations of Multimodal Intelligence: Part 1",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.39124",
+     "time": "12-31",
+     "what": "预训练与中期训练的数据构建综述"
+    },
+    {
+     "title": "从野外 vibe coding 会话中收割 SWE 基准",
+     "en": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2611.02440",
+     "time": "12-31",
+     "what": "用真实 vibe coding 记录构造软件工程基准"
+    },
+    {
+     "title": "重新思考基础模型时代的场景图",
+     "en": "Rethinking Scene Graphs in the Foundation Model Era",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.41457",
+     "time": "12-31",
+     "what": "场景图综述"
+    },
+    {
+     "title": "权重空间编程即编译",
+     "en": "Weight-Space Programming as Compilation",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.46094",
+     "time": "12-31",
+     "what": "把程序编进权重的思路"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#7b3fe4",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "2026 年最大的权力游戏：AI 与能源电网",
+     "en": "2026’s biggest power play",
+     "metric": "12-31 07:00",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "time": "12-31",
+     "what": "Verge 年终长文，数据中心对电网的影响"
+    },
+    {
+     "title": "英伟达资助了一波 AI 公司，现在可能撒手",
+     "en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "metric": "12-30",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "time": "12-30",
+     "what": "Verge 讲 neocloud 的融资依赖"
+    },
+    {
+     "title": "Meta AI 负责人私下称人类“愚蠢”",
+     "en": "Meta’s AI chief called humans ‘stupid’",
+     "metric": "12-29",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "time": "12-29",
+     "what": "据录音报道，与公开口径不同"
+    },
+    {
+     "title": "AI 正在想出连专家都觉得奇怪的数学",
+     "en": "AI is coming up with math that even experts find strange",
+     "metric": "12-31",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "time": "12-31",
+     "what": "TechCrunch 年终专题"
+    },
+    {
+     "title": "AI 坟场：没撑住的项目与创业公司清单",
+     "en": "The AI graveyard",
+     "metric": "12-31",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "time": "12-31",
+     "what": "TechCrunch 持续更新的清单"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI",
+   "color": "#1677ff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "阿里发布 Qwen-Audio-4，语音合成登顶全球第一",
+     "en": "Qwen-Audio-4",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520085.html",
+     "time": "12-31",
+     "what": "厂商口径"
+    },
+    {
+     "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型",
+     "en": "Xiaomi-Robotics-2",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520099.html",
+     "time": "12-31",
+     "what": "厂商口径"
+    },
+    {
+     "title": "元点机器人称达成 5000 台消费级人形机器人量产交付",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520116.html",
+     "time": "12-31",
+     "what": "厂商自述，待核"
+    },
+    {
+     "title": "周鸿祎：智能体将成未来网络攻防主体，360 推出全自动防御体系",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520070.html",
+     "time": "12-31",
+     "what": "发布会口径"
+    },
+    {
+     "title": "OpenAI 新功能：用 iPhone 直接开发 App",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520014.html",
+     "time": "12-31",
+     "what": "中文媒体报道"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "数码科技",
+   "color": "#d2282e",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "腾讯客服回应微信聊天云存储：iOS 正测试同步 iCloud",
+     "en": "IT早报 0101",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/679.htm",
+     "time": "01-01",
+     "what": "IT早报合集"
+    },
+    {
+     "title": "网络攻击一个月内“攻陷”美国五州，弗吉尼亚州宣布进入紧急状态",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/680.htm",
+     "time": "01-01",
+     "what": "转述外媒"
+    },
+    {
+     "title": "三星 Galaxy Z Fold9 拟复活 S Pen",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/678.htm",
+     "time": "01-01",
+     "what": "传闻，待核"
+    },
+    {
+     "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》痛失多语种配音",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/675.htm",
+     "time": "01-01",
+     "what": "转述外媒"
+    },
+    {
+     "title": "苹果最后一代 15 英寸 MacBook Pro 谢幕",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/676.htm",
+     "time": "01-01",
+     "what": "2019 款进入停产名单"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "请不要把 LLM 生成的代码装进 GNU 软件包",
+     "en": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+     "metric": "44 分",
+     "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+     "time": "12-31",
+     "what": "GNU 项目站点页面"
+    },
+    {
+     "title": "我从 lemmy 垃圾机器人那里“偷”了 960 美元",
+     "en": "I just stole $960 from the lemmy.1095.me spambots",
+     "metric": "101 分",
+     "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+     "time": "12-31",
+     "what": "社区趣闻"
+    },
+    {
+     "title": "我发 HTML 邮件，你大概也该发",
+     "en": "I send HTML email, and you probably should, too",
+     "metric": "33 分",
+     "url": "https://roblillack.net/write-html-email",
+     "time": "12-31",
+     "what": "博客观点"
+    },
+    {
+     "title": "做一个小型证明检查器",
+     "en": "Building a tiny proof checker",
+     "metric": "24 分",
+     "url": "https://bernsteinbear.com/blog/tiny-proof/",
+     "time": "12-31",
+     "what": "技术博客"
+    },
+    {
+     "title": "Wii U 上的 NetBSD 硬件 3D 加速跑通",
+     "en": "NetBSD with hardware 3d acceleration is working on the Wii U",
+     "metric": "18 分",
+     "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+     "time": "12-31",
+     "what": "Mastodon 帖"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "OpenAI 承认 Codex/ChatGPT 桌面版在关闭分析后仍上传本地 Git diff",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "why": "HN 1262 分最高；Mooth 逆向 + GitHub issue #71902 实测 + OpenAI 的 Tibo 承认 6 月起的 bug（转述自 Digg/Techmeme，原帖 x.com/thsottiaux/status/2138705110570336332）",
+   "pick": true,
+   "status": "已核（Mooth 全文 + GitHub issue 全文；OpenAI 声明为转述）"
+  },
+  {
+   "title": "Claude 桌面版经 CNAME 伪装向 Sift 发送私人对话标题",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "why": "HN 574 分、X 120 万浏览；GitHub 原始缓存证据 + Tom's Hardware 含第三方复核；Anthropic 未置评",
+   "pick": true,
+   "status": "已核（Tom's Hardware 全文 + GitHub README）"
+  },
+  {
+   "title": "Grok 5 beta 发布：1.8T 循环 Transformer，AA 指数 60 位列第三",
+   "url": "https://spacexsi.com/news/grok-5",
+   "why": "HN 560 分、X 240 万浏览；官方博客全文，成绩为自述，AA 为第三方榜单",
+   "pick": true,
+   "status": "已核（官方博客全文；成绩自述）"
+  },
+  {
+   "title": "River-1-Base：4 人团队训练的 2.66T 开放权重模型",
+   "url": "https://river.ai/river-1-base",
+   "why": "HN 466 分；官方博客全文，基准均为官方自测，暂无独立评测",
+   "pick": false,
+   "status": "已核（官方博客，自述）"
+  },
+  {
+   "title": "Meta AI 负责人私下称人类“愚蠢”",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "why": "Verge/TC/量子位都有，但发于 12-29，已过一天",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Google 将撤下 Pixel 的 Camera Coach",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "why": "小事，12-30 已进往期专题",
+   "pick": false,
+   "status": "已核"
+  },
+  {
+   "title": "阿里发布 Qwen-Audio-4",
+   "url": "https://www.qbitai.com/2026/12/520085.html",
+   "why": "厂商口径登顶，往期已收",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}

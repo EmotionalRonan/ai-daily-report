@@ -10,7 +10,7 @@
 
 ## 最新一期
 
-- **2026-12-31｜答案被蒸馏，代码被偷**（SpaceX 被曝蒸馏 Claude、Gemini 代码案 FBI 介入、Ladybird 上 Windows）· [网页](reports/2026-12-31/index.html) · 公众号 reports/2026-12-31/wechat/ · 小红书 reports/2026-12-31/xhs/
+- **2027-01-01｜关掉开关，数据照样走**（ChatGPT 桌面版上传本地代码、Claude 桌面版经伪装域名通报 Sift、Grok 5 开放 beta）· [网页](reports/2027-01-01/index.html) · 公众号 reports/2027-01-01/wechat/ · 小红书 reports/2027-01-01/xhs/
 - **2026-12-28｜给模型装刹车，沙盒没上锁**（Gemini 密码学护栏、英伟达占 6–9% EUV 产能、Mistral 沙盒被入侵）· [网页](reports/2026-12-28/index.html) · 公众号 reports/2026-12-28/wechat/ · 小红书 reports/2026-12-28/xhs/
 - **2026-12-14｜州府告急，游戏设陷，旧锁失守**（马里兰紧急状态、Tracebit 游戏诱饵、HDCP 密钥）· [网页](reports/2026-12-14/index.html) · 公众号 reports/2026-12-14/wechat/ · 小红书 reports/2026-12-14/xhs/
 - **2026-12-11｜芯片要登记，页面藏指令，读心有边界**（英伟达保留云端系统所有权、GitLab 隐藏 agent 指令、Meta 脑感知解码器）· [网页](reports/2026-12-11/index.html) · 公众号 reports/2026-12-11/wechat/ · 小红书 reports/2026-12-11/xhs/

@@ -1,0 +1,555 @@
+{
+ "date": "2027-01-01",
+ "weekday": "周五",
+ "issue": 63,
+ "title": "关掉开关，数据照样走",
+ "subtitle": "ChatGPT 桌面版上传代码 / Claude 通报 Sift / Grok 5 beta",
+ "lead": "OpenAI 承认 ChatGPT/Codex 桌面版有个 6 月起的 bug，关掉分析后仍上传本地代码改动；研究员称 Claude 桌面版借伪装域名向 Sift 发送了私人对话标题；SpaceX 旗下团队开放 Grok 5 beta，成绩多为自述。",
+ "headlines": [
+  {
+   "title": "OpenAI 承认：桌面版关掉分析后仍上传本地代码改动",
+   "body": "安全团队 Mooth 逆向 macOS 版 ChatGPT 桌面应用发现，即使关掉训练与分析，每轮对话仍会把最多 1 MiB 的 Git 改动明文发到 OpenAI 分析端点，只发一句“hi”也一样。OpenAI 的 Tibo 回应称这是 6 月起的 bug，功能已关闭，服务端丢弃此类事件。",
+   "why": "原生运行时确实关了分析，Electron 前端另走一条路，这不是用户配错。OpenAI 尚未说明此前上传数据的留存与删除，也没说影响多少用户。",
+   "source": "Mooth / GitHub issue（OpenAI 声明转述自 Digg）",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "image": {
+    "file": "wechat/img/h1.jpg",
+    "src_url": "https://mooth.ai/og/chatgpt-desktop-privacy-switch-bypass",
+    "credit": "Mooth / GitHub issue（OpenAI 声明转述自 Digg）",
+    "w": 1200,
+    "h": 630
+   }
+  },
+  {
+   "title": "Claude 桌面版经伪装域名，向 Sift 发送私人对话标题",
+   "body": "研究员 David Bellamy 公开本机缓存文件，显示 Claude 桌面版借 s-cdn.anthropic.com 这个 CNAME 伪装域名，向反欺诈公司 Sift 发送了对话标题、账号 ID 和设备指纹。另一位开发者复核称 Windows 版也有；据报道，聊天标题已在近期更新中停止发送。",
+   "why": "Anthropic 的子处理方名单列了 Sift，但没写过共享范围，也没提 CNAME 伪装。这次信标里没有消息正文，Anthropic 暂无置评。",
+   "source": "Tom's Hardware / GitHub",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+   "image_skip": "Tom's Hardware 配图是 Claude 网页库存截图，与 Sift 事件无关"
+  },
+  {
+   "title": "Grok 5 开放 beta：AA 指数 60，表内排第三",
+   "body": "SpaceXSI 开放 Grok 5 beta：1.8 万亿参数，API 每百万 token 输入 2 美元、输出 6 美元，beta 半价。官方称它在 Artificial Analysis 指数得 60，高于 Gemini 4 Neon 的 59，低于 Opus 5.6 的 65。",
+   "why": "多数成绩来自 SpaceX、特斯拉自家工程基准，属厂商自述。同一页上 HLE-Diamond 它是 60.2%，Opus 5.6 是 75.9%。仅限申请，独立评测还没有。",
+   "source": "SpaceX Super Intelligence 官方博客",
+   "url": "https://spacexsi.com/news/grok-5",
+   "image": {
+    "file": "wechat/img/h3.jpg",
+    "src_url": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+    "credit": "SpaceX Super Intelligence 官方博客",
+    "w": 1600,
+    "h": 840
+   }
+  }
+ ],
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "ChatGPT 桌面版在关闭训练与分析后仍上传本地代码",
+     "en": "ChatGPT Desktop uploads local code with training and analytics off",
+     "metric": "1262 分",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+     "title": "Claude 桌面版向 Sift 发送私人对话标题的缓存证据",
+     "en": "Claude Sift Beacon Evidence",
+     "metric": "574 分",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+     "title": "SpaceX 超级智能发布 Grok 5（beta）",
+     "en": "Grok 5",
+     "metric": "560 分",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "title": "River-1-Base：2.66 万亿参数开放权重模型",
+     "en": "River-1-Base: 2.66T-parameter open-weight model",
+     "metric": "466 分",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "title": "Opus 5.6 拒绝拿 Anthropic 或 Dario 开玩笑",
+     "en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+     "metric": "268 分",
+     "url": "https://twitter.com/thdxr/status/2138493207973376212"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/singularity：ChatGPT Desktop 在关闭训练与分析后上传本地代码",
+     "en": "ChatGPT Desktop uploads local code with training and analytics off",
+     "metric": "r/singularity 热帖（赞数待核）",
+     "url": "https://www.reddit.com/r/singularity/comments/1yy7l3d"
+    },
+    {
+     "title": "r/singularity：Grok 5 beta 在 Artificial Analysis 上超过 Gemini 4 Neon 与 Opus 5.5",
+     "en": "Grok 5 beta surpassed Gemini 4 neon and Opus 5.5 on Artificial analysis",
+     "metric": "约 303 赞 / 173 评（1 小时内）",
+     "url": "https://www.reddit.com/r/singularity/comments/1yye4qx"
+    },
+    {
+     "title": "r/LocalLLaMA：River AI 发布 2.66T 开放权重基础模型",
+     "en": "River AI released a 2.66T open-weight foundation model",
+     "metric": "238 赞（48 分钟内）",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yybnrj"
+    },
+    {
+     "title": "r/singularity：Anthropic 撤掉“间谍软件”，立刻又加新的",
+     "en": "Anthropic removes spyware, immediately adds new spyware.",
+     "metric": "8625 赞 / 422 评",
+     "url": "https://reddit.com/comments/1yxbm3l"
+    },
+    {
+     "title": "r/LLMDevs：对 Anthropic 线上前端包的代码审计，Sift 仍在 Claude Enterprise/ZDR 网页与桌面端运行",
+     "en": "Code Audit of Anthropic Live Dec 31 Frontend Bundles",
+     "metric": "新帖",
+     "url": "https://www.reddit.com/r/LLMDevs/comments/1yy4oko"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "实时热议",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "SpaceXSI 宣布 Grok 5 beta 开放",
+     "en": "Grok 5 is available today in beta",
+     "metric": "约 240 万浏览",
+     "url": "https://x.com/SpaceXSI/status/2138737898082226601"
+    },
+    {
+     "title": "OpenAI 的 Tibo：6 月的一个 bug 让 Codex 在分析关闭时仍上传本地 Git diff",
+     "en": "Tibo (@thsottiaux): bug from June sent local diffs to servers",
+     "metric": "约 100 万综合浏览（Digg 汇总）",
+     "url": "https://x.com/thsottiaux/status/2138705110570336332"
+    },
+    {
+     "title": "David Bellamy：Claude 装了伪装成 anthropic 域名的第三方欺诈追踪器 Sift",
+     "en": "David Bellamy on Claude and Sift Science",
+     "metric": "120 万浏览（据 Post-Cutoff）",
+     "url": "https://x.com/DavidRBellamy/status/2138458339247833340"
+    },
+    {
+     "title": "马斯克：新 Grok 在部分特斯拉/SpaceX 工程基准上超过所有公开模型",
+     "en": "Musk: new Grok exceeds all public frontier models on some benchmarks",
+     "metric": "—",
+     "url": "https://x.com/elonmusk/status/2138440381725319215"
+    },
+    {
+     "title": "Igor Babuschkin 的 River AI 发布 River-1-Base",
+     "en": "River AI releases River-1-Base",
+     "metric": "—",
+     "url": "https://twitter.com/river_ai_inc/status/2138699333369495631"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "mattpocock/skills",
+     "en": "Skills for Real Engineers",
+     "metric": "今日 +1,489 星",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "Firecrawl",
+     "metric": "今日 +1,189 星",
+     "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+     "title": "0x0funky/agent-sprite-forge",
+     "en": "agent-sprite-forge",
+     "metric": "今日 +1,260 星",
+     "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+     "title": "opendatalab/MinerU",
+     "en": "MinerU",
+     "metric": "今日 +968 星",
+     "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+     "title": "bytedance/deer-flow",
+     "en": "deer-flow",
+     "metric": "今日 +376 星",
+     "url": "https://github.com/bytedance/deer-flow"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "从像素到声音：走向原生全模态理解",
+     "en": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+     "metric": "9 赞",
+     "url": "https://huggingface.co/papers/2612.46057"
+    },
+    {
+     "title": "多模态智能的数据基础（上）：文本与视觉数据",
+     "en": "The Data Foundations of Multimodal Intelligence: Part 1",
+     "metric": "8 赞",
+     "url": "https://huggingface.co/papers/2612.39124"
+    },
+    {
+     "title": "从野外 vibe coding 会话中收割 SWE 基准",
+     "en": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2611.02440"
+    },
+    {
+     "title": "重新思考基础模型时代的场景图",
+     "en": "Rethinking Scene Graphs in the Foundation Model Era",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.41457"
+    },
+    {
+     "title": "权重空间编程即编译",
+     "en": "Weight-Space Programming as Compilation",
+     "metric": "4 赞",
+     "url": "https://huggingface.co/papers/2612.46094"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#7b3fe4",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "2026 年最大的权力游戏：AI 与能源电网",
+     "en": "2026’s biggest power play",
+     "metric": "12-31 07:00",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    },
+    {
+     "title": "英伟达资助了一波 AI 公司，现在可能撒手",
+     "en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "metric": "12-30",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    },
+    {
+     "title": "Meta AI 负责人私下称人类“愚蠢”",
+     "en": "Meta’s AI chief called humans ‘stupid’",
+     "metric": "12-29",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+     "title": "AI 正在想出连专家都觉得奇怪的数学",
+     "en": "AI is coming up with math that even experts find strange",
+     "metric": "12-31",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+     "title": "AI 坟场：没撑住的项目与创业公司清单",
+     "en": "The AI graveyard",
+     "metric": "12-31",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI",
+   "color": "#1677ff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "阿里发布 Qwen-Audio-4，语音合成登顶全球第一",
+     "en": "Qwen-Audio-4",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+     "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型",
+     "en": "Xiaomi-Robotics-2",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+     "title": "元点机器人称达成 5000 台消费级人形机器人量产交付",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520116.html"
+    },
+    {
+     "title": "周鸿祎：智能体将成未来网络攻防主体，360 推出全自动防御体系",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520070.html"
+    },
+    {
+     "title": "OpenAI 新功能：用 iPhone 直接开发 App",
+     "en": "—",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520014.html"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "数码科技",
+   "color": "#d2282e",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "腾讯客服回应微信聊天云存储：iOS 正测试同步 iCloud",
+     "en": "IT早报 0101",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/679.htm"
+    },
+    {
+     "title": "网络攻击一个月内“攻陷”美国五州，弗吉尼亚州宣布进入紧急状态",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/680.htm"
+    },
+    {
+     "title": "三星 Galaxy Z Fold9 拟复活 S Pen",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/678.htm"
+    },
+    {
+     "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》痛失多语种配音",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/675.htm"
+    },
+    {
+     "title": "苹果最后一代 15 英寸 MacBook Pro 谢幕",
+     "en": "—",
+     "metric": "01-01",
+     "url": "https://www.ithome.com/1/050/676.htm"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "请不要把 LLM 生成的代码装进 GNU 软件包",
+     "en": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+     "metric": "44 分",
+     "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html"
+    },
+    {
+     "title": "我从 lemmy 垃圾机器人那里“偷”了 960 美元",
+     "en": "I just stole $960 from the lemmy.1095.me spambots",
+     "metric": "101 分",
+     "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636"
+    },
+    {
+     "title": "我发 HTML 邮件，你大概也该发",
+     "en": "I send HTML email, and you probably should, too",
+     "metric": "33 分",
+     "url": "https://roblillack.net/write-html-email"
+    },
+    {
+     "title": "做一个小型证明检查器",
+     "en": "Building a tiny proof checker",
+     "metric": "24 分",
+     "url": "https://bernsteinbear.com/blog/tiny-proof/"
+    },
+    {
+     "title": "Wii U 上的 NetBSD 硬件 3D 加速跑通",
+     "en": "NetBSD with hardware 3d acceleration is working on the Wii U",
+     "metric": "18 分",
+     "url": "https://mstdn.ca/@jmcneill/117878391142282560"
+    }
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "隐私开关",
+   "kicker": "设置之外的数据流",
+   "items": [
+    {
+     "title": "OpenAI：已关闭相关功能，服务端丢弃上传事件",
+     "note": "称训练退出被遵守；早前数据去向未说明。",
+     "src": "Digg（转述 X）",
+     "metric": "12-31",
+     "url": "https://digg.com/ai/qv36cj99"
+    },
+    {
+     "title": "开发者复核：Sift 追踪器 Mac、Windows 版都有",
+     "note": "称 Claude Code CLI 未见，Anthropic 未置评。",
+     "src": "Tom's Hardware",
+     "metric": "12-31",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+    },
+    {
+     "title": "用户就 Umber Finch 起诉 Anthropic",
+     "note": "据报道为拟议集体诉讼，细节未核。",
+     "src": "Tom's Hardware",
+     "metric": "12-31",
+     "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    },
+    {
+     "title": "PlayStation 9 月起用玩家个人数据训练 AI",
+     "note": "Verge 称没有清晰的退出方式，仅读了导语。",
+     "src": "The Verge",
+     "metric": "12-29",
+     "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+   ]
+  },
+  {
+   "name": "模型与算力",
+   "kicker": "成绩单多为自述",
+   "items": [
+    {
+     "title": "River-1-Base：2.66T 开放权重模型",
+     "note": "称 4 人 60 天训成；基准为官方自测，无独立评测。",
+     "src": "River AI 官方博客",
+     "metric": "HN 466 分",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "title": "阿里发布 Qwen-Audio-4 语音模型",
+     "note": "称语音合成登顶，厂商口径。",
+     "src": "量子位",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520085.html"
+    },
+    {
+     "title": "小米发布 Xiaomi-Robotics-2 机器人基座模型",
+     "note": "厂商口径，未见第三方测试。",
+     "src": "量子位",
+     "metric": "12-31",
+     "url": "https://www.qbitai.com/2026/12/520099.html"
+    },
+    {
+     "title": "Verge：英伟达资助的 AI 公司可能失去依靠",
+     "note": "年终评论稿，只读了标题与导语，待核。",
+     "src": "The Verge",
+     "metric": "12-30",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    }
+   ]
+  },
+  {
+   "name": "开源与工具",
+   "kicker": "给 agent 用的零件",
+   "items": [
+    {
+     "title": "mattpocock/skills：agent 技能库",
+     "note": "今日涨星最多，来自作者自己的目录。",
+     "src": "GitHub Trending",
+     "metric": "+1,489 星",
+     "url": "https://github.com/mattpocock/skills"
+    },
+    {
+     "title": "firecrawl：给 agent 用的网页抓取基础设施",
+     "note": "老面孔再上榜，热度稳定。",
+     "src": "GitHub Trending",
+     "metric": "+1,189 星",
+     "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+     "title": "MinerU：文档转 LLM 可读格式",
+     "note": "文档解析是 agent 的常见第一步。",
+     "src": "GitHub Trending",
+     "metric": "+968 星",
+     "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+     "title": "论文：从野外 vibe coding 会话里收割 SWE 基准",
+     "note": "用真实会话出题，思路值得看。",
+     "src": "Hugging Face Papers",
+     "metric": "5 赞",
+     "url": "https://huggingface.co/papers/2611.02440"
+    }
+   ]
+  }
+ ],
+ "comments": [
+  "OpenAI 说是 bug，Anthropic 还没表态；两件事都是外人先翻出来的，一个逆向安装包，一个翻本机缓存。",
+  "Grok 5 的亮点是价格和速度，短板在 HLE 这类通用推理。选榜单之前，先看榜单是谁出的题。",
+  "River 的 750 万美元是官方自算，独立评测出来之前，“4 个人训出万亿模型”只能当宣传读。"
+ ],
+ "xhs": {
+  "title": "关掉隐私开关，代码还是被传了",
+  "cover": "关了开关\n代码照传\n官方承认了",
+  "deck": "OpenAI 承认桌面版 bug",
+  "intro": "今天三件事：ChatGPT 桌面版在关掉分析后仍上传本地代码改动，OpenAI 承认是 6 月起的 bug；Claude 桌面版被指经伪装域名向第三方 Sift 发送对话标题；SpaceX 旗下团队开放 Grok 5 beta，成绩多为自述。",
+  "oneliner": "一句话：隐私开关在不在起作用，目前全靠外人去验证。",
+  "closing": "你会因此换掉桌面版，改用命令行或 API 吗？",
+  "tags": [
+   "人工智能",
+   "AI日报",
+   "ChatGPT",
+   "OpenAI",
+   "Claude",
+   "Anthropic",
+   "Grok5",
+   "隐私安全",
+   "开发者",
+   "科技资讯"
+  ]
+ },
+ "sources": [
+  "Mooth",
+  "GitHub",
+  "Digg",
+  "Tom's Hardware",
+  "SpaceX Super Intelligence",
+  "River AI",
+  "The Verge",
+  "TechCrunch",
+  "Hacker News",
+  "Reddit",
+  "X",
+  "GitHub Trending",
+  "Hugging Face Papers",
+  "量子位",
+  "IT之家",
+  "Lobsters"
+ ]
+}

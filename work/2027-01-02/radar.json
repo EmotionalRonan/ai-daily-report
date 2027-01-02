@@ -1,0 +1,505 @@
+{
+ "sections": [
+  {
+   "key": "hn",
+   "name": "Hacker News",
+   "tag": "开发者风向",
+   "color": "#ff6600",
+   "url": "https://news.ycombinator.com/",
+   "short": "HN",
+   "items": [
+    {
+     "title": "localhost 的任意子域名自动解析到本机",
+     "en": "localhost has automatic subdomains",
+     "metric": "840 分",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+     "time": "01-01",
+     "what": "讲 *.localhost 默认指向回环地址，开发者常用技巧"
+    },
+    {
+     "title": "微软发布 TRELLIS.3：面向智能体的统一 3D 生成模型",
+     "en": "TRELLIS.3",
+     "metric": "629 分",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "time": "01-01",
+     "what": "3.88B 参数、无 VAE，可按区域生成、编辑、补全几何体"
+    },
+    {
+     "title": "瓶颈会不会是软件需求，而不是供给？",
+     "en": "What if the bottleneck is software demand, not supply?",
+     "metric": "431 分",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "time": "01-01",
+     "what": "评论 AI 写代码提速后，需求是否才是限制"
+    },
+    {
+     "title": "Ask HN：AI 取代开发者后你转行做什么",
+     "en": "Ask HN: What career will you switch to when AI replaces developers?",
+     "metric": "371 分",
+     "url": "https://news.ycombinator.com/front",
+     "time": "01-01",
+     "what": "开发者社区的职业焦虑讨论"
+    },
+    {
+     "title": "较新的 Claude 更愿意实现用户追踪",
+     "en": "Newer Claude seems more willing to implement user tracking",
+     "metric": "242 分",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "time": "01-01",
+     "what": "LessWrong 帖子，样本与方法待核"
+    }
+   ]
+  },
+  {
+   "key": "reddit",
+   "name": "Reddit",
+   "tag": "社区情绪",
+   "color": "#ff4500",
+   "url": "https://www.reddit.com/r/singularity/",
+   "short": "Reddit",
+   "items": [
+    {
+     "title": "r/singularity：比亚迪自动驾驶实拍",
+     "en": "BYD self-drive video",
+     "metric": "7045 赞（转述）",
+     "url": "https://reddit.com/comments/1yydbss",
+     "time": "12-31",
+     "what": "GitHub reddit-ai-trends 日报转述，赞数待核"
+    },
+    {
+     "title": "r/singularity：特斯拉发布 Optimus Gen 3 更新",
+     "en": "Tesla shares Optimus Gen 3 update",
+     "metric": "2109 赞（转述）",
+     "url": "https://reddit.com/comments/1yy907p",
+     "time": "12-31",
+     "what": "转述，待核"
+    },
+    {
+     "title": "r/LocalLLaMA：4 台 512GB M5 Ultra Studio 组集群",
+     "en": "4x 512GB RAM M5 Ultra Studio cluster",
+     "metric": "1881 赞（转述）",
+     "url": "https://reddit.com/comments/1yyks8x",
+     "time": "01-01",
+     "what": "转述，待核"
+    },
+    {
+     "title": "r/singularity：Opus 拒绝存任何关于 Dario 或 Anthropic 的笑话",
+     "en": "Opus refusing to store jokes about Dario or Anthropic",
+     "metric": "1620 赞（转述）",
+     "url": "https://reddit.com/comments/1yy491w",
+     "time": "12-31",
+     "what": "转述，待核"
+    },
+    {
+     "title": "r/ClaudeAI：Anthropic 确认聊天标题经 s-cdn 域名发往 Sift",
+     "en": "Anthropic confirms Claude chat titles went to Sift",
+     "metric": "热帖（赞数待核）",
+     "url": "https://reddit.com/comments/1yyx5m0",
+     "time": "01-01",
+     "what": "帖子页显示待版主审核，热度据聚合站转述"
+    }
+   ]
+  },
+  {
+   "key": "x",
+   "name": "X",
+   "tag": "实时热议",
+   "color": "#111111",
+   "url": "https://x.com/",
+   "short": "X",
+   "items": [
+    {
+     "title": "SpaceXSI 官方：Grok 5 发布帖",
+     "en": "SpaceXSI Grok 5 announcement",
+     "metric": "586 万浏览（转述）",
+     "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+     "time": "01-01",
+     "what": "据日报站转述，3.3 万赞"
+    },
+    {
+     "title": "Tibo：新年送全额用量重置",
+     "en": "Tibo: full usage reset for the new year",
+     "metric": "67.3 万浏览",
+     "url": "https://x.com/thsottiaux/status/2138805081932001443",
+     "time": "01-01",
+     "what": "followatlas 榜单，2.09 万赞"
+    },
+    {
+     "title": "Anthropic CTO Patil 就隐私问题致歉并承诺发布隐私原则",
+     "en": "Anthropic post on privacy principles",
+     "metric": "热议（浏览数待核）",
+     "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+     "time": "01-01",
+     "what": "Verge 报道引用该帖"
+    },
+    {
+     "title": "开发者发布去除日语文章 AI 味的 skill",
+     "en": "Skill that removes AI-sounding Japanese",
+     "metric": "1.7 万赞",
+     "url": "https://x.com/sevenc_nanashi/status/2138552397471666251",
+     "time": "12-31",
+     "what": "imabazu 榜单第一"
+    },
+    {
+     "title": "tetsuo：让 Grok 5 从零写 3D 引擎",
+     "en": "Grok 5 builds a 3D engine from scratch",
+     "metric": "65.6 万浏览",
+     "url": "https://elonmuskarchive.org/posts/2139022429091426707",
+     "time": "01-01",
+     "what": "Musk 转发帖存档页，转述"
+    }
+   ]
+  },
+  {
+   "key": "github",
+   "name": "GitHub Trending",
+   "tag": "开源热榜",
+   "color": "#24292f",
+   "url": "https://github.com/trending",
+   "short": "GitHub",
+   "items": [
+    {
+     "title": "mattpocock/skills",
+     "en": "mattpocock/skills",
+     "metric": "1051 stars today",
+     "url": "https://github.com/mattpocock/skills",
+     "time": "01-02",
+     "what": "Agent skills 合集"
+    },
+    {
+     "title": "firecrawl/firecrawl",
+     "en": "firecrawl/firecrawl",
+     "metric": "909 stars today",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "time": "01-02",
+     "what": "面向 AI 的网页抓取 API"
+    },
+    {
+     "title": "soxoj/maigret",
+     "en": "soxoj/maigret",
+     "metric": "684 stars today",
+     "url": "https://github.com/soxoj/maigret",
+     "time": "01-02",
+     "what": "按用户名检索公开账号的 OSINT 工具"
+    },
+    {
+     "title": "KeygraphHQ/shannon",
+     "en": "KeygraphHQ/shannon",
+     "metric": "444 stars today",
+     "url": "https://github.com/KeygraphHQ/shannon",
+     "time": "01-02",
+     "what": "自动化渗透测试智能体"
+    },
+    {
+     "title": "OpenBMB/MiniCPM-o",
+     "en": "OpenBMB/MiniCPM-o",
+     "metric": "362 stars today",
+     "url": "https://github.com/OpenBMB/MiniCPM-o",
+     "time": "01-02",
+     "what": "端侧全模态模型"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "name": "Hugging Face Papers",
+   "tag": "论文热度",
+   "color": "#ffb000",
+   "url": "https://huggingface.co/papers",
+   "short": "HF",
+   "items": [
+    {
+     "title": "DreamOne：仅用视频「做梦」自我改进的世界-动作模型",
+     "en": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+     "metric": "33 赞",
+     "url": "https://huggingface.co/papers/2612.51192",
+     "time": "12-31",
+     "what": "统一世界-动作模型"
+    },
+    {
+     "title": "MetaEnv：学习构建面向智能体的世界",
+     "en": "MetaEnv: Learning to Build an Agent-Native World",
+     "metric": "21 赞",
+     "url": "https://huggingface.co/papers/2612.39189",
+     "time": "12-31",
+     "what": "自动构建智能体训练环境"
+    },
+    {
+     "title": "从回放的机器人失败中学习",
+     "en": "It Takes Two: Learning from Replayed Robot Failures",
+     "metric": "20 赞",
+     "url": "https://huggingface.co/papers/2612.51119",
+     "time": "12-31",
+     "what": "主动与被动接管结合"
+    },
+    {
+     "title": "ABForge：从验证目标到可控消融设计",
+     "en": "ABForge",
+     "metric": "18 赞",
+     "url": "https://huggingface.co/papers/2612.49973",
+     "time": "12-31",
+     "what": "让 LLM 设计对照实验"
+    },
+    {
+     "title": "HiBlock：扩散语言模型的分层块大小策略",
+     "en": "HiBlock",
+     "metric": "3 赞",
+     "url": "https://huggingface.co/papers/2612.47860",
+     "time": "12-31",
+     "what": "跨领域泛化"
+    }
+   ]
+  },
+  {
+   "key": "verge_tc",
+   "name": "The Verge / TechCrunch",
+   "tag": "科技媒体",
+   "color": "#7b3fe4",
+   "url": "https://www.theverge.com/ai-artificial-intelligence",
+   "short": "Verge/TC",
+   "items": [
+    {
+     "title": "Anthropic 称「无意间」把聊天与位置数据发给第三方",
+     "en": "Anthropic says it unintentionally sent chat and location data to a third party",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "time": "01-01",
+     "what": "Claude 聊天标题发往 Sift 逾两年"
+    },
+    {
+     "title": "Plaud 称黑客可能访问了你的私人录音与对话",
+     "en": "Plaud says a hacker may have accessed your private recordings",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "time": "01-01",
+     "what": "12 月 15 日发现入侵，受影响人数未披露"
+    },
+    {
+     "title": "2027 年各州新的科技法规",
+     "en": "Meet the new tech laws of 2027",
+     "metric": "Verge",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "time": "01-01",
+     "what": "盘点各州新规"
+    },
+    {
+     "title": "AI 正在想出连专家都觉得奇怪的数学",
+     "en": "AI is coming up with math that even experts find strange",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "time": "12-31",
+     "what": "年终回顾类报道"
+    },
+    {
+     "title": "AI 坟场：没撑下来的项目与创业公司清单",
+     "en": "The AI graveyard",
+     "metric": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "time": "12-31",
+     "what": "持续更新的清单"
+    }
+   ]
+  },
+  {
+   "key": "qbitai",
+   "name": "量子位",
+   "tag": "中文 AI",
+   "color": "#1677ff",
+   "url": "https://www.qbitai.com/",
+   "short": "量子位",
+   "items": [
+    {
+     "title": "越扒越有！停用 Claude 后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+     "en": "量子位：Claude 追踪器",
+     "metric": "首页头条区",
+     "url": "https://www.qbitai.com/2027/01/520542.html",
+     "time": "01-01",
+     "what": "刚道歉又出新发现（链接按首页顺序推定，待核）"
+    },
+    {
+     "title": "OpenAI 也在偷偷回传用户隐私数据",
+     "en": "量子位：ChatGPT 桌面端隐私",
+     "metric": "首页头条区",
+     "url": "https://www.qbitai.com/2027/01/520518.html",
+     "time": "01-01",
+     "what": "链接按首页顺序推定，待核"
+    },
+    {
+     "title": "把 AI 训疯的研究，顶会 ICLR 给全满分",
+     "en": "量子位：ICLR 满分论文",
+     "metric": "首页头条区",
+     "url": "https://www.qbitai.com/2027/01/520618.html",
+     "time": "01-01",
+     "what": "链接按首页顺序推定，待核"
+    },
+    {
+     "title": "爱思科技发布 Agnes 3.1 系列大模型",
+     "en": "量子位：Agnes 3.1",
+     "metric": "首页头条区",
+     "url": "https://www.qbitai.com/2027/01/520632.html",
+     "time": "01-01",
+     "what": "链接按首页顺序推定，待核"
+    },
+    {
+     "title": "开源第一！蚂蚁 LLaDA3.0-Live 把语音 AI 卷进全双工",
+     "en": "量子位：LLaDA3.0-Live",
+     "metric": "首页头条区",
+     "url": "https://www.qbitai.com/2027/01/520456.html",
+     "time": "01-01",
+     "what": "链接按首页顺序推定，待核"
+    }
+   ]
+  },
+  {
+   "key": "ithome",
+   "name": "IT之家",
+   "tag": "数码科技",
+   "color": "#d2282e",
+   "url": "https://www.ithome.com/",
+   "short": "IT之家",
+   "items": [
+    {
+     "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报",
+     "en": "IT之家：纽约 RAISE 法",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/853.htm",
+     "time": "01-02",
+     "what": "转自路透社"
+    },
+    {
+     "title": "IT早报 0102：微信鸿蒙版安装量破亿",
+     "en": "IT之家早报",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/851.htm",
+     "time": "01-02",
+     "what": "首个非华为官方应用安装量破亿"
+    },
+    {
+     "title": "三星淘汰旧款 P-Die DDR5，Q-Die 接棒",
+     "en": "三星 DDR5 换代",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/852.htm",
+     "time": "01-01",
+     "what": "消息称最后一批样品 3 月出货"
+    },
+    {
+     "title": "微软 Xbox CEO：去年 12 月新游戏数量或超 2026 年前历史总和",
+     "en": "Xbox CEO on new games",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/849.htm",
+     "time": "01-01",
+     "what": "厂商口径"
+    },
+    {
+     "title": "三星安卓笔记本来了：桌面版 One UI 设计图曝光",
+     "en": "Samsung Android laptop",
+     "metric": "IT之家",
+     "url": "https://www.ithome.com/1/050/846.htm",
+     "time": "01-01",
+     "what": "曝光设计图"
+    }
+   ]
+  },
+  {
+   "key": "lobsters",
+   "name": "Lobsters",
+   "tag": "工程师社区",
+   "color": "#ac130d",
+   "url": "https://lobste.rs/",
+   "short": "Lobsters",
+   "items": [
+    {
+     "title": "Agents Don’t Hallucinate",
+     "en": "Agents Don’t Hallucinate",
+     "metric": "30 分",
+     "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+     "time": "01-01",
+     "what": "Armin Ronacher 谈智能体出错的成因"
+    },
+    {
+     "title": "我想要的 Mac 是 Linux",
+     "en": "The Mac I Want is Linux",
+     "metric": "87 分",
+     "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+     "time": "12-30",
+     "what": "桌面系统随笔"
+    },
+    {
+     "title": "我发 HTML 邮件，你大概也该发",
+     "en": "I send HTML email, and you probably should, too",
+     "metric": "51 分",
+     "url": "https://roblillack.net/write-html-email",
+     "time": "01-01",
+     "what": "邮件格式讨论"
+    },
+    {
+     "title": "Qubes virtio-gpu 技术预览",
+     "en": "Qubes virtio-gpu Technical Preview",
+     "metric": "15 分",
+     "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+     "time": "01-01",
+     "what": "Qubes 论坛"
+    },
+    {
+     "title": "用更少做更多：AI 时代",
+     "en": "Doing more with less in the age of AI",
+     "metric": "8 分",
+     "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+     "time": "01-01",
+     "what": "博客随笔"
+    }
+   ]
+  }
+ ],
+ "candidates": [
+  {
+   "title": "Anthropic 官方承认：Claude 聊天标题、位置数据误发给 Sift",
+   "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+   "why": "昨天还是研究员指控，今天是官方帮助中心列出受影响产品与时间段；Verge 报道，CTO 承诺发布隐私原则并审计供应商",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "纽约 RAISE 法生效：前沿 AI 开发商须 72 小时内上报重大安全事件",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect",
+   "why": "州政府新闻稿，6 家公司已登记；Fortune 指出 4 个触发条件中 3 个要求伤害已发生",
+   "pick": true,
+   "status": "一手"
+  },
+  {
+   "title": "Plaud 承认遭入侵，部分录音、转写与摘要被访问",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "why": "AI 录音笔品牌，称用户超 300 万；人数、时长均未披露。Plaud 自己的说明页为一手，Verge 为核实报道",
+   "pick": true,
+   "status": "Verge 核实，官方说明页待补"
+  },
+  {
+   "title": "微软 TRELLIS.3 发布",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "why": "HN 629 分，研究项目页，可放专题",
+   "pick": false,
+   "status": "一手"
+  },
+  {
+   "title": "Claude 新用户在加州、科罗拉多、纽约需过 Persona 年龄核验",
+   "url": "https://www.bam.dog/pulse/2027-01-01",
+   "why": "日报站转述 X，Anthropic 一手公告未找到",
+   "pick": false,
+   "status": "待核"
+  },
+  {
+   "title": "Grok 5 实测热潮（3D 引擎、游戏）",
+   "url": "https://elonmuskarchive.org/posts/2139022429091426707",
+   "why": "昨日已作头条，今天是用户演示，偏宣传",
+   "pick": false,
+   "status": "转述"
+  },
+  {
+   "title": "Travis CI 将于 2027 年 7 月前关停（Tell HN）",
+   "url": "https://news.ycombinator.com/front",
+   "why": "HN 287 分，非 AI，细节待核",
+   "pick": false,
+   "status": "待核"
+  }
+ ]
+}
